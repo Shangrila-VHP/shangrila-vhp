@@ -32,6 +32,9 @@ As the project grows, the following folders and files fit cleanly alongside `rel
 These documents remain at their original paths to preserve existing links:
 
 - [README.md](../README.md) — Mission, vision, roadmap, progress gallery, and single-site budget overview.
+- [LICENSE](../LICENSE) — MIT License for software, website code, and scripts.
+- [LICENSE-CONTENT.md](../LICENSE-CONTENT.md) — CC BY 4.0 license for shelter plans, CAD designs, renders, and documentation.
+- [CONTRIBUTING.md](../CONTRIBUTING.md) — Contributor guide, branch workflow, and local setup instructions.
 - [PHILOSOPHY.md](../PHILOSOPHY.md) — Core project philosophy ("internal reform first").
 - [plans/plans.md](../plans/plans.md) — DIY shelter plans documentation.
 - [design-CAD-scripting/CAD-software-comparison.md](../design-CAD-scripting/CAD-software-comparison.md) — CAD software comparison table.

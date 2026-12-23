@@ -23,10 +23,12 @@ They heal because:
 - [Table of Contents](#table-of-contents)
 - [Mission & Vision](#mission--vision)
 - [Project Philosophy](PHILOSOPHY.md)
+- [Documentation Hub](docs/README.md)
 - [Technical Approach](#technical-approach)
 - [Roadmap & Phases](#roadmap--phases)
 - [Progress Gallery](#progress-gallery)
 - [Resource Hub](#resource-hub)
+- [License & Contributing](#license--contributing)
 - [Project Credits](#project-credits)
 - [Collaboration & Contact](#collaboration--contact)
 - [Wiki](https://github.com/Shangrila-VHP/shangrila-vhp/wiki)
@@ -168,8 +170,18 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ## Resource Hub
 
 - **[DIY Shelter Plans](plans/plans.md)**: Empowering individuals with vetted construction methods.
+- **[Documentation Hub](docs/README.md)**: Release notes, documentation index, and future guides.
+- **[Contributing Guide](CONTRIBUTING.md)**: How to contribute code, CAD designs, plans, or docs.
 - **[Project Wiki](https://github.com/Shangrila-VHP/shangrila-vhp/wiki)**: Regular updates and extracted project management content.
 - **[Issue Tracker](https://github.com/Shangrila-VHP/shangrila-vhp/issues)**: Ongoing tasks and community feedback.
+
+---
+
+## License & Contributing
+
+- **Code & scripts:** Licensed under the [MIT License](LICENSE).
+- **Shelter plans, CAD designs, renders & docs:** Licensed under [CC BY 4.0](LICENSE-CONTENT.md).
+- **Want to help?** Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions and our branch workflow.
 
 ---
 
