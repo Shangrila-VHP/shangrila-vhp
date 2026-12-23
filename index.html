@@ -7,6 +7,20 @@
     <title>Shangrila-VHP | Healing Places for Veterans</title>
     <meta name="description"
         content="Shangrila Veterans Healing Places (Shangrila-VHP) - Providing safe, affordable, and eco-friendly housing for veterans and those in need.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://svhp.surge.sh/">
+    <meta property="og:title" content="Shangrila-VHP | Healing Places for Veterans">
+    <meta property="og:description"
+        content="Open-source, earth-sheltered, 3D-printed rammed-earth healing communities designed to scale affordably worldwide.">
+    <meta property="og:image" content="https://svhp.surge.sh/social-preview.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="640">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shangrila-VHP | Healing Places for Veterans">
+    <meta name="twitter:description"
+        content="Open-source, earth-sheltered, 3D-printed rammed-earth healing communities designed to scale affordably worldwide.">
+    <meta name="twitter:image" content="https://svhp.surge.sh/social-preview.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,16 +33,22 @@
     <div id="app">
         <header class="glass-header">
             <nav class="container">
-                <div class="logo">Shangrila<span>VHP</span></div>
-                <ul class="nav-links">
+                <a href="#hero" class="logo">Shangrila<span>VHP</span></a>
+                <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="primary-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="primary-nav">
                     <li><a href="#mission">Mission</a></li>
                     <li><a href="#tech">Technology</a></li>
                     <li><a href="#gallery">Gallery</a></li>
                     <li><a href="/plans.html">Plans</a></li>
                     <li><a href="#roadmap">Roadmap</a></li>
                     <li><a href="#good-news">News</a></li>
-                    <li><a href="https://github.com/orgs/Shangrila-VHP/discussions"
-                            class="btn btn-secondary">Collaborate</a></li>
+                    <li><a href="https://github.com/orgs/Shangrila-VHP/discussions" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary">Collaborate</a></li>
                 </ul>
             </nav>
         </header>
@@ -43,7 +63,8 @@
                         parents, and the global community.</p>
                     <div class="hero-actions fade-in delay-2">
                         <a href="#mission" class="btn btn-primary">Discover the Vision</a>
-                        <a href="https://github.com/Shangrila-VHP" class="btn btn-outline">Join the Organization</a>
+                        <a href="https://github.com/Shangrila-VHP" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline">Join the Organization</a>
                     </div>
                 </div>
             </section>
@@ -71,8 +92,8 @@
                                     <li>the environment stops demanding constant vigilance</li>
                                     <li>the mind has room to wander instead of brace</li>
                                 </ul>
-                                <cite class="mt-1">— <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">Copilot by
-                                        Microsoft</a></cite>
+                                <cite class="mt-1">— <a href="https://copilot.microsoft.com/" target="_blank"
+                                        rel="noopener noreferrer">Copilot by Microsoft</a></cite>
                             </div>
                         </div>
                         <div class="mission-card glass">
@@ -120,58 +141,71 @@
                 <div class="container">
                     <div class="section-badge text-center">Gallery</div>
                     <h2 class="text-center">Visualizing the Paradigm</h2>
+                    <p class="text-center max-w-600 mx-auto gallery-hint">Select any image to open a full-size view with
+                        descriptions.</p>
                     <div class="gallery-grid mt-4">
-                        <div class="gallery-item">
-                            <img src="img/web/earthship-inspired-front-view.webp" alt="Front view of facility" loading="lazy" decoding="async">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Earthship-inspired front view">
+                            <img src="img/web/earthship-inspired-front-view.webp" alt="Front view of facility"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-item-caption">Front view of facility</div>
                             <div class="gallery-item-description">
                                 <p>A futuristic, earth-sheltered building with a glass front, nestled into a lush green
                                     hillside. This design is inspired by earthship architecture, maximizing natural
                                     light and energy efficiency.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
-                            <img src="img/web/community-garden.webp" alt="Community garden" loading="lazy" decoding="async">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Community garden">
+                            <img src="img/web/community-garden.webp" alt="Community garden" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-item-caption">Community garden</div>
                             <div class="gallery-item-description">
                                 <p>A vibrant community garden with raised beds, showcasing a variety of plants and
                                     flowers. People are tending to the garden, fostering a sense of community and
                                     connection to nature.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Healing environment for yoga">
                             <img src="img/web/healing_env_yoga_for_healing_copilot.webp"
                                 alt="Healing environment for yoga" loading="lazy" decoding="async">
+                            <div class="gallery-item-caption">Healing environment for yoga</div>
                             <div class="gallery-item-description">
                                 <p>A serene and healing environment, lush greenery in the surroundings. The design
                                     prioritizes mental and emotional well-being. Here veterans and their family members
                                     and volunteers are practicing yoga and mindful meditation.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
-                            <img src="img/web/spring-day-family-day.webp" alt="Spring day at facility" loading="lazy" decoding="async">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Spring day at facility">
+                            <img src="img/web/spring-day-family-day.webp" alt="Spring day at facility" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-item-caption">Spring day at facility</div>
                             <div class="gallery-item-description">
                                 <p>A beautiful spring day at the facility, with cherry blossoms in full bloom. The
                                     architecture and landscape are in harmony, creating a picturesque scene. A great day
                                     to be with your family and friends.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Dog park">
                             <img src="img/web/dog_park_copilot.webp" alt="Dog park" loading="lazy" decoding="async">
+                            <div class="gallery-item-caption">Dog park</div>
                             <div class="gallery-item-description">
                                 <p>A dog park with a variety of dogs playing and running around. The design includes
                                     a dog park for dogs to play and relax.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
-                            <img src="img/web/memory_of_frank_cabot_copilot.webp" alt="Memory of Frank Cabot" loading="lazy" decoding="async">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Memory of Frank Cabot">
+                            <img src="img/web/memory_of_frank_cabot_copilot.webp" alt="Memory of Frank Cabot"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-item-caption">Memory of Frank Cabot</div>
                             <div class="gallery-item-description">
                                 <p>A tranquil garden space dedicated to the memory of Frank Cabot, featuring lush
                                     greenery and a peaceful ambiance. This area serves as a place for reflection and
                                     remembrance.</p>
                             </div>
                         </div>
-                        <div class="gallery-item">
+                        <div class="gallery-item" tabindex="0" role="button" aria-label="View Physical 3D Printed Prototype">
                             <img src="img/web/Prototype_Snapshot_20250621_1040UTC.webp"
                                 alt="Physical 3D Printed Prototype" loading="lazy" decoding="async">
+                            <div class="gallery-item-caption">Physical 3D Printed Prototype</div>
                             <div class="gallery-item-description">
                                 <p>A physical prototype of a 3D-printed building module. This demonstrates the
                                     feasibility of using large-scale 3D printing for construction.</p>
@@ -217,67 +251,94 @@
                         community of advocates.</p>
                     <div class="grid col-3 gap-2 mt-4 max-w-800 mx-auto">
                         <a href="/plans.html" class="btn btn-outline btn-block">DIY Shelter Plans</a>
-                        <a href="https://github.com/Shangrila-VHP/shangrila-vhp/wiki"
-                            class="btn btn-outline btn-block">Project Wiki</a>
+                        <a href="https://github.com/Shangrila-VHP/shangrila-vhp/wiki" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-block">Project Wiki</a>
+                        <a href="https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/PHILOSOPHY.md" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-outline btn-block">Project Philosophy</a>
                     </div>
                 </div>
-                <section id="good-news" class="good-news py-10 bg-soft">
-                    <div class="container">
-                        <div class="section-badge text-center">Community Pulse</div>
-                        <h2 class="text-center">The Good News</h2>
-                        <p class="text-center max-w-600 mx-auto mb-4">Positive updates, progress milestones, and stories
-                            of
-                            hope from the Shangrila-VHP network.</p>
-                        <div class="news-list mt-4 max-w-800 mx-auto">
-                            <div class="news-item glass p-2 mb-2 fade-in">
-                                <span class="news-date">February 2026</span>
-                                <div class="news-content">
-                                    <strong>Technology Partnership</strong>: Permission granted by the founder of <a
-                                        href="https://formearth.com/" target="_blank" rel="noopener noreferrer">Form Earth</a> to utilize their
-                                    rammed-earth technology outside of Australia (Australia, mate!), contingent on
-                                    builds conforming to their
-                                    core values.
-                                </div>
+            </section>
+
+            <section id="good-news" class="good-news py-10 bg-soft">
+                <div class="container">
+                    <div class="section-badge text-center">Community Pulse</div>
+                    <h2 class="text-center">The Good News</h2>
+                    <p class="text-center max-w-600 mx-auto mb-4">Positive updates, progress milestones, and stories
+                        of hope from the Shangrila-VHP network.</p>
+                    <div class="news-list mt-4 max-w-800 mx-auto">
+                        <div class="news-item glass p-2 mb-2 fade-in">
+                            <span class="news-date">December 2026</span>
+                            <div class="news-content">
+                                <strong>Release v1.1.0 & Open-Source Licensing</strong>: Shipped automated CI builds,
+                                dual licensing (<a
+                                    href="https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/LICENSE"
+                                    target="_blank" rel="noopener noreferrer">MIT</a> for code / <a
+                                    href="https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/LICENSE-CONTENT.md"
+                                    target="_blank" rel="noopener noreferrer">CC BY 4.0</a> for plans & designs), an
+                                84.5% lighter WebP website, and our refreshed Hero Vision Banner & gallery renders.
                             </div>
-                            <div class="news-item glass p-2 fade-in">
-                                <span class="news-date">January 2026</span>
-                                <div class="news-content">
-                                    <strong>Digital Launch</strong>: The new Shangrila-VHP ecosystem is live and
-                                    reachable
-                                    at <a href="https://svhp.surge.sh/" target="_blank" rel="noopener noreferrer">svhp.surge.sh</a>.
-                                </div>
+                        </div>
+                        <div class="news-item glass p-2 mb-2 fade-in">
+                            <span class="news-date">February 2026</span>
+                            <div class="news-content">
+                                <strong>Technology Partnership</strong>: Permission granted by the founder of <a
+                                    href="https://formearth.com/" target="_blank" rel="noopener noreferrer">Form
+                                    Earth</a> to utilize their rammed-earth technology outside of Australia (Australia,
+                                mate!), contingent on builds conforming to their core values.
+                            </div>
+                        </div>
+                        <div class="news-item glass p-2 fade-in">
+                            <span class="news-date">January 2026</span>
+                            <div class="news-content">
+                                <strong>Digital Launch</strong>: The new Shangrila-VHP ecosystem is live and
+                                reachable at <a href="https://svhp.surge.sh/" target="_blank"
+                                    rel="noopener noreferrer">svhp.surge.sh</a>.
                             </div>
                         </div>
                     </div>
-                </section>
+                </div>
+            </section>
         </main>
 
         <footer class="footer py-5">
             <div class="container grid col-2">
                 <div class="footer-info">
                     <div class="logo">Shangrila<span>VHP</span></div>
-                    <p>&copy; 2026 Shangrila Veterans Healing Places. All rights reserved.</p>
+                    <p>&copy; 2026 Shangrila Veterans Healing Places. Open-source under
+                        <a href="https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/LICENSE" target="_blank"
+                            rel="noopener noreferrer">MIT</a> /
+                        <a href="https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/LICENSE-CONTENT.md"
+                            target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+                    </p>
                     <div class="sister-links mt-2">
                         <a href="https://asi.surge.sh/" target="_blank" rel="noopener noreferrer">ASI</a> |
                         <a href="https://auh.surge.sh/" target="_blank" rel="noopener noreferrer">AUH</a>
                     </div>
                 </div>
                 <div class="footer-credits text-right">
-                    <p>Built with ❤️ by <strong>Antigravity</strong> & <strong>@genidma</strong></p>
+                    <p>Built with ❤️ by <strong>@genidma</strong> &amp; <strong>Antigravity</strong> (Gemini Neon High
+                        · Nano Banana)</p>
                     <div class="social-links mt-1">
-                        <a href="https://github.com/genidma">GitHub</a>
-                        <a href="https://www.linkedin.com/in/adeelkhan1/">LinkedIn</a>
+                        <a href="https://github.com/genidma" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/adeelkhan1/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>
                     </div>
                 </div>
             </div>
         </footer>
 
-        <div id="gallery-modal" class="modal">
-            <span class="close">&times;</span>
+        <div id="gallery-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true"
+            aria-label="Gallery image viewer">
+            <button class="modal-close" type="button" aria-label="Close gallery">&times;</button>
+            <button class="modal-nav modal-prev" type="button" aria-label="Previous image">&#10094;</button>
             <div class="modal-content">
-                <img class="modal-image" id="modal-image">
-                <div class="modal-description" id="modal-description"></div>
+                <img class="modal-image" id="modal-image" alt="">
+                <div class="modal-caption">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                </div>
             </div>
+            <button class="modal-nav modal-next" type="button" aria-label="Next image">&#10095;</button>
         </div>
     </div>
     <script type="module" src="/main.js"></script>
