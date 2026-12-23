@@ -144,7 +144,7 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 
 *Without land (donated) = With land ($7,377,166) - Land ($5,800,000) = $1,577,166*
 
-*Note: Opex breakdown in table above shows individual items totaling $190,820. The original Google Sheet shows Total Opex as $6,862,208—please verify which figure is correct.*
+*Note: Opex breakdown in table above shows individual items totaling $190,820. The original Google Sheet shows Total Opex as $6,862,208—please verify which figure is correct (tracked in [#100](https://github.com/Shangrila-VHP/shangrila-vhp/issues/100)).*
 
 ### Land (Potential Donation)
 - **Land purchase**: $5,800,000
