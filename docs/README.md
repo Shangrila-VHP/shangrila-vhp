@@ -38,6 +38,6 @@ These documents remain at their original paths to preserve existing links:
 - [PHILOSOPHY.md](../PHILOSOPHY.md) — Core project philosophy ("internal reform first").
 - [plans/plans.md](../plans/plans.md) — DIY shelter plans documentation.
 - [design-CAD-scripting/CAD-software-comparison.md](../design-CAD-scripting/CAD-software-comparison.md) — CAD software comparison table.
-- [design-CAD-scripting/floor-plans/README.md](../design-CAD-scripting/floor-plans/README.md) — Shangrila-VHP Head Office conceptual floor plan (`v4.0` open-source SVG: Spiritual Room, Soundproof Therapy/Chaplaincy, Staff Bunk Rest, 13 staff seats & egress).
+- [design-CAD-scripting/floor-plans/README.md](../design-CAD-scripting/floor-plans/README.md) — Shangrila-VHP Head Office conceptual floor plan (`v4.1` open-source SVG: Spiritual Room, Soundproof Therapy/Chaplaincy, Staff Bunk Rest, 17 bins & 6 fire extinguishers).
 - [design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md](../design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md) — Guide for running Blender Python scripts.
 - [days-of-devops-86dvhrjzj/](../days-of-devops-86dvhrjzj/) — Historical DevOps logs and procedural notes.

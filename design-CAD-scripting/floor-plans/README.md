@@ -1,14 +1,17 @@
-# Shangrila-VHP Head Office — Floor Plan Blueprint (`v4.0`)
+# Shangrila-VHP Head Office — Floor Plan Blueprint (`v4.1`)
 
-To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectural floor plan for the **Shangrila-VHP Head Office**, uniting the dignity-first layout ideas from the November 2024 SmartDraw walkthrough, the December 2024 LibreOffice Draw Conference Room session, and the `v2.0`–`v4.0` spiritual, mental-health, staff-rest, thermal-comfort, security, and life-safety upgrades from [Issue #103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103).
+To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectural floor plan for the **Shangrila-VHP Head Office**, uniting the dignity-first layout ideas from the November 2024 SmartDraw walkthrough, the December 2024 LibreOffice Draw Conference Room session, and the `v2.0`–`v4.1` spiritual, mental-health, staff-rest, hygiene, fire-safety, thermal-comfort, and security upgrades from [Issue #103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103).
 
 > **Disclaimer:** This is a **conceptual planning layout** for visioning, collaboration, and grant discussion. Always consult a **licensed architect and engineer** before leasing, permitting, constructing, acoustic-rating, or modifying any physical structure.
 
-![Shangrila-VHP Head Office Floor Plan v4.0](./vhp-head-office-v4.svg)
+![Shangrila-VHP Head Office Floor Plan v4.1](./vhp-head-office-v4.svg)
 
 ---
 
-## What Changed in `v4.0`
+## What Changed in `v4.0` / `v4.1`
+
+- **Waste, Diaper & Recycling Bins (`v4.1`, `17×` total):** Kept the `2` washroom vanity bins and added `15` bins across all rooms — **Nursing & Family Room** (directly beside Changing Table), **Make Space Collaboration Hub** (`2×`), **Kitchenette** (`BIN` + `REC`), **Core Staff Ops Suite**, **Conference Room**, **Reception Lobby** (near entrance on wall next to Security Office), **Clinical/Admin**, **Security Office**, **Intake/Huddle**, **Resource Library**, **Staff Rest / Nap Room**, **Soundproof Therapy & Chaplaincy**, and **Spiritual & Reflection Room** (beside Water/Texts alcove).
+- **6 Wall-Mounted Fire Extinguishers (`v4.1`, red `FE` markers):** Placed at the Kitchenette/North Fire Exit junction, Upper E–W Hallway (between Staff Rest & Core Ops), West Care Egress Hall near West Fire Exit, Main E–W Care Corridor (near Storage & Clinical), Secured NE Vestibule near Conference Room, and Reception/Security wall near Keycard Door & East Fire Exit.
 
 - **Expanded Envelope (`96' × 62'`):** Grew from `5,332 sq ft` to **`5,952 sq ft` interior + `64 sq ft` exterior balcony**.
 - **NEW — Spiritual & Quiet Reflection Room (`13' × 22'`, `286 sq ft`):** Peaceful, **non-occupational** sanctuary in the far SW corner (3 prayer/meditation mats, quiet reflection bench, water/texts alcove, plants, west & south daylight windows, zero desks/screens).
@@ -45,7 +48,7 @@ To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectur
 
 ## Versions & Design Lineage
 
-- **Current Blueprint (`v4.0`):** [`vhp-head-office-v4.svg`](./vhp-head-office-v4.svg) • [`generate_vhp_head_office_v4.py`](./generate_vhp_head_office_v4.py)
+- **Current Blueprint (`v4.1`):** [`vhp-head-office-v4.svg`](./vhp-head-office-v4.svg) • [`generate_vhp_head_office_v4.py`](./generate_vhp_head_office_v4.py)
 - **Previous Drafts (historical):** [`v3.0`](./vhp-head-office-v3.svg) • [`v2.0`](./vhp-head-office-v2.svg) • [`v1.0`](./vhp-head-office-v1.svg)
 - **Rendered by:** Google Antigravity (programmatic SVG render)
 - **Tracking Issue:** [Issue #103 — Shangrila-VHP Head Office room layout & open-source SVG blueprint](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103)

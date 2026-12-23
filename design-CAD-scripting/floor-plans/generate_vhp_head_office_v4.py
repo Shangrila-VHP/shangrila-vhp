@@ -259,6 +259,28 @@ def fire_exit_badge(cx_svg: float, cy_svg: float, arrow: str = "N", text: str = 
     )
 
 
+def waste_bin(x_ft: float, y_ft: float, label: str = "BIN", w_ft: float = 1.05, h_ft: float = 1.2, fill: str = "#E2E8F0", stroke: str = "#334155", text_color: str = "#1E293B") -> str:
+    """Waste / diaper / recycling bin symbol."""
+    x, y, w, h = fx(x_ft), fy(y_ft), fw(w_ft), fw(h_ft)
+    return (
+        '<g class="waste-bin">'
+        f'  <rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="2" fill="{fill}" stroke="{stroke}" stroke-width="1.05"/>'
+        f'  <text x="{x + w/2:.1f}" y="{y + h*0.64:.1f}" text-anchor="middle" font-size="4.8" fill="{text_color}" font-weight="800">{xml_esc(label)}</text>'
+        '</g>'
+    )
+
+
+def fire_extinguisher(cx_ft: float, cy_ft: float) -> str:
+    """Wall-mounted fire extinguisher marker (FE)."""
+    cx, cy = fx(cx_ft), fy(cy_ft)
+    return (
+        '<g class="fire-extinguisher">'
+        f'  <circle cx="{cx:.1f}" cy="{cy:.1f}" r="7.2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.15"/>'
+        f'  <text x="{cx:.1f}" y="{cy + 2.2:.1f}" text-anchor="middle" font-size="6.0" font-weight="800" fill="#FFFFFF">FE</text>'
+        '</g>'
+    )
+
+
 def wheelchair_clearance(cx_ft: float, cy_ft: float) -> str:
     cx, cy, r = fx(cx_ft), fy(cy_ft), fw(2.5)
     return (
@@ -398,8 +420,8 @@ def build_svg() -> str:
   <rect x="18" y="18" width="{CANVAS_W - 36}" height="{CANVAS_H - 36}" fill="none" stroke="#94A3B8" stroke-width="0.6"/>
 
   <!-- Top Header Strip -->
-  <text x="{OX}" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.0)</text>
-  <text x="{OX + 605}" y="40" font-size="9.8" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual Room  •  Soundproof Therapy/Pastor  •  Staff Bunk Rest  •  13 Staff + 16 Guests  •  Issue #103</text>
+  <text x="{OX}" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.1)</text>
+  <text x="{OX + 605}" y="40" font-size="9.5" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual • Soundproof • Staff Bunk Rest • Bins (17×) • Fire Extinguishers (6×) • Issue #103</text>
 ''')
 
     # ── ROOM ZONE FILLS ─────────────────────────────────────────────────────
@@ -812,6 +834,36 @@ def build_svg() -> str:
     out.append(window_seg(53.0, 62, 63.0, 62))                                # Resource Library south
     out.append(window_seg(96, 23.8, 96, 28.4))                                # Intake east
 
+    # ── ROOM WASTE / DIAPER / RECYCLING BINS (15 added + 2 washroom = 17 total) ─
+    out.append("\n  <!-- ═══ WASTE, DIAPER & RECYCLING BINS (15 added + 2 washroom = 17 total) ═══ -->")
+    out.append(waste_bin(14.3, 21.6, "BIN"))                                         # Nursing & Family Room (beside Changing Table)
+    out.append(waste_bin(41.5, 25.4, "BIN"))                                         # Make Space Hub (bin 1 of 2)
+    out.append(waste_bin(66.4, 39.4, "BIN"))                                         # Make Space Hub (bin 2 of 2)
+    out.append(waste_bin(28.5, 15.3, "BIN"))                                         # Kitchenette (waste)
+    out.append(waste_bin(28.5, 16.8, "REC", fill="#DCFCE7", stroke="#15803D", text_color="#14532D"))  # Kitchenette (recycling)
+    out.append(waste_bin(67.8, 19.3, "BIN"))                                         # Core Staff Ops Suite
+    out.append(waste_bin(77.4, 18.8, "BIN"))                                         # Conference & Presentation Room
+    out.append(waste_bin(76.4, 56.2, "BIN"))                                         # Reception Lobby near Entrance / Security wall
+    out.append(waste_bin(38.3, 46.5, "BIN"))                                         # Clinical / Admin Office
+    out.append(waste_bin(72.6, 46.6, "BIN"))                                         # Security Office
+    out.append(waste_bin(76.5, 21.6, "BIN"))                                         # Intake / Huddle Room
+    out.append(waste_bin(52.2, 46.5, "BIN"))                                         # Resource Library
+    out.append(waste_bin(44.5, 19.3, "BIN"))                                         # Staff Rest / Nap Room
+    out.append(waste_bin(13.8, 43.8, "BIN"))                                         # Soundproof Therapy & Chaplaincy
+    out.append(waste_bin(4.0, 59.7, "BIN"))                                          # Spiritual & Reflection Room (by Water/Texts)
+
+    # ── 6 WALL-MOUNTED FIRE EXTINGUISHERS (FE) ──────────────────────────────
+    out.append("\n  <!-- ═══ 6 WALL-MOUNTED FIRE EXTINGUISHERS (FE) ═══ -->")
+    for (fex, fey) in [
+        (27.1, 17.8),  # FE 1: Kitchenette / North Fire Exit junction
+        (54.0, 21.7),  # FE 2: Upper E-W Hallway between Staff Rest & Core Ops
+        (6.0, 35.8),   # FE 3: West Care Egress Hall near West Fire Exit
+        (42.0, 45.2),  # FE 4: Main E-W Care Corridor near Storage & Clinical
+        (68.8, 22.4),  # FE 5: Secured NE Vestibule near Conference Room
+        (76.9, 39.2),  # FE 6: Reception/Security wall near Keycard & East Fire Exit
+    ]:
+        out.append(fire_extinguisher(fex, fey))
+
     # ── DIMENSION CHAINS ────────────────────────────────────────────────────
     out.append("\n  <!-- Architectural Dimension Chains -->")
     out.append(dim_h(0, 24, 80, "24'", 100))
@@ -873,61 +925,66 @@ def build_svg() -> str:
   <!-- Symbol Legend -->
   <text x="{sb_x + 12}" y="272" font-size="8.2" font-weight="700" fill="#0F172A">SYMBOLS</text>
   <line x1="{sb_x + 12}" y1="286" x2="{sb_x + 40}" y2="286" stroke="#0F172A" stroke-width="4.2"/>
-  <text x="{sb_x + 48}" y="289" font-size="7.3" fill="#334155">Exterior / Partition</text>
-  <line x1="{sb_x + 12}" y1="302" x2="{sb_x + 40}" y2="302" stroke="#BE185D" stroke-width="1.8" stroke-dasharray="4,2"/>
-  <text x="{sb_x + 48}" y="305" font-size="7.3" fill="#9D174D" font-weight="700">Soundproof Wall</text>
-  <line x1="{sb_x + 12}" y1="318" x2="{sb_x + 40}" y2="318" stroke="#DC2626" stroke-width="2.4"/>
-  <text x="{sb_x + 48}" y="321" font-size="7.3" fill="#991B1B" font-weight="700">Fire Exit / Keycard</text>
-  <line x1="{sb_x + 12}" y1="334" x2="{sb_x + 40}" y2="334" stroke="#0284C7" stroke-width="1.3" stroke-dasharray="5,4"/>
-  <text x="{sb_x + 48}" y="337" font-size="7.3" fill="#0369A1">Direct Care Route</text>
-  <circle cx="{sb_x + 26}" cy="353" r="5.8" fill="none" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="3,2"/>
-  <text x="{sb_x + 48}" y="356" font-size="7.1" fill="#334155">5' Wheelchair Clear</text>
-  <line x1="{sb_x + 12}" y1="368" x2="{sb_x + sb_w - 12}" y2="368" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="{sb_x + 48}" y="289" font-size="7.2" fill="#334155">Exterior / Partition</text>
+  <line x1="{sb_x + 12}" y1="301" x2="{sb_x + 40}" y2="301" stroke="#BE185D" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="{sb_x + 48}" y="304" font-size="7.2" fill="#9D174D" font-weight="700">Soundproof Wall</text>
+  <line x1="{sb_x + 12}" y1="316" x2="{sb_x + 40}" y2="316" stroke="#DC2626" stroke-width="2.4"/>
+  <text x="{sb_x + 48}" y="319" font-size="7.2" fill="#991B1B" font-weight="700">Fire Exit / Keycard</text>
+  <circle cx="{sb_x + 26}" cy="332" r="6.2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.0"/>
+  <text x="{sb_x + 26}" y="334.2" text-anchor="middle" font-size="5.2" font-weight="800" fill="#FFFFFF">FE</text>
+  <text x="{sb_x + 48}" y="335" font-size="7.2" fill="#991B1B" font-weight="700">Fire Extinguisher (6×)</text>
+  <rect x="{sb_x + 18}" y="344" width="16" height="11" rx="1.8" fill="#E2E8F0" stroke="#334155" stroke-width="1.0"/>
+  <text x="{sb_x + 26}" y="351.2" text-anchor="middle" font-size="4.6" font-weight="800" fill="#1E293B">BIN</text>
+  <text x="{sb_x + 48}" y="352" font-size="7.2" fill="#334155">Waste / Recyc. (17×)</text>
+  <circle cx="{sb_x + 26}" cy="367" r="5.4" fill="none" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <text x="{sb_x + 48}" y="370" font-size="7.0" fill="#334155">5' Wheelchair Clear</text>
+  <line x1="{sb_x + 12}" y1="380" x2="{sb_x + sb_w - 12}" y2="380" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- Area Summary -->
-  <text x="{sb_x + 12}" y="384" font-size="8.2" font-weight="700" fill="#0F172A">AREA SUMMARY (ft²)</text>
-  <text x="{sb_x + 12}" y="399" font-size="7.0" fill="#334155">Washroom &amp; Showers</text><text x="{sb_x + sb_w - 10}" y="399" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">504</text>
-  <text x="{sb_x + 12}" y="412" font-size="7.0" fill="#334155">Kitchenette &amp; Dining</text><text x="{sb_x + sb_w - 10}" y="412" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">294</text>
-  <text x="{sb_x + 12}" y="425" font-size="7.0" fill="#6B21A8" font-weight="700">Staff Rest (2 Bunks)</text><text x="{sb_x + sb_w - 10}" y="425" text-anchor="end" font-size="7.0" font-weight="700" fill="#6B21A8">252</text>
-  <text x="{sb_x + 12}" y="438" font-size="7.0" fill="#1E3A8A" font-weight="600">Core Staff Ops (7 desks)</text><text x="{sb_x + sb_w - 10}" y="438" text-anchor="end" font-size="7.0" font-weight="700" fill="#1E3A8A">378</text>
-  <text x="{sb_x + 12}" y="451" font-size="7.0" fill="#334155">Conference Room</text><text x="{sb_x + sb_w - 10}" y="451" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">504</text>
-  <text x="{sb_x + 12}" y="464" font-size="7.0" fill="#334155">Nursing &amp; Family</text><text x="{sb_x + sb_w - 10}" y="464" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">224</text>
-  <text x="{sb_x + 12}" y="477" font-size="7.0" fill="#334155">Make Space (16 guests)</text><text x="{sb_x + sb_w - 10}" y="477" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">750</text>
-  <text x="{sb_x + 12}" y="490" font-size="7.0" fill="#0F766E" font-weight="700">Spiritual / Reflection</text><text x="{sb_x + sb_w - 10}" y="490" text-anchor="end" font-size="7.0" font-weight="700" fill="#0F766E">286</text>
-  <text x="{sb_x + 12}" y="503" font-size="7.0" fill="#9D174D" font-weight="700">Soundproof Therapy</text><text x="{sb_x + sb_w - 10}" y="503" text-anchor="end" font-size="7.0" font-weight="700" fill="#9D174D">224</text>
-  <text x="{sb_x + 12}" y="516" font-size="7.0" fill="#854D0E" font-weight="600">Clinical/Admin (3 staff)</text><text x="{sb_x + sb_w - 10}" y="516" text-anchor="end" font-size="7.0" font-weight="700" fill="#854D0E">288</text>
-  <text x="{sb_x + 12}" y="529" font-size="7.0" fill="#334155">Storage &amp; Filing</text><text x="{sb_x + sb_w - 10}" y="529" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">128</text>
-  <text x="{sb_x + 12}" y="542" font-size="7.0" fill="#334155">Resource Library</text><text x="{sb_x + sb_w - 10}" y="542" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">256</text>
-  <text x="{sb_x + 12}" y="555" font-size="7.0" fill="#991B1B" font-weight="600">Security (2 guards)</text><text x="{sb_x + sb_w - 10}" y="555" text-anchor="end" font-size="7.0" font-weight="700" fill="#991B1B">160</text>
-  <text x="{sb_x + 12}" y="568" font-size="7.0" fill="#334155">Intake / Huddle</text><text x="{sb_x + sb_w - 10}" y="568" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">200</text>
-  <text x="{sb_x + 12}" y="581" font-size="7.0" fill="#334155">Reception &amp; Airlock</text><text x="{sb_x + sb_w - 10}" y="581" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">620</text>
-  <text x="{sb_x + 12}" y="594" font-size="7.0" fill="#334155">Secured Corridors</text><text x="{sb_x + sb_w - 10}" y="594" text-anchor="end" font-size="7.0" font-weight="600" fill="#0F172A">884</text>
-  <line x1="{sb_x + 12}" y1="602" x2="{sb_x + sb_w - 12}" y2="602" stroke="#334155" stroke-width="1"/>
-  <text x="{sb_x + 12}" y="616" font-size="7.6" font-weight="800" fill="#0F172A">GROSS INTERIOR</text><text x="{sb_x + sb_w - 10}" y="616" text-anchor="end" font-size="7.6" font-weight="800" fill="#0F172A">5,952 ft²</text>
-  <text x="{sb_x + 12}" y="629" font-size="7.0" fill="#78350F">Exterior Balcony</text><text x="{sb_x + sb_w - 10}" y="629" text-anchor="end" font-size="7.0" font-weight="600" fill="#78350F">+64 ft²</text>
-  <line x1="{sb_x + 12}" y1="641" x2="{sb_x + sb_w - 12}" y2="641" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="{sb_x + 12}" y="395" font-size="8.0" font-weight="700" fill="#0F172A">AREA SUMMARY (ft²)</text>
+  <text x="{sb_x + 12}" y="409" font-size="6.9" fill="#334155">Washroom &amp; Showers</text><text x="{sb_x + sb_w - 10}" y="409" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
+  <text x="{sb_x + 12}" y="421" font-size="6.9" fill="#334155">Kitchenette &amp; Dining</text><text x="{sb_x + sb_w - 10}" y="421" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">294</text>
+  <text x="{sb_x + 12}" y="433" font-size="6.9" fill="#6B21A8" font-weight="700">Staff Rest (2 Bunks)</text><text x="{sb_x + sb_w - 10}" y="433" text-anchor="end" font-size="6.9" font-weight="700" fill="#6B21A8">252</text>
+  <text x="{sb_x + 12}" y="445" font-size="6.9" fill="#1E3A8A" font-weight="600">Core Staff Ops (7 desks)</text><text x="{sb_x + sb_w - 10}" y="445" text-anchor="end" font-size="6.9" font-weight="700" fill="#1E3A8A">378</text>
+  <text x="{sb_x + 12}" y="457" font-size="6.9" fill="#334155">Conference Room</text><text x="{sb_x + sb_w - 10}" y="457" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
+  <text x="{sb_x + 12}" y="469" font-size="6.9" fill="#334155">Nursing &amp; Family</text><text x="{sb_x + sb_w - 10}" y="469" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">224</text>
+  <text x="{sb_x + 12}" y="481" font-size="6.9" fill="#334155">Make Space (16 guests)</text><text x="{sb_x + sb_w - 10}" y="481" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">750</text>
+  <text x="{sb_x + 12}" y="493" font-size="6.9" fill="#0F766E" font-weight="700">Spiritual / Reflection</text><text x="{sb_x + sb_w - 10}" y="493" text-anchor="end" font-size="6.9" font-weight="700" fill="#0F766E">286</text>
+  <text x="{sb_x + 12}" y="505" font-size="6.9" fill="#9D174D" font-weight="700">Soundproof Therapy</text><text x="{sb_x + sb_w - 10}" y="505" text-anchor="end" font-size="6.9" font-weight="700" fill="#9D174D">224</text>
+  <text x="{sb_x + 12}" y="517" font-size="6.9" fill="#854D0E" font-weight="600">Clinical/Admin (3 staff)</text><text x="{sb_x + sb_w - 10}" y="517" text-anchor="end" font-size="6.9" font-weight="700" fill="#854D0E">288</text>
+  <text x="{sb_x + 12}" y="529" font-size="6.9" fill="#334155">Storage &amp; Filing</text><text x="{sb_x + sb_w - 10}" y="529" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">128</text>
+  <text x="{sb_x + 12}" y="541" font-size="6.9" fill="#334155">Resource Library</text><text x="{sb_x + sb_w - 10}" y="541" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">256</text>
+  <text x="{sb_x + 12}" y="553" font-size="6.9" fill="#991B1B" font-weight="600">Security (2 guards)</text><text x="{sb_x + sb_w - 10}" y="553" text-anchor="end" font-size="6.9" font-weight="700" fill="#991B1B">160</text>
+  <text x="{sb_x + 12}" y="565" font-size="6.9" fill="#334155">Intake / Huddle</text><text x="{sb_x + sb_w - 10}" y="565" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">200</text>
+  <text x="{sb_x + 12}" y="577" font-size="6.9" fill="#334155">Reception &amp; Airlock</text><text x="{sb_x + sb_w - 10}" y="577" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">620</text>
+  <text x="{sb_x + 12}" y="589" font-size="6.9" fill="#334155">Secured Corridors</text><text x="{sb_x + sb_w - 10}" y="589" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">884</text>
+  <line x1="{sb_x + 12}" y1="597" x2="{sb_x + sb_w - 12}" y2="597" stroke="#334155" stroke-width="1"/>
+  <text x="{sb_x + 12}" y="611" font-size="7.5" font-weight="800" fill="#0F172A">GROSS INTERIOR</text><text x="{sb_x + sb_w - 10}" y="611" text-anchor="end" font-size="7.5" font-weight="800" fill="#0F172A">5,952 ft²</text>
+  <text x="{sb_x + 12}" y="624" font-size="6.9" fill="#78350F">Exterior Balcony</text><text x="{sb_x + sb_w - 10}" y="624" text-anchor="end" font-size="6.9" font-weight="600" fill="#78350F">+64 ft²</text>
+  <line x1="{sb_x + 12}" y1="636" x2="{sb_x + sb_w - 12}" y2="636" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- Headcount & Capacity -->
-  <text x="{sb_x + 12}" y="657" font-size="8.0" font-weight="700" fill="#0F172A">HEADCOUNT &amp; SANCTUARY</text>
-  <text x="{sb_x + 12}" y="673" font-size="7.0" fill="#1E3A8A" font-weight="600">• 7 Core Ops (D1–D7)</text>
-  <text x="{sb_x + 12}" y="686" font-size="7.0" fill="#854D0E" font-weight="600">• 3 Clinical/Admin (S1–S3)</text>
-  <text x="{sb_x + 12}" y="699" font-size="7.0" fill="#991B1B" font-weight="600">• 2 Security Guards</text>
-  <text x="{sb_x + 12}" y="712" font-size="7.0" fill="#166534" font-weight="600">• 1 Receptionist</text>
-  <text x="{sb_x + 12}" y="727" font-size="7.2" font-weight="800" fill="#0F172A">13 Dedicated Staff Seats</text>
-  <text x="{sb_x + 12}" y="741" font-size="6.9" fill="#9A3412">+ 16 Coworking Guest Seats</text>
-  <line x1="{sb_x + 12}" y1="752" x2="{sb_x + sb_w - 12}" y2="752" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="{sb_x + 12}" y="651" font-size="7.9" font-weight="700" fill="#0F172A">HEADCOUNT &amp; SANCTUARY</text>
+  <text x="{sb_x + 12}" y="666" font-size="6.9" fill="#1E3A8A" font-weight="600">• 7 Core Ops (D1–D7)</text>
+  <text x="{sb_x + 12}" y="679" font-size="6.9" fill="#854D0E" font-weight="600">• 3 Clinical/Admin (S1–S3)</text>
+  <text x="{sb_x + 12}" y="692" font-size="6.9" fill="#991B1B" font-weight="600">• 2 Security Guards</text>
+  <text x="{sb_x + 12}" y="705" font-size="6.9" fill="#166534" font-weight="600">• 1 Receptionist</text>
+  <text x="{sb_x + 12}" y="720" font-size="7.1" font-weight="800" fill="#0F172A">13 Dedicated Staff Seats</text>
+  <text x="{sb_x + 12}" y="733" font-size="6.8" fill="#9A3412">+ 16 Coworking Guest Seats</text>
+  <line x1="{sb_x + 12}" y1="744" x2="{sb_x + sb_w - 12}" y2="744" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- v4.0 Additions -->
-  <text x="{sb_x + 12}" y="768" font-size="8.0" font-weight="700" fill="#0F172A">NEW IN v4.0</text>
-  <text x="{sb_x + 12}" y="784" font-size="6.9" fill="#0F766E" font-weight="600">• Spiritual / Reflection Room</text>
-  <text x="{sb_x + 12}" y="797" font-size="6.6" fill="#334155">  (non-occupational, mats, bench)</text>
-  <text x="{sb_x + 12}" y="812" font-size="6.9" fill="#9D174D" font-weight="600">• Soundproof Therapy &amp;</text>
-  <text x="{sb_x + 12}" y="825" font-size="6.9" fill="#9D174D" font-weight="600">  Chaplaincy (therapist/pastor)</text>
-  <text x="{sb_x + 12}" y="840" font-size="6.9" fill="#6B21A8" font-weight="600">• Staff Rest / Nap Room</text>
-  <text x="{sb_x + 12}" y="853" font-size="6.6" fill="#334155">  (2 bunk beds / 4 berths, lockers)</text>
-  <text x="{sb_x + 12}" y="868" font-size="6.9" fill="#0369A1" font-weight="600">• 10' × 5' Thermal Airlock</text>
-  <text x="{sb_x + 12}" y="882" font-size="6.9" fill="#991B1B" font-weight="600">• 3 outward Fire Exits (N/W/E)</text>
-  <text x="{sb_x + 12}" y="896" font-size="6.6" fill="#334155">• 96' × 62' (5,952 ft² exact)</text>
+  <!-- v4.1 Additions -->
+  <text x="{sb_x + 12}" y="760" font-size="7.9" font-weight="700" fill="#0F172A">v4.0 / v4.1 HIGHLIGHTS</text>
+  <text x="{sb_x + 12}" y="775" font-size="6.8" fill="#0F766E" font-weight="600">• Spiritual / Reflection Room</text>
+  <text x="{sb_x + 12}" y="789" font-size="6.8" fill="#9D174D" font-weight="600">• Soundproof Therapy/Pastor</text>
+  <text x="{sb_x + 12}" y="803" font-size="6.8" fill="#6B21A8" font-weight="600">• Staff Rest (2 Bunk Beds)</text>
+  <text x="{sb_x + 12}" y="817" font-size="6.8" fill="#0369A1" font-weight="600">• 10' × 5' Thermal Airlock</text>
+  <text x="{sb_x + 12}" y="831" font-size="6.8" fill="#991B1B" font-weight="600">• 3 outward Fire Exits (N/W/E)</text>
+  <text x="{sb_x + 12}" y="845" font-size="6.8" fill="#991B1B" font-weight="700">• 6 Fire Extinguishers (FE)</text>
+  <text x="{sb_x + 12}" y="859" font-size="6.8" fill="#334155" font-weight="600">• 17 Waste/Diaper/Recyc. Bins</text>
+  <text x="{sb_x + 12}" y="873" font-size="6.5" fill="#475569">  (Nursing, Hub 2×, Kitchen 2×,</text>
+  <text x="{sb_x + 12}" y="885" font-size="6.5" fill="#475569">  Ops, Conf, Lobby + all rooms)</text>
+  <text x="{sb_x + 12}" y="899" font-size="6.5" fill="#334155">• 96' × 62' (5,952 ft² exact)</text>
 ''')
 
     # ── BOTTOM TITLE BLOCK & HORIZONTAL ZONE LEGEND ─────────────────────────
@@ -953,11 +1010,11 @@ def build_svg() -> str:
 
   <line x1="922" y1="982" x2="922" y2="1130" stroke="#334155" stroke-width="1.2"/>
 
-  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.0</text>
+  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.1</text>
   <text x="946" y="1038" font-size="8.6" fill="#334155">Source Lineage: Issue #9 (SmartDraw, Nov 2024) • LibreOffice Draw (Dec 2024) • Google Antigravity (programmatic SVG render) • Issue #103</text>
   <text x="946" y="1058" font-size="8.4" fill="#475569">License: CC BY 4.0 (Shangrila-VHP)  •  Exact 96' × 62' = 5,952 ft² interior + 64 ft² balcony  •  Scale: 13 px = 1 ft (1/8" = 1'-0")</text>
-  <text x="946" y="1078" font-size="8.4" fill="#475569">Human-Centered Additions: Spiritual Reflection Room • Soundproof Therapy &amp; Chaplaincy • Staff Rest / Nap Room (2 Bunk Beds / 4 Berths)</text>
-  <text x="946" y="1104" font-size="7.8" font-weight="700" fill="#B91C1C">DRAFT DISCLAIMER: Conceptual planning layout only. Consult a licensed architect &amp; engineer prior to construction, acoustic specs, or permitting.</text>
+  <text x="946" y="1078" font-size="8.2" fill="#475569">v4.1 Hygiene &amp; Safety: 17 Waste/Diaper/Recycling Bins across all rooms • 6 Wall-Mounted Fire Extinguishers (FE) • 3 Outward Fire Exits</text>
+  <text x="946" y="1104" font-size="7.8" font-weight="700" fill="#B91C1C">DRAFT DISCLAIMER: Conceptual planning layout only. Consult a licensed architect &amp; engineer prior to construction, fire code, or permitting.</text>
 </svg>
 ''')
     return "\n".join(out)
