@@ -2,3 +2,4 @@
 .continue/
 .continuerc.json
 node_modules/
+dist/
