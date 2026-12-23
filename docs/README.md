@@ -8,7 +8,7 @@ Central index for project documentation, release notes, operating procedures, an
 
 ### `release_notes/`
 Draft and published release notes tracking milestones, engineering updates, and dependency/security maintenance.
-- **Active draft:** [`v1.1.0-draft.md`](release_notes/v1.1.0-draft.md) — succeeds published release [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0).
+- **Latest published:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
 - **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.
 
 ---
