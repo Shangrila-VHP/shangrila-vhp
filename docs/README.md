@@ -1,0 +1,39 @@
+# Documentation Hub — `shangrila-vhp`
+
+Central index for project documentation, release notes, operating procedures, and technical specifications — aligned with the cross-repository `docs/` structure used across sibling repos (`asi.surge.sh`, `kc-spineguard`, `personal-growth`).
+
+---
+
+## Current Contents
+
+### `release_notes/`
+Draft and published release notes tracking milestones, engineering updates, and dependency/security maintenance.
+- **Active draft:** [`v1.0.0-draft.md`](release_notes/v1.0.0-draft.md) — succeeds published release `01-29-2026`.
+- **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.
+
+---
+
+## Recommended Future Structure
+
+As the project grows, the following folders and files fit cleanly alongside `release_notes/`:
+
+- **`docs/forward_tasks.md`** — Forward task backlog/tracker following the `git-forward-tasks-tracker` convention.
+- **`docs/SOPs/`** — Standard Operating Procedures, such as:
+  - Deploying the static site to `svhp.surge.sh`
+  - Syncing the Google Sheets budget to `README.md`
+  - Running CAD, Blender rendering, and 3D-printing workflows
+- **`docs/specifications/`** — Shelter architecture specs, modular hinge/door dimensions, earthen construction & material specs, and pilot site requirements.
+- **`docs/tech_guide/`** — Technical guides and evaluation frameworks (e.g., tooling setup, web build and deployment notes).
+
+---
+
+## Existing Documentation (Kept in Place)
+
+These documents remain at their original paths to preserve existing links:
+
+- [README.md](../README.md) — Mission, vision, roadmap, progress gallery, and single-site budget overview.
+- [PHILOSOPHY.md](../PHILOSOPHY.md) — Core project philosophy ("internal reform first").
+- [plans/plans.md](../plans/plans.md) — DIY shelter plans documentation.
+- [design-CAD-scripting/CAD-software-comparison.md](../design-CAD-scripting/CAD-software-comparison.md) — CAD software comparison table.
+- [design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md](../design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md) — Guide for running Blender Python scripts.
+- [days-of-devops-86dvhrjzj/](../days-of-devops-86dvhrjzj/) — Historical DevOps logs and procedural notes.
