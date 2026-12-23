@@ -798,6 +798,34 @@ blockquote cite {
     font-weight: bold;
 }
 
+/* Blueprint Showcase */
+.blueprint-showcase h2 span {
+    color: var(--primary);
+}
+
+.blueprint-frame {
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.blueprint-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.5rem;
+    background: #f8fafc;
+}
+
+.blueprint-note {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.blueprint-note .btn-link {
+    margin-top: 0;
+    margin-left: 0.5rem;
+}
+
 /* Sister Projects */
 .sister-card {
     transition: transform 0.3s ease;

@@ -106,6 +106,10 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ![Latest Prototype](img/web/Prototype_Snapshot_20250621_1040UTC.webp)
 *Prototype created using TinkerCAD and 3D-printed (June 21, 2025).*
 
+### Head Office Conceptual Floor Plan (`v4.2`)
+[![Shangrila-VHP Head Office Conceptual Floor Plan v4.2](design-CAD-scripting/floor-plans/vhp-head-office-v4.svg)](design-CAD-scripting/floor-plans/README.md)
+*To-scale (`13 px = 1 ft`) conceptual `96' × 62'` (`5,952 ft²` + `64 ft²` balcony) blueprint — see [Space Program & editing guide](design-CAD-scripting/floor-plans/README.md). Conceptual layout only; consult a licensed architect and engineer before construction or permitting.*
+
 ### Prototyping History
 - **Pizza Box Model**: The very first conceptualization used recycled materials.
 - **TinkerCAD & 3D Printing**: Transitioned to digital design and physical scale models.
