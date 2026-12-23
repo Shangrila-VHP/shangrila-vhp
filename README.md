@@ -15,8 +15,8 @@ They heal because:
 
 — [Copilot by Microsoft](https://copilot.microsoft.com/)
 
-![Latest Prototype](img/2025/06-2025/06-21-2025/Prototype_Snapshot_20250621_1040UTC.jpg)
-*Prototype created using TinkerCAD and 3D-printed (June 21, 2025).*
+![Shangrila-VHP Global Healing Eco-Community Vision](img/web/shangrila-vhp-vision-banner.webp)
+*Conceptual vision: modular, earth-sheltered 3D-printed rammed-earth healing communities designed to scale affordably worldwide.*
 
 ---
 
@@ -96,6 +96,15 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ---
 
 ## Progress Gallery
+
+### Concept Vision Renders
+| Earthship-Inspired Shelter | Community Garden | Healing Environment |
+| :---: | :---: | :---: |
+| ![Earthship-inspired front view](img/web/earthship-inspired-front-view.webp) | ![Community garden](img/web/community-garden-by-copilot.webp) | ![Healing environment for yoga](img/web/healing_env_yoga_for_healing_copilot.webp) |
+
+### Physical Prototype
+![Latest Prototype](img/web/Prototype_Snapshot_20250621_1040UTC.webp)
+*Prototype created using TinkerCAD and 3D-printed (June 21, 2025).*
 
 ### Prototyping History
 - **Pizza Box Model**: The very first conceptualization used recycled materials.
