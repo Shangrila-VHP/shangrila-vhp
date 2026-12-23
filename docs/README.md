@@ -8,6 +8,7 @@ Central index for project documentation, release notes, operating procedures, an
 
 ### `release_notes/`
 Draft and published release notes tracking milestones, engineering updates, and dependency/security maintenance.
+- **In progress (Draft):** [`v1.2.0-draft.md`](release_notes/v1.2.0-draft.md) — Head Office conceptual floor plan (`v4.2`) & residences planning.
 - **Latest published:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
 - **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.
 
@@ -38,6 +39,6 @@ These documents remain at their original paths to preserve existing links:
 - [PHILOSOPHY.md](../PHILOSOPHY.md) — Core project philosophy ("internal reform first").
 - [plans/plans.md](../plans/plans.md) — DIY shelter plans documentation.
 - [design-CAD-scripting/CAD-software-comparison.md](../design-CAD-scripting/CAD-software-comparison.md) — CAD software comparison table.
-- [design-CAD-scripting/floor-plans/README.md](../design-CAD-scripting/floor-plans/README.md) — Shangrila-VHP Head Office conceptual floor plan (`v4.1` open-source SVG: Spiritual Room, Soundproof Therapy/Chaplaincy, Staff Bunk Rest, 17 bins & 6 fire extinguishers).
+- [design-CAD-scripting/floor-plans/README.md](../design-CAD-scripting/floor-plans/README.md) — Shangrila-VHP Head Office conceptual floor plan (`v4.2` open-source SVG: Spiritual Room, Soundproof Therapy/Chaplaincy, Soundproof Staff Bunk Rest, 17 bins & 6 fire extinguishers).
 - [design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md](../design-CAD-scripting/blender/HOW-TO-RUN-BLENDER-SCRIPTS.md) — Guide for running Blender Python scripts.
 - [days-of-devops-86dvhrjzj/](../days-of-devops-86dvhrjzj/) — Historical DevOps logs and procedural notes.

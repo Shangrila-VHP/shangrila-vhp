@@ -1,14 +1,16 @@
-# Shangrila-VHP Head Office — Floor Plan Blueprint (`v4.1`)
+# Shangrila-VHP Head Office — Floor Plan Blueprint (`v4.2`)
 
-To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectural floor plan for the **Shangrila-VHP Head Office**, uniting the dignity-first layout ideas from the November 2024 SmartDraw walkthrough, the December 2024 LibreOffice Draw Conference Room session, and the `v2.0`–`v4.1` spiritual, mental-health, staff-rest, hygiene, fire-safety, thermal-comfort, and security upgrades from [Issue #103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103).
+To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectural floor plan for the **Shangrila-VHP Head Office**, uniting the dignity-first layout ideas from the November 2024 SmartDraw walkthrough, the December 2024 LibreOffice Draw Conference Room session, and the `v2.0`–`v4.2` spiritual, mental-health, soundproof staff-rest, hygiene, fire-safety, thermal-comfort, and security upgrades from [Issue #103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103).
 
 > **Disclaimer:** This is a **conceptual planning layout** for visioning, collaboration, and grant discussion. Always consult a **licensed architect and engineer** before leasing, permitting, constructing, acoustic-rating, or modifying any physical structure.
 
-![Shangrila-VHP Head Office Floor Plan v4.1](./vhp-head-office-v4.svg)
+![Shangrila-VHP Head Office Floor Plan v4.2](./vhp-head-office-v4.svg)
 
 ---
 
-## What Changed in `v4.0` / `v4.1`
+## What Changed in `v4.0`–`v4.2`
+
+- **Soundproof Staff Rest / Nap Room (`v4.2`):** Added matching **STC double-wall acoustic perimeter** (dashed crimson liner) and acoustic door treatment to the **Staff Rest / Nap Room** (matching Soundproof Therapy & Chaplaincy) so resting staff are shielded from hallway, kitchenette, and office noise. Shifted the 4 personal lockers and waste bin cleanly inside the acoustic wall line.
 
 - **Waste, Diaper & Recycling Bins (`v4.1`, `17×` total):** Kept the `2` washroom vanity bins and added `15` bins across all rooms — **Nursing & Family Room** (directly beside Changing Table), **Make Space Collaboration Hub** (`2×`), **Kitchenette** (`BIN` + `REC`), **Core Staff Ops Suite**, **Conference Room**, **Reception Lobby** (near entrance on wall next to Security Office), **Clinical/Admin**, **Security Office**, **Intake/Huddle**, **Resource Library**, **Staff Rest / Nap Room**, **Soundproof Therapy & Chaplaincy**, and **Spiritual & Reflection Room** (beside Water/Texts alcove).
 - **6 Wall-Mounted Fire Extinguishers (`v4.1`, red `FE` markers):** Placed at the Kitchenette/North Fire Exit junction, Upper E–W Hallway (between Staff Rest & Core Ops), West Care Egress Hall near West Fire Exit, Main E–W Care Corridor (near Storage & Clinical), Secured NE Vestibule near Conference Room, and Reception/Security wall near Keycard Door & East Fire Exit.
@@ -27,7 +29,7 @@ To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectur
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Gender-Neutral Washroom & Shower Suite** | Dignity & Family | `24' × 21'` | `504` | Shared | 3 enclosed private stalls (**no urinals**), grab bars, 3 vanity sinks + 2 waste bins, 2 spaced showers (`1.5'` gap + non-slip mats), privacy baffle, wall-mounted bench + plants, diaper station, `5' Wheelchair Clearance` |
 | **Kitchenette & Dining Lounge** | Community | `14' × 21'` | `294` | Shared | West counter (fridge, sinks, soup/coffee), two 4-seat round dining tables, north window, corridor **large biophilic plant** |
-| **Staff Rest / Nap Room** *(NEW)* | Staff Care | `12' × 21'` | `252` | **4 Berths** | **2 bunk beds** w/ pillows, blankets, ladders & privacy curtains, 4 personal lockers, quiet chair, nightstand, blackout-shaded north window, acoustic door |
+| **Staff Rest / Nap Room** *(STC)* | Staff Care | `12' × 21'` | `252` | **4 Berths** | **STC double-wall soundproof**; **2 bunk beds** w/ pillows, blankets, ladders & privacy curtains, 4 personal lockers, quiet chair, nightstand, blackout-shaded north window, acoustic door |
 | **Core Staff Ops Suite** | Core Staff | `18' × 21'` | `378` | **7 Staff (`D1–D7`)** | Dedicated desks w/ monitors, north daylight window, wide center aisle, print/reference credenza |
 | **Conference & Presentation Room** | Meeting | `24' × 21'` | `504` | Meeting | Dec 1 LibreOffice Draw layout: north projector, presenter zone, 8-seat table, 3-station laptop bar, sliding glass doors to east balcony |
 | **Nursing / Breastfeeding & Family Room** | Dignity & Family | `16' × 14'` | `224` | Shared | Private direct door off care hall, west daylight window, 2 armchairs + side table, changing table, plant |
@@ -48,7 +50,7 @@ To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectur
 
 ## Versions & Design Lineage
 
-- **Current Blueprint (`v4.1`):** [`vhp-head-office-v4.svg`](./vhp-head-office-v4.svg) • [`generate_vhp_head_office_v4.py`](./generate_vhp_head_office_v4.py)
+- **Current Blueprint (`v4.2`):** [`vhp-head-office-v4.svg`](./vhp-head-office-v4.svg) • [`generate_vhp_head_office_v4.py`](./generate_vhp_head_office_v4.py)
 - **Previous Drafts (historical):** [`v3.0`](./vhp-head-office-v3.svg) • [`v2.0`](./vhp-head-office-v2.svg) • [`v1.0`](./vhp-head-office-v1.svg)
 - **Rendered by:** Google Antigravity (programmatic SVG render)
 - **Tracking Issue:** [Issue #103 — Shangrila-VHP Head Office room layout & open-source SVG blueprint](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103)

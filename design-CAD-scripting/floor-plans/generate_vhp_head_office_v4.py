@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the to-scale (13 px = 1 ft) Shangrila-VHP Head Office Floor Plan v4.0 SVG.
+"""Generate the to-scale (13 px = 1 ft) Shangrila-VHP Head Office Floor Plan v4.2 SVG.
 
 Usage:
     python design-CAD-scripting/floor-plans/generate_vhp_head_office_v4.py
@@ -7,7 +7,10 @@ Usage:
 Outputs:
     design-CAD-scripting/floor-plans/vhp-head-office-v4.svg
 
-Key v4.0 upgrades (Issue #103):
+Key v4.0–v4.2 upgrades (Issue #103):
+    - v4.2: Added STC soundproof double-wall perimeter & acoustic door styling to the
+      Staff Rest / Nap Room (matching Soundproof Therapy & Chaplaincy)
+    - v4.1: Added 15 room waste/diaper/recycling bins (17 total) & 6 fire extinguishers (FE)
     - Expanded 96' x 62' envelope (5,952 sq ft interior + 64 sq ft balcony)
     - NEW Spiritual & Quiet Reflection Room (286 sq ft, non-occupational sanctuary:
       prayer/meditation mats, reflection bench, calm book/water alcove, zero screens)
@@ -420,8 +423,8 @@ def build_svg() -> str:
   <rect x="18" y="18" width="{CANVAS_W - 36}" height="{CANVAS_H - 36}" fill="none" stroke="#94A3B8" stroke-width="0.6"/>
 
   <!-- Top Header Strip -->
-  <text x="{OX}" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.1)</text>
-  <text x="{OX + 605}" y="40" font-size="9.5" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual • Soundproof • Staff Bunk Rest • Bins (17×) • Fire Extinguishers (6×) • Issue #103</text>
+  <text x="{OX}" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.2)</text>
+  <text x="{OX + 605}" y="40" font-size="9.5" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual • Soundproof Therapy &amp; Staff Rest • Bins (17×) • FE (6×) • Issue #103</text>
 ''')
 
     # ── ROOM ZONE FILLS ─────────────────────────────────────────────────────
@@ -523,21 +526,24 @@ def build_svg() -> str:
     out.append(room_label(35.2, 17.6, ["KITCHENETTE &", "DINING"], "14' × 21' • 294 ft²", "", "#FFF7ED", font_size=8.1))
 
     # ── 3. STAFF REST / NAP ROOM — BUNK BEDS (42..54, 0..21 = 252 ft²) ──────
-    out.append("\n  <!-- ═══ 3. STAFF REST / NAP ROOM (252 sq ft — 2 Bunk Beds / 4 Berths) ═══ -->")
+    out.append("\n  <!-- ═══ 3. STAFF REST / NAP ROOM (252 sq ft — 2 Bunk Beds / 4 Berths, Soundproof STC) ═══ -->")
+    # Inner acoustic insulation lining (matching Soundproof Therapy & Chaplaincy)
+    staff_rest_acoustic = [(42.45, 0.45), (53.55, 0.45), (53.55, 20.55), (42.45, 20.55)]
+    out.append(f'  <polygon points="{pts_str(staff_rest_acoustic)}" fill="none" stroke="#BE185D" stroke-width="1.5" stroke-dasharray="5,3"/>')
     # 2 Bunk Beds (each 3.4' x 6.6', 2 berths each = 4 berths) with privacy curtains
     out.append(bunk_bed(42.8, 2.0, 3.4, 6.6, "Bunk 1"))
     out.append(bunk_bed(49.4, 2.0, 3.4, 6.6, "Bunk 2"))
     # Small bedside nightstand between bunks
     out.append(f'  <rect x="{fx(47.1):.1f}" y="{fy(2.2):.1f}" width="{fw(1.5):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FAF5FF" stroke="#7E22CE" stroke-width="1.0"/>')
     out.append(f'  <circle cx="{fx(47.85):.1f}" cy="{fy(2.95):.1f}" r="2.8" fill="#FDE68A" stroke="#92400E" stroke-width="0.7"/>')
-    # Personal Staff Lockers along SW wall (4 compartments)
-    out.append(f'  <rect x="{fx(42.35):.1f}" y="{fy(12.2):.1f}" width="{fw(1.8):.1f}" height="{fw(7.6):.1f}" fill="#E9D5FF" stroke="#6B21A8" stroke-width="1.2"/>')
+    # Personal Staff Lockers along SW wall (4 compartments, shifted inside acoustic liner)
+    out.append(f'  <rect x="{fx(42.65):.1f}" y="{fy(12.2):.1f}" width="{fw(1.8):.1f}" height="{fw(7.6):.1f}" fill="#E9D5FF" stroke="#6B21A8" stroke-width="1.2"/>')
     for ly in [14.1, 16.0, 17.9]:
-        out.append(f'  <line x1="{fx(42.35):.1f}" y1="{fy(ly):.1f}" x2="{fx(44.15):.1f}" y2="{fy(ly):.1f}" stroke="#6B21A8" stroke-width="0.8"/>')
-    out.append(f'  <text x="{fx(43.25):.1f}" y="{fy(16.0):.1f}" text-anchor="middle" font-size="5.6" font-weight="700" fill="#581C87" transform="rotate(-90,{fx(43.25):.1f},{fy(16.0):.1f})">4 Staff Lockers</text>')
+        out.append(f'  <line x1="{fx(42.65):.1f}" y1="{fy(ly):.1f}" x2="{fx(44.45):.1f}" y2="{fy(ly):.1f}" stroke="#6B21A8" stroke-width="0.8"/>')
+    out.append(f'  <text x="{fx(43.55):.1f}" y="{fy(16.0):.1f}" text-anchor="middle" font-size="5.6" font-weight="700" fill="#581C87" transform="rotate(-90,{fx(43.55):.1f},{fy(16.0):.1f})">4 Staff Lockers</text>')
     # Quiet chair / blanket rack on east wall
     out.append(armchair(51.8, 16.2, "W", "#F3E8FF", "#6B21A8", "#D8B4FE"))
-    out.append(room_label(48.0, 11.8, ["STAFF REST /", "NAP ROOM"], "12' × 21' • 252 ft²", "2 BUNKS • QUIET", "#F3E8FF", badge_color="#6B21A8", font_size=8.3))
+    out.append(room_label(48.0, 11.8, ["STAFF REST /", "NAP ROOM"], "12' × 21' • 252 ft²", "2 BUNKS • SOUNDPROOF", "#F3E8FF", badge_color="#9D174D", font_size=8.3))
 
     # ── 4. CORE STAFF OPERATIONS SUITE (54..72, 0..21 = 378 ft² — 7 DESKS!) ─
     out.append("\n  <!-- ═══ 4. CORE STAFF OPERATIONS SUITE (378 sq ft — 7 DEDICATED WORKSTATIONS) ═══ -->")
@@ -763,9 +769,9 @@ def build_svg() -> str:
     out.append(door_swing(14.0, 40, 3.0, 90, 0, "#9D174D", "#BE185D"))
     # Kitchenette wide opening
     out.append(wall_opening(33.0, 21, 37.5, 21, "#FFF7ED"))
-    # Staff Rest / Nap Room quiet acoustic door
+    # Staff Rest / Nap Room quiet acoustic STC door
     out.append(wall_opening(46.8, 21, 49.8, 21, "#F3E8FF"))
-    out.append(door_swing(46.8, 21, 3.0, 270, 0, "#6B21A8"))
+    out.append(door_swing(46.8, 21, 3.0, 270, 0, "#9D174D", "#BE185D"))
     # Core Staff Ops door
     out.append(wall_opening(61.5, 21, 64.5, 21, "#DBEAFE"))
     out.append(door_swing(61.5, 21, 3.0, 270, 0))
@@ -848,7 +854,7 @@ def build_svg() -> str:
     out.append(waste_bin(72.6, 46.6, "BIN"))                                         # Security Office
     out.append(waste_bin(76.5, 21.6, "BIN"))                                         # Intake / Huddle Room
     out.append(waste_bin(52.2, 46.5, "BIN"))                                         # Resource Library
-    out.append(waste_bin(44.5, 19.3, "BIN"))                                         # Staff Rest / Nap Room
+    out.append(waste_bin(44.8, 19.1, "BIN"))                                         # Staff Rest / Nap Room
     out.append(waste_bin(13.8, 43.8, "BIN"))                                         # Soundproof Therapy & Chaplaincy
     out.append(waste_bin(4.0, 59.7, "BIN"))                                          # Spiritual & Reflection Room (by Water/Texts)
 
@@ -944,7 +950,7 @@ def build_svg() -> str:
   <text x="{sb_x + 12}" y="395" font-size="8.0" font-weight="700" fill="#0F172A">AREA SUMMARY (ft²)</text>
   <text x="{sb_x + 12}" y="409" font-size="6.9" fill="#334155">Washroom &amp; Showers</text><text x="{sb_x + sb_w - 10}" y="409" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
   <text x="{sb_x + 12}" y="421" font-size="6.9" fill="#334155">Kitchenette &amp; Dining</text><text x="{sb_x + sb_w - 10}" y="421" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">294</text>
-  <text x="{sb_x + 12}" y="433" font-size="6.9" fill="#6B21A8" font-weight="700">Staff Rest (2 Bunks)</text><text x="{sb_x + sb_w - 10}" y="433" text-anchor="end" font-size="6.9" font-weight="700" fill="#6B21A8">252</text>
+  <text x="{sb_x + 12}" y="433" font-size="6.9" fill="#6B21A8" font-weight="700">Staff Rest (Bunks, STC)</text><text x="{sb_x + sb_w - 10}" y="433" text-anchor="end" font-size="6.9" font-weight="700" fill="#6B21A8">252</text>
   <text x="{sb_x + 12}" y="445" font-size="6.9" fill="#1E3A8A" font-weight="600">Core Staff Ops (7 desks)</text><text x="{sb_x + sb_w - 10}" y="445" text-anchor="end" font-size="6.9" font-weight="700" fill="#1E3A8A">378</text>
   <text x="{sb_x + 12}" y="457" font-size="6.9" fill="#334155">Conference Room</text><text x="{sb_x + sb_w - 10}" y="457" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
   <text x="{sb_x + 12}" y="469" font-size="6.9" fill="#334155">Nursing &amp; Family</text><text x="{sb_x + sb_w - 10}" y="469" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">224</text>
@@ -973,11 +979,11 @@ def build_svg() -> str:
   <text x="{sb_x + 12}" y="733" font-size="6.8" fill="#9A3412">+ 16 Coworking Guest Seats</text>
   <line x1="{sb_x + 12}" y1="744" x2="{sb_x + sb_w - 12}" y2="744" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- v4.1 Additions -->
-  <text x="{sb_x + 12}" y="760" font-size="7.9" font-weight="700" fill="#0F172A">v4.0 / v4.1 HIGHLIGHTS</text>
+  <!-- v4.2 Additions -->
+  <text x="{sb_x + 12}" y="760" font-size="7.9" font-weight="700" fill="#0F172A">v4.0 – v4.2 HIGHLIGHTS</text>
   <text x="{sb_x + 12}" y="775" font-size="6.8" fill="#0F766E" font-weight="600">• Spiritual / Reflection Room</text>
   <text x="{sb_x + 12}" y="789" font-size="6.8" fill="#9D174D" font-weight="600">• Soundproof Therapy/Pastor</text>
-  <text x="{sb_x + 12}" y="803" font-size="6.8" fill="#6B21A8" font-weight="600">• Staff Rest (2 Bunk Beds)</text>
+  <text x="{sb_x + 12}" y="803" font-size="6.8" fill="#9D174D" font-weight="600">• Soundproof Staff Rest (2 Bunks)</text>
   <text x="{sb_x + 12}" y="817" font-size="6.8" fill="#0369A1" font-weight="600">• 10' × 5' Thermal Airlock</text>
   <text x="{sb_x + 12}" y="831" font-size="6.8" fill="#991B1B" font-weight="600">• 3 outward Fire Exits (N/W/E)</text>
   <text x="{sb_x + 12}" y="845" font-size="6.8" fill="#991B1B" font-weight="700">• 6 Fire Extinguishers (FE)</text>
@@ -998,7 +1004,7 @@ def build_svg() -> str:
   <rect x="62" y="1068" width="16" height="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1"/><text x="84" y="1078" font-size="8.2" fill="#0F766E" font-weight="600">Spiritual / Quiet Reflection (Non-Occupational)</text>
   <rect x="62" y="1090" width="16" height="12" fill="#FCE7F3" stroke="#9D174D" stroke-width="1"/><text x="84" y="1100" font-size="8.2" fill="#9D174D" font-weight="600">Soundproof Therapy &amp; Chaplaincy (Therapist / Pastor)</text>
 
-  <rect x="348" y="1024" width="16" height="12" fill="#F3E8FF" stroke="#6B21A8" stroke-width="1"/><text x="370" y="1034" font-size="8.2" fill="#6B21A8" font-weight="600">Staff Rest / Nap Room (2 Bunk Beds)</text>
+  <rect x="348" y="1024" width="16" height="12" fill="#F3E8FF" stroke="#6B21A8" stroke-width="1"/><text x="370" y="1034" font-size="8.2" fill="#6B21A8" font-weight="600">Staff Rest / Nap Room (2 Bunks, Soundproof)</text>
   <rect x="348" y="1046" width="16" height="12" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1"/><text x="370" y="1056" font-size="8.2" fill="#1E3A8A" font-weight="600">Core Staff Ops Suite (7 Desks)</text>
   <rect x="348" y="1068" width="16" height="12" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1"/><text x="370" y="1078" font-size="8.2" fill="#1E293B">Clinical/Admin (3 Staff) &amp; Storage</text>
   <rect x="348" y="1090" width="16" height="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="1"/><text x="370" y="1100" font-size="8.2" fill="#1E293B">Coworking Hub (16 Guests) / Kitchen / Library</text>
@@ -1010,10 +1016,10 @@ def build_svg() -> str:
 
   <line x1="922" y1="982" x2="922" y2="1130" stroke="#334155" stroke-width="1.2"/>
 
-  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.1</text>
+  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.2</text>
   <text x="946" y="1038" font-size="8.6" fill="#334155">Source Lineage: Issue #9 (SmartDraw, Nov 2024) • LibreOffice Draw (Dec 2024) • Google Antigravity (programmatic SVG render) • Issue #103</text>
   <text x="946" y="1058" font-size="8.4" fill="#475569">License: CC BY 4.0 (Shangrila-VHP)  •  Exact 96' × 62' = 5,952 ft² interior + 64 ft² balcony  •  Scale: 13 px = 1 ft (1/8" = 1'-0")</text>
-  <text x="946" y="1078" font-size="8.2" fill="#475569">v4.1 Hygiene &amp; Safety: 17 Waste/Diaper/Recycling Bins across all rooms • 6 Wall-Mounted Fire Extinguishers (FE) • 3 Outward Fire Exits</text>
+  <text x="946" y="1078" font-size="8.2" fill="#475569">v4.2 Acoustics, Hygiene &amp; Safety: Soundproof Therapy &amp; Staff Rest (STC) • 17 Bins • 6 Fire Extinguishers (FE) • 3 Outward Fire Exits</text>
   <text x="946" y="1104" font-size="7.8" font-weight="700" fill="#B91C1C">DRAFT DISCLAIMER: Conceptual planning layout only. Consult a licensed architect &amp; engineer prior to construction, fire code, or permitting.</text>
 </svg>
 ''')

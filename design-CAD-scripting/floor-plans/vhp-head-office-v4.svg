@@ -22,8 +22,8 @@
   <rect x="18" y="18" width="1624" height="1144" fill="none" stroke="#94A3B8" stroke-width="0.6"/>
 
   <!-- Top Header Strip -->
-  <text x="88" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.1)</text>
-  <text x="693" y="40" font-size="9.5" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual • Soundproof • Staff Bunk Rest • Bins (17×) • Fire Extinguishers (6×) • Issue #103</text>
+  <text x="88" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP HEAD OFFICE — CONCEPTUAL FLOOR PLAN (v4.2)</text>
+  <text x="693" y="40" font-size="9.5" fill="#475569">96' × 62' (5,952 ft² + 64 ft² Balcony)  •  Spiritual • Soundproof Therapy &amp; Staff Rest • Bins (17×) • FE (6×) • Issue #103</text>
 
   <!-- Room & Corridor Zone Fills (Exact Disjoint Polygons) -->
   <polygon id="zone-Washroom" points="88.0,102.0 400.0,102.0 400.0,375.0 88.0,375.0" fill="#E0F2FE"/>
@@ -222,23 +222,24 @@
   <text x="545.6" y="340.9" text-anchor="middle" font-size="7.6" font-weight="500" fill="#475569">14' × 21' • 294 ft²</text>
 </g>
 
-  <!-- ═══ 3. STAFF REST / NAP ROOM (252 sq ft — 2 Bunk Beds / 4 Berths) ═══ -->
+  <!-- ═══ 3. STAFF REST / NAP ROOM (252 sq ft — 2 Bunk Beds / 4 Berths, Soundproof STC) ═══ -->
+  <polygon points="639.9,107.8 784.1,107.8 784.1,369.2 639.9,369.2" fill="none" stroke="#BE185D" stroke-width="1.5" stroke-dasharray="5,3"/>
 <g class="bunk-bed">  <rect x="644.4" y="128.0" width="44.2" height="85.8" rx="3" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.6"/>  <rect x="646.4" y="153.7" width="40.2" height="56.6" rx="2" fill="#E9D5FF" stroke="#7E22CE" stroke-width="0.9"/>  <rect x="648.4" y="132.0" width="18.6" height="17.2" rx="2.5" fill="#FAF5FF" stroke="#7E22CE" stroke-width="0.85"/>  <rect x="667.4" y="132.0" width="18.6" height="17.2" rx="2.5" fill="#FAF5FF" stroke="#7E22CE" stroke-width="0.85"/>  <line x1="691.1" y1="130.0" x2="691.1" y2="211.8" stroke="#9333EA" stroke-width="1.1" stroke-dasharray="3,2"/>  <rect x="655.4" y="212.8" width="22.1" height="4" fill="#A855F7" stroke="#581C87" stroke-width="0.7"/>  <text x="666.5" y="181.2" text-anchor="middle" font-size="6.0" font-weight="700" fill="#581C87">Bunk 1</text>  <text x="666.5" y="193.2" text-anchor="middle" font-size="5.2" fill="#6B21A8">(2 Berths)</text></g>
 <g class="bunk-bed">  <rect x="730.2" y="128.0" width="44.2" height="85.8" rx="3" fill="#FFFFFF" stroke="#6B21A8" stroke-width="1.6"/>  <rect x="732.2" y="153.7" width="40.2" height="56.6" rx="2" fill="#E9D5FF" stroke="#7E22CE" stroke-width="0.9"/>  <rect x="734.2" y="132.0" width="18.6" height="17.2" rx="2.5" fill="#FAF5FF" stroke="#7E22CE" stroke-width="0.85"/>  <rect x="753.2" y="132.0" width="18.6" height="17.2" rx="2.5" fill="#FAF5FF" stroke="#7E22CE" stroke-width="0.85"/>  <line x1="776.9" y1="130.0" x2="776.9" y2="211.8" stroke="#9333EA" stroke-width="1.1" stroke-dasharray="3,2"/>  <rect x="741.2" y="212.8" width="22.1" height="4" fill="#A855F7" stroke="#581C87" stroke-width="0.7"/>  <text x="752.3" y="181.2" text-anchor="middle" font-size="6.0" font-weight="700" fill="#581C87">Bunk 2</text>  <text x="752.3" y="193.2" text-anchor="middle" font-size="5.2" fill="#6B21A8">(2 Berths)</text></g>
   <rect x="700.3" y="130.6" width="19.5" height="19.5" rx="2" fill="#FAF5FF" stroke="#7E22CE" stroke-width="1.0"/>
   <circle cx="710.1" cy="140.3" r="2.8" fill="#FDE68A" stroke="#92400E" stroke-width="0.7"/>
-  <rect x="638.6" y="260.6" width="23.4" height="98.8" fill="#E9D5FF" stroke="#6B21A8" stroke-width="1.2"/>
-  <line x1="638.6" y1="285.3" x2="661.9" y2="285.3" stroke="#6B21A8" stroke-width="0.8"/>
-  <line x1="638.6" y1="310.0" x2="661.9" y2="310.0" stroke="#6B21A8" stroke-width="0.8"/>
-  <line x1="638.6" y1="334.7" x2="661.9" y2="334.7" stroke="#6B21A8" stroke-width="0.8"/>
-  <text x="650.2" y="310.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#581C87" transform="rotate(-90,650.2,310.0)">4 Staff Lockers</text>
+  <rect x="642.4" y="260.6" width="23.4" height="98.8" fill="#E9D5FF" stroke="#6B21A8" stroke-width="1.2"/>
+  <line x1="642.4" y1="285.3" x2="665.9" y2="285.3" stroke="#6B21A8" stroke-width="0.8"/>
+  <line x1="642.4" y1="310.0" x2="665.9" y2="310.0" stroke="#6B21A8" stroke-width="0.8"/>
+  <line x1="642.4" y1="334.7" x2="665.9" y2="334.7" stroke="#6B21A8" stroke-width="0.8"/>
+  <text x="654.1" y="310.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#581C87" transform="rotate(-90,654.1,310.0)">4 Staff Lockers</text>
 <g transform="translate(761.4,312.6) rotate(270)"><rect x="-16.9" y="-15.6" width="33.8" height="31.2" rx="4.5" fill="#F3E8FF" stroke="#6B21A8" stroke-width="1.3"/><rect x="-13.4" y="-12.8" width="26.8" height="23.2" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" stroke="#6B21A8" stroke-width="0.85"/><rect x="-16.9" y="10.1" width="33.8" height="5.5" rx="2" fill="#D8B4FE" stroke="#6B21A8" stroke-width="0.95"/></g>
 <g class="room-label">
   <rect x="668.5" y="231.7" width="87.1" height="48.2" rx="4" fill="#F3E8FF" fill-opacity="0.91" stroke="none"/>
   <text x="712.0" y="240.0" text-anchor="middle" font-size="8.3" font-weight="700" fill="#0F172A">STAFF REST /</text>
   <text x="712.0" y="250.3" text-anchor="middle" font-size="8.3" font-weight="700" fill="#0F172A">NAP ROOM</text>
   <text x="712.0" y="260.6" text-anchor="middle" font-size="7.6" font-weight="500" fill="#475569">12' × 21' • 252 ft²</text>
-  <text x="712.0" y="270.9" text-anchor="middle" font-size="6.8" font-weight="700" fill="#6B21A8">2 BUNKS • QUIET</text>
+  <text x="712.0" y="270.9" text-anchor="middle" font-size="6.8" font-weight="700" fill="#9D174D">2 BUNKS • SOUNDPROOF</text>
 </g>
 
   <!-- ═══ 4. CORE STAFF OPERATIONS SUITE (378 sq ft — 7 DEDICATED WORKSTATIONS) ═══ -->
@@ -654,7 +655,7 @@
 <g class="door">  <path d="M 270.0 661.0 A 39.0 39.0 0 0 0 309.0 622.0" fill="none" stroke="#BE185D" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="270.0" y1="622.0" x2="270.0" y2="661.0" stroke="#9D174D" stroke-width="2.4" stroke-linecap="round"/></g>
 <line x1="517.0" y1="375.0" x2="575.5" y2="375.0" stroke="#FFF7ED" stroke-width="7.0" stroke-linecap="butt"/>
 <line x1="696.4" y1="375.0" x2="735.4" y2="375.0" stroke="#F3E8FF" stroke-width="7.0" stroke-linecap="butt"/>
-<g class="door">  <path d="M 696.4 336.0 A 39.0 39.0 0 0 1 735.4 375.0" fill="none" stroke="#64748B" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="696.4" y1="375.0" x2="696.4" y2="336.0" stroke="#6B21A8" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="door">  <path d="M 696.4 336.0 A 39.0 39.0 0 0 1 735.4 375.0" fill="none" stroke="#BE185D" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="696.4" y1="375.0" x2="696.4" y2="336.0" stroke="#9D174D" stroke-width="2.4" stroke-linecap="round"/></g>
 <line x1="887.5" y1="375.0" x2="926.5" y2="375.0" stroke="#DBEAFE" stroke-width="7.0" stroke-linecap="butt"/>
 <g class="door">  <path d="M 887.5 336.0 A 39.0 39.0 0 0 1 926.5 375.0" fill="none" stroke="#64748B" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="887.5" y1="375.0" x2="887.5" y2="336.0" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></g>
 <line x1="1030.5" y1="375.0" x2="1069.5" y2="375.0" stroke="#EEF2FF" stroke-width="7.0" stroke-linecap="butt"/>
@@ -720,7 +721,7 @@
 <g class="waste-bin">  <rect x="1031.8" y="707.8" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="1038.6" y="717.8" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="1082.5" y="382.8" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="1089.3" y="392.8" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="766.6" y="706.5" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="773.4" y="716.5" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
-<g class="waste-bin">  <rect x="666.5" y="352.9" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="673.3" y="362.9" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
+<g class="waste-bin">  <rect x="670.4" y="350.3" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="677.2" y="360.3" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="267.4" y="671.4" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="274.2" y="681.4" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="140.0" y="878.1" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="146.8" y="888.1" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 
@@ -980,7 +981,7 @@
   <text x="1448" y="395" font-size="8.0" font-weight="700" fill="#0F172A">AREA SUMMARY (ft²)</text>
   <text x="1448" y="409" font-size="6.9" fill="#334155">Washroom &amp; Showers</text><text x="1630" y="409" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
   <text x="1448" y="421" font-size="6.9" fill="#334155">Kitchenette &amp; Dining</text><text x="1630" y="421" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">294</text>
-  <text x="1448" y="433" font-size="6.9" fill="#6B21A8" font-weight="700">Staff Rest (2 Bunks)</text><text x="1630" y="433" text-anchor="end" font-size="6.9" font-weight="700" fill="#6B21A8">252</text>
+  <text x="1448" y="433" font-size="6.9" fill="#6B21A8" font-weight="700">Staff Rest (Bunks, STC)</text><text x="1630" y="433" text-anchor="end" font-size="6.9" font-weight="700" fill="#6B21A8">252</text>
   <text x="1448" y="445" font-size="6.9" fill="#1E3A8A" font-weight="600">Core Staff Ops (7 desks)</text><text x="1630" y="445" text-anchor="end" font-size="6.9" font-weight="700" fill="#1E3A8A">378</text>
   <text x="1448" y="457" font-size="6.9" fill="#334155">Conference Room</text><text x="1630" y="457" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">504</text>
   <text x="1448" y="469" font-size="6.9" fill="#334155">Nursing &amp; Family</text><text x="1630" y="469" text-anchor="end" font-size="6.9" font-weight="600" fill="#0F172A">224</text>
@@ -1009,11 +1010,11 @@
   <text x="1448" y="733" font-size="6.8" fill="#9A3412">+ 16 Coworking Guest Seats</text>
   <line x1="1448" y1="744" x2="1628" y2="744" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- v4.1 Additions -->
-  <text x="1448" y="760" font-size="7.9" font-weight="700" fill="#0F172A">v4.0 / v4.1 HIGHLIGHTS</text>
+  <!-- v4.2 Additions -->
+  <text x="1448" y="760" font-size="7.9" font-weight="700" fill="#0F172A">v4.0 – v4.2 HIGHLIGHTS</text>
   <text x="1448" y="775" font-size="6.8" fill="#0F766E" font-weight="600">• Spiritual / Reflection Room</text>
   <text x="1448" y="789" font-size="6.8" fill="#9D174D" font-weight="600">• Soundproof Therapy/Pastor</text>
-  <text x="1448" y="803" font-size="6.8" fill="#6B21A8" font-weight="600">• Staff Rest (2 Bunk Beds)</text>
+  <text x="1448" y="803" font-size="6.8" fill="#9D174D" font-weight="600">• Soundproof Staff Rest (2 Bunks)</text>
   <text x="1448" y="817" font-size="6.8" fill="#0369A1" font-weight="600">• 10' × 5' Thermal Airlock</text>
   <text x="1448" y="831" font-size="6.8" fill="#991B1B" font-weight="600">• 3 outward Fire Exits (N/W/E)</text>
   <text x="1448" y="845" font-size="6.8" fill="#991B1B" font-weight="700">• 6 Fire Extinguishers (FE)</text>
@@ -1032,7 +1033,7 @@
   <rect x="62" y="1068" width="16" height="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1"/><text x="84" y="1078" font-size="8.2" fill="#0F766E" font-weight="600">Spiritual / Quiet Reflection (Non-Occupational)</text>
   <rect x="62" y="1090" width="16" height="12" fill="#FCE7F3" stroke="#9D174D" stroke-width="1"/><text x="84" y="1100" font-size="8.2" fill="#9D174D" font-weight="600">Soundproof Therapy &amp; Chaplaincy (Therapist / Pastor)</text>
 
-  <rect x="348" y="1024" width="16" height="12" fill="#F3E8FF" stroke="#6B21A8" stroke-width="1"/><text x="370" y="1034" font-size="8.2" fill="#6B21A8" font-weight="600">Staff Rest / Nap Room (2 Bunk Beds)</text>
+  <rect x="348" y="1024" width="16" height="12" fill="#F3E8FF" stroke="#6B21A8" stroke-width="1"/><text x="370" y="1034" font-size="8.2" fill="#6B21A8" font-weight="600">Staff Rest / Nap Room (2 Bunks, Soundproof)</text>
   <rect x="348" y="1046" width="16" height="12" fill="#DBEAFE" stroke="#1E3A8A" stroke-width="1"/><text x="370" y="1056" font-size="8.2" fill="#1E3A8A" font-weight="600">Core Staff Ops Suite (7 Desks)</text>
   <rect x="348" y="1068" width="16" height="12" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1"/><text x="370" y="1078" font-size="8.2" fill="#1E293B">Clinical/Admin (3 Staff) &amp; Storage</text>
   <rect x="348" y="1090" width="16" height="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="1"/><text x="370" y="1100" font-size="8.2" fill="#1E293B">Coworking Hub (16 Guests) / Kitchen / Library</text>
@@ -1044,9 +1045,9 @@
 
   <line x1="922" y1="982" x2="922" y2="1130" stroke="#334155" stroke-width="1.2"/>
 
-  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.1</text>
+  <text x="946" y="1016" font-size="12.5" font-weight="800" fill="#0F172A">SHANGRILA-VHP HEAD OFFICE — FLOOR PLAN v4.2</text>
   <text x="946" y="1038" font-size="8.6" fill="#334155">Source Lineage: Issue #9 (SmartDraw, Nov 2024) • LibreOffice Draw (Dec 2024) • Google Antigravity (programmatic SVG render) • Issue #103</text>
   <text x="946" y="1058" font-size="8.4" fill="#475569">License: CC BY 4.0 (Shangrila-VHP)  •  Exact 96' × 62' = 5,952 ft² interior + 64 ft² balcony  •  Scale: 13 px = 1 ft (1/8" = 1'-0")</text>
-  <text x="946" y="1078" font-size="8.2" fill="#475569">v4.1 Hygiene &amp; Safety: 17 Waste/Diaper/Recycling Bins across all rooms • 6 Wall-Mounted Fire Extinguishers (FE) • 3 Outward Fire Exits</text>
+  <text x="946" y="1078" font-size="8.2" fill="#475569">v4.2 Acoustics, Hygiene &amp; Safety: Soundproof Therapy &amp; Staff Rest (STC) • 17 Bins • 6 Fire Extinguishers (FE) • 3 Outward Fire Exits</text>
   <text x="946" y="1104" font-size="7.8" font-weight="700" fill="#B91C1C">DRAFT DISCLAIMER: Conceptual planning layout only. Consult a licensed architect &amp; engineer prior to construction, fire code, or permitting.</text>
 </svg>
