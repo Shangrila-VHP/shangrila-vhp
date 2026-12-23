@@ -196,7 +196,8 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 
 ## Project Credits
 - **pioneer**: [@genidma](https://github.com/genidma) (Adeel Khan)
-- **wing person 01**: antigravity (AI Assistant)
+- **wing person 01**: Antigravity (AI Assistant, powered by **Gemini Neon High**)
+  - **Hero Vision Banner**: **Nano Banana** (image generation via Antigravity)
 - **wing person 02**: claude (AI Assistant)
 - **wing person 03**: copilot (AI Assistant)
 - **wing person 04**: kilo (kilo-auto/free model)
