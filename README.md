@@ -100,7 +100,7 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ### Concept Vision Renders
 | Earthship-Inspired Shelter | Community Garden | Healing Environment |
 | :---: | :---: | :---: |
-| ![Earthship-inspired front view](img/web/earthship-inspired-front-view.webp) | ![Community garden](img/web/community-garden-by-copilot.webp) | ![Healing environment for yoga](img/web/healing_env_yoga_for_healing_copilot.webp) |
+| ![Earthship-inspired front view](img/web/earthship-inspired-front-view.webp) | ![Community garden](img/web/community-garden.webp) | ![Healing environment for yoga](img/web/healing_env_yoga_for_healing_copilot.webp) |
 
 ### Physical Prototype
 ![Latest Prototype](img/web/Prototype_Snapshot_20250621_1040UTC.webp)
@@ -197,7 +197,7 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ## Project Credits
 - **pioneer**: [@genidma](https://github.com/genidma) (Adeel Khan)
 - **wing person 01**: Antigravity (AI Assistant, powered by **Gemini Neon High**)
-  - **Hero Vision Banner**: **Nano Banana** (image generation via Antigravity)
+  - **Hero Vision Banner & refreshed Gallery renders**: **Nano Banana** (image generation via Antigravity)
 - **wing person 02**: claude (AI Assistant)
 - **wing person 03**: copilot (AI Assistant)
 - **wing person 04**: kilo (kilo-auto/free model)
