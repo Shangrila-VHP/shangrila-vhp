@@ -551,15 +551,15 @@ def build_solo() -> str:
 
     # Living (L-shaped: north band + centre extension)
     o.append('\n  <!-- ═══ LIVING / COMMON (8..27, 0..17) ═══ -->')
-    o.append(sofa(9.0, 2.3, 2.6, 6.2, back_side="W", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
-    o.append(f'  <rect x="{fx(12.2):.1f}" y="{fy(3.4):.1f}" width="{fw(1.6):.1f}" height="{fw(4.0):.1f}" rx="2" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.1"/>')
-    o.append(f'  <text x="{fx(13.0):.1f}" y="{fy(5.5):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#9A3412" transform="rotate(-90,{fx(13.0):.1f},{fy(5.5):.1f})">COFFEE</text>')
+    o.append(sofa(11.0, 1.8, 2.6, 6.2, back_side="W", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
+    o.append(f'  <rect x="{fx(14.2):.1f}" y="{fy(2.9):.1f}" width="{fw(1.6):.1f}" height="{fw(4.0):.1f}" rx="2" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.1"/>')
+    o.append(f'  <text x="{fx(15.0):.1f}" y="{fy(5.0):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#9A3412" transform="rotate(-90,{fx(15.0):.1f},{fy(5.0):.1f})">COFFEE</text>')
     o.append(f'  <rect x="{fx(24.8):.1f}" y="{fy(1.0):.1f}" width="{fw(1.4):.1f}" height="{fw(4.6):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.15"/>')
     o.append(f'  <text x="{fx(25.5):.1f}" y="{fy(3.4):.1f}" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155" transform="rotate(-90,{fx(25.5):.1f},{fy(3.4):.1f})">TV</text>')
-    o.append(armchair(20.0, 7.3, orient="W", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
+    o.append(armchair(21.5, 7.3, orient="W", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
     o.append(round_table_with_chairs(20.5, 13.0, r_ft=2.0, n_chairs=4))
     o.append(plant(25.3, 16.0, 0.8))
-    o.append(room_label(17.5, 4.6, ["LIVING / COMMON"], f"{int(areas['Living'])} ft² (L-shaped)", "ZEN VIEW SOUTH", "#FFEDD5", badge_color="#9A3412"))
+    o.append(room_label(19.5, 4.4, ["LIVING / COMMON"], f"{int(areas['Living'])} ft² (L-shaped)", "ZEN VIEW SOUTH", "#FFEDD5", badge_color="#9A3412"))
 
     # Kitchen
     o.append('\n  <!-- ═══ KITCHEN (27..40, 0..9) ═══ -->')
@@ -600,8 +600,8 @@ def build_solo() -> str:
 
     # Corridor + storage
     o.append('\n  <!-- ═══ CORRIDOR (14..27, 17..24) & STORAGE (27..40, 17..24) ═══ -->')
-    o.append(f'  <rect x="{fx(22.5):.1f}" y="{fy(17.4):.1f}" width="{fw(3.6):.1f}" height="{fw(1.0):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>')
-    o.append(f'  <text x="{fx(24.3):.1f}" y="{fy(18.1):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155">LINEN</text>')
+    o.append(f'  <rect x="{fx(14.6):.1f}" y="{fy(17.4):.1f}" width="{fw(3.6):.1f}" height="{fw(1.0):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>')
+    o.append(f'  <text x="{fx(16.4):.1f}" y="{fy(18.1):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155">LINEN</text>')
     o.append(room_label(20.5, 20.2, ["CORRIDOR"], "13' × 7' • 91 ft²", "5' CLEAR", "#FFFFFF", badge_color="#334155"))
     o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(17.6):.1f}" width="{fw(11.6):.1f}" height="{fw(1.6):.1f}" rx="2" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>')
     o.append(f'  <text x="{fx(33.5):.1f}" y="{fy(18.7):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#475569">SHELVING</text>')
@@ -640,7 +640,7 @@ def build_solo() -> str:
     add_door(o, (27, 2, 27, 6), "#FFEDD5", hinge=None)  # open-plan kitchen opening
     add_door(o, (27, 11, 27, 14), "#FCE7F3", hinge=(27, 14), width=3.0, start=180, end=270)
     add_door(o, (14, 19, 14, 22), "#E0F2FE", hinge=(14, 22), width=3.0, start=180, end=270, stroke="#9D174D", arc="#BE185D")
-    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 22), width=3.0, start=0, end=270)
+    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=180, end=270)
     # South fire-exit door (corridor → Zen patio)
     add_door(o, (24, 24, 26.5, 24), "#CCFBF1", hinge=(24, 24), width=2.5, start=0, end=90, stroke="#DC2626", arc="#DC2626")
     o.append(fire_exit_badge(fx(25.2), fy(26.3), "S", "FIRE EXIT"))
@@ -671,7 +671,7 @@ def build_solo() -> str:
         fill = "#DCFCE7" if bl == "REC" else "#E2E8F0"
         stroke_c = "#15803D" if bl == "REC" else "#334155"
         o.append(waste_bin(bx, by, bl, fill=fill, stroke=stroke_c))
-    fes = [(27.7, 9.7), (26.4, 17.7), (7.5, 0.8)]
+    fes = [(27.6, 7.8)]
     for fex, fey in fes:
         o.append(fire_extinguisher(fex, fey))
 
@@ -755,14 +755,14 @@ def build_family() -> str:
 
     # Living / family common — sofa rotated to face the east-wall TV, coffee table in front
     o.append('\n  <!-- ═══ LIVING / FAMILY COMMON (8..27, 0..9) ═══ -->')
-    o.append(sofa(9.0, 1.8, 2.6, 5.6, back_side="W", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
-    o.append(f'  <rect x="{fx(12.3):.1f}" y="{fy(2.9):.1f}" width="{fw(1.5):.1f}" height="{fw(3.4):.1f}" rx="2" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.1"/>')
-    o.append(f'  <text x="{fx(13.05):.1f}" y="{fy(4.7):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#9A3412" transform="rotate(-90,{fx(13.05):.1f},{fy(4.7):.1f})">COFFEE</text>')
-    o.append(round_table_with_chairs(21.5, 5.0, r_ft=1.9, n_chairs=4))
-    o.append(f'  <rect x="{fx(25.4):.1f}" y="{fy(1.8):.1f}" width="{fw(1.4):.1f}" height="{fw(4.8):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.15"/>')
-    o.append(f'  <text x="{fx(26.1):.1f}" y="{fy(4.3):.1f}" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155" transform="rotate(-90,{fx(26.1):.1f},{fy(4.3):.1f})">TV</text>')
-    o.append(plant(25.8, 8.1, 0.7))
-    o.append(room_label(17.5, 7.8, ["LIVING / FAMILY"], "19' × 9' • 171 ft²", "HALL TO KIDS/BATH/ZEN", "#FFEDD5", badge_color="#9A3412"))
+    o.append(sofa(14.5, 6.3, 6.5, 2.6, back_side="S", fill="#FFEDD5", stroke="#9A3412", back="#FDBA74"))
+    o.append(f'  <rect x="{fx(15.7):.1f}" y="{fy(4.2):.1f}" width="{fw(4.1):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.1"/>')
+    o.append(f'  <text x="{fx(17.75):.1f}" y="{fy(5.2):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#9A3412">COFFEE</text>')
+    o.append(round_table_with_chairs(21.8, 3.4, r_ft=1.9, n_chairs=4))
+    o.append(f'  <rect x="{fx(15.7):.1f}" y="{fy(0.35):.1f}" width="{fw(4.6):.1f}" height="{fw(1.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.15"/>')
+    o.append(f'  <text x="{fx(18.0):.1f}" y="{fy(1.15):.1f}" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">TV</text>')
+    o.append(plant(26.0, 1.4, 0.7))
+    o.append(room_label(12.5, 4.8, ["LIVING / FAMILY"], "19' × 9' • 171 ft²", "HALL TO KIDS/BATH/ZEN", "#FFEDD5", badge_color="#9A3412"))
 
     # Kitchen
     o.append('\n  <!-- ═══ KITCHEN (27..40, 0..9) ═══ -->')
@@ -781,7 +781,7 @@ def build_family() -> str:
     o.append(armchair(9.2, 16.5, orient="W", fill="#E0F2FE", stroke="#0369A1", back="#7DD3FC"))
     o.append(f'  <rect x="{fx(4.2):.1f}" y="{fy(21.2):.1f}" width="{fw(3.8):.1f}" height="{fw(1.8):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>')
     o.append(f'  <text x="{fx(6.1):.1f}" y="{fy(22.3):.1f}" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">DESK</text>')
-    o.append(f'  <rect x="{fx(10.7):.1f}" y="{fy(9.7):.1f}" width="{fw(1.2):.1f}" height="{fw(6.0):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>')
+    o.append(f'  <rect x="{fx(10.7):.1f}" y="{fy(9.7):.1f}" width="{fw(1.2):.1f}" height="{fw(4.3):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>')
     o.append(f'  <text x="{fx(11.3):.1f}" y="{fy(12.8):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(11.3):.1f},{fy(12.8):.1f})">WARDROBE</text>')
     o.append(room_label(6.0, 19.0, ["MASTER BEDROOM"], "12' × 15' • 180 ft²", "STC SOUNDPROOF", "#E0F2FE", badge_color="#9D174D", font_size=9.0))
 
@@ -810,10 +810,9 @@ def build_family() -> str:
     o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(9.6):.1f}" width="{fw(2.8):.1f}" height="{fw(2.0):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.15"/>')
     o.append(f'  <text x="{fx(29.1):.1f}" y="{fy(10.8):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">WC</text>')
     # Sink vanity rotated 90°: long axis N-S against the west wall
-    o.append(f'  <rect x="{fx(27.6):.1f}" y="{fy(12.6):.1f}" width="{fw(1.7):.1f}" height="{fw(3.8):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.15"/>')
-    o.append(f'  <text x="{fx(28.45):.1f}" y="{fy(14.6):.1f}" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155" transform="rotate(-90,{fx(28.45):.1f},{fy(14.6):.1f})">SINK</text>')
-    o.append(f'  <line x1="{fx(27.7):.1f}" y1="{fy(12.0):.1f}" x2="{fx(29.3):.1f}" y2="{fy(12.0):.1f}" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>')
-    o.append(room_label(33.5, 16.1, ["BATHROOM"], "13' × 8' • 104 ft² • Roll-in", "", "#FCE7F3", badge_color="#9D174D", font_size=8.6))
+    o.append(f'  <rect x="{fx(34.2):.1f}" y="{fy(15.1):.1f}" width="{fw(4.8):.1f}" height="{fw(1.7):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.15"/>')
+    o.append(f'  <text x="{fx(36.6):.1f}" y="{fy(16.2):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">SINK</text>')
+    o.append(room_label(31.5, 13.8, ["BATHROOM"], "104 ft² • Roll-in", "", "#FCE7F3", badge_color="#9D174D", font_size=8.2))
 
     # Corridor + north-south HALL (Living → Kids / Bath / Zen without crossing Master) + Storage/Laundry
     o.append('\n  <!-- ═══ HALL + CORRIDOR (22..27, 9..17) & (12..27, 17..24) ═══ -->')
@@ -823,11 +822,11 @@ def build_family() -> str:
     o.append('\n  <!-- ═══ STORAGE / LAUNDRY (27..40, 17..27) ═══ -->')
     o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(17.6):.1f}" width="{fw(11.6):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>')
     o.append(f'  <text x="{fx(33.5):.1f}" y="{fy(18.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#475569">SHELVES + LINEN</text>')
-    o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(20.4):.1f}" width="{fw(2.4):.1f}" height="{fw(2.4):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>')
-    o.append(f'  <text x="{fx(28.9):.1f}" y="{fy(21.9):.1f}" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">W</text>')
-    o.append(f'  <rect x="{fx(30.5):.1f}" y="{fy(20.4):.1f}" width="{fw(2.4):.1f}" height="{fw(2.4):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>')
-    o.append(f'  <text x="{fx(31.7):.1f}" y="{fy(21.9):.1f}" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">D</text>')
-    o.append(room_label(35.0, 24.6, ["STORAGE / LAUNDRY"], "13' × 10' • 130 ft²", "WASHER + DRYER", "#F1F5F9", badge_color="#475569", font_size=8.4))
+    o.append(f'  <rect x="{fx(28.0):.1f}" y="{fy(24.3):.1f}" width="{fw(2.4):.1f}" height="{fw(2.4):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>')
+    o.append(f'  <text x="{fx(29.2):.1f}" y="{fy(25.8):.1f}" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">W</text>')
+    o.append(f'  <rect x="{fx(30.7):.1f}" y="{fy(24.3):.1f}" width="{fw(2.4):.1f}" height="{fw(2.4):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>')
+    o.append(f'  <text x="{fx(31.9):.1f}" y="{fy(25.8):.1f}" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">D</text>')
+    o.append(room_label(36.0, 22.5, ["STORAGE / LAUNDRY"], "13' × 10' • 130 ft²", "WASHER + DRYER", "#F1F5F9", badge_color="#475569", font_size=8.4))
 
     # Zen patio (notched SE by the widened Storage/Laundry)
     o.append('\n  <!-- ═══ ZEN / OUTDOOR (0..40, 24..32 minus storage notch) ═══ -->')
@@ -862,14 +861,15 @@ def build_family() -> str:
     add_door(o, (27, 2, 27, 6), "#FFEDD5", hinge=None)  # open-plan kitchen opening
     # Living → Master (STC acoustic door, off living — no through-traffic)
     add_door(o, (8.5, 9, 11.5, 9), "#E0F2FE", hinge=(11.5, 9), width=3.0, start=270, end=180, stroke="#9D174D", arc="#BE185D")
+    add_door(o, (12, 12, 12, 15), "#FEF9C3", hinge=(12, 15), width=3.0, start=180, end=270, stroke="#9D174D", arc="#BE185D")  # Master -> Kids STC door (parents reach kids room directly)
     # Living → Hall (north end of the new hall) — the circulation fix
-    add_door(o, (23, 9, 26, 9), "#FFFFFF", hinge=(23, 9), width=3.0, start=90, end=0)
+    o.append(wall_opening(23, 9, 26, 9, "#FFEDD5"))  # open cased opening to Hall (no leaf)
     # Hall → Kids Bed (STC)
     add_door(o, (22, 12, 22, 15), "#FEF9C3", hinge=(22, 12), width=3.0, start=180, end=90, stroke="#9D174D", arc="#BE185D")
     # Hall → Bathroom (west wall)
-    add_door(o, (27, 12.5, 27, 15.5), "#FCE7F3", hinge=(27, 12.5), width=3.0, start=180, end=90)
+    add_door(o, (27, 12.5, 27, 15.5), "#FCE7F3", hinge=(27, 15.5), width=3.0, start=270, end=0)
     # Corridor → Storage/Laundry
-    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 22), width=3.0, start=0, end=270)
+    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=180, end=270)
     # South fire-exit door (corridor → Zen patio)
     add_door(o, (24, 24, 26.5, 24), "#CCFBF1", hinge=(24, 24), width=2.5, start=0, end=90, stroke="#DC2626", arc="#DC2626")
     o.append(fire_exit_badge(fx(25.2), fy(26.3), "S", "FIRE EXIT"))
@@ -887,7 +887,8 @@ def build_family() -> str:
     # Windows
     o.append("\n  <!-- Exterior Windows -->")
     o.append(window_seg(0, 2, 0, 5.5))
-    o.append(window_seg(10, 0, 24, 0))
+    o.append(window_seg(10, 0, 15.2, 0))  # shortened around TV bay (15.7..20.3)
+    o.append(window_seg(20.8, 0, 24, 0))
     o.append(window_seg(29, 0, 38, 0))
     o.append(window_seg(0, 11, 0, 20))
     o.append(window_seg(2, 24, 9, 24, "#0284C7", "#E0F2FE"))
@@ -895,12 +896,12 @@ def build_family() -> str:
     o.append(window_seg(40, 20, 40, 24, "#64748B", "#F1F5F9"))
 
     # Bins & fire extinguishers (bathroom BIN sits beside the rotated sink)
-    bins = [(38.3, 5.3, "BIN"), (38.3, 6.7, "REC"), (5.6, 7.7, "BIN"), (29.7, 15.2, "BIN"), (19.5, 22.6, "BIN")]
+    bins = [(38.3, 5.3, "BIN"), (38.3, 6.7, "REC"), (5.6, 7.7, "BIN"), (32.9, 15.3, "BIN"), (19.5, 22.6, "BIN")]
     for bx, by, bl in bins:
         fill = "#DCFCE7" if bl == "REC" else "#E2E8F0"
         stroke_c = "#15803D" if bl == "REC" else "#334155"
         o.append(waste_bin(bx, by, bl, fill=fill, stroke=stroke_c))
-    fes = [(27.7, 9.7), (26.4, 17.7), (7.5, 0.8)]
+    fes = [(27.6, 7.8), (26.4, 17.7)]
     for fex, fey in fes:
         o.append(fire_extinguisher(fex, fey))
 
