@@ -40,8 +40,8 @@
   <!-- ═══ ENTRY / AIRLOCK (0..8, 0..9) ═══ -->
   <rect x="97.8" y="235.8" width="44.2" height="19.5" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>
   <text x="119.9" y="248.8" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>
-  <rect x="96.5" y="178.6" width="16.9" height="54.6" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>
-  <text x="105.0" y="207.2" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,105.0,207.2)">CUBBIES</text>
+  <rect x="96.5" y="186.4" width="16.9" height="54.6" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>
+  <text x="105.0" y="209.8" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155" transform="rotate(-90,105.0,209.8)">SHOE CUBBIES</text>
 <g class="room-label">
   <rect x="87.2" y="162.3" width="75.8" height="26.2" rx="4" fill="#FFFFFF" fill-opacity="0.91" stroke="none"/>
   <text x="125.1" y="169.9" text-anchor="middle" font-size="7.6" font-weight="700" fill="#0F172A">ENTRY / AIRLOCK</text>
@@ -54,8 +54,8 @@
 <rect x="233.0" y="173.4" width="8.0" height="80.6" rx="2" fill="#FDBA74" stroke="#9A3412" stroke-width="0.95"/>
   <rect x="274.6" y="187.7" width="20.8" height="52.0" rx="2" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.1"/>
   <text x="285.0" y="215.0" text-anchor="middle" font-size="4.8" font-weight="700" fill="#9A3412" transform="rotate(-90,285.0,215.0)">COFFEE</text>
-  <rect x="412.4" y="163.0" width="18.2" height="59.8" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.15"/>
-  <text x="421.5" y="194.2" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155" transform="rotate(-90,421.5,194.2)">TV</text>
+  <rect x="402.0" y="163.0" width="18.2" height="59.8" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.15"/>
+  <text x="411.1" y="194.2" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155" transform="rotate(-90,411.1,194.2)">TV</text>
 <g transform="translate(369.5,244.9) rotate(270)"><rect x="-16.9" y="-15.6" width="33.8" height="31.2" rx="4.5" fill="#FFEDD5" stroke="#9A3412" stroke-width="1.3"/><rect x="-13.4" y="-12.8" width="26.8" height="23.2" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" stroke="#9A3412" stroke-width="0.85"/><rect x="-16.9" y="10.1" width="33.8" height="5.5" rx="2" fill="#FDBA74" stroke="#9A3412" stroke-width="0.95"/></g>
 <g>
 <g transform="translate(383.3,345.8) rotate(-45.0)"><rect x="-8.8" y="-7.0" width="17.6" height="14.0" rx="2.5" fill="#FFFFFF" stroke="#475569" stroke-width="1.0"/><rect x="-8.8" y="3.8" width="17.6" height="3.2" rx="1.5" fill="#CBD5E1" stroke="#475569" stroke-width="0.85"/></g>
@@ -146,8 +146,6 @@
 </g>
 
   <!-- ═══ CORRIDOR (14..27, 17..24) & STORAGE (27..40, 17..24) ═══ -->
-  <rect x="279.8" y="376.2" width="46.8" height="13.0" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>
-  <text x="303.2" y="385.3" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155">LINEN</text>
 <g opacity="0.95">  <circle cx="382.5" cy="425.6" r="32.5" fill="none" stroke="#0284C7" stroke-width="1.35" stroke-dasharray="6,3"/>  <text x="382.5" y="422.1" text-anchor="middle" font-size="5.8" fill="#0369A1" font-weight="700">5' Wheelchair</text>  <text x="382.5" y="429.8" text-anchor="middle" font-size="5.6" fill="#0369A1" font-weight="600">Clearance</text></g>
 <g class="room-label">
   <rect x="271.2" y="392.6" width="84.8" height="40.0" rx="4" fill="#FFFFFF" fill-opacity="0.91" stroke="none"/>
@@ -156,9 +154,11 @@
   <text x="313.6" y="423.6" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">5' CLEAR</text>
 </g>
   <rect x="450.1" y="378.8" width="150.8" height="20.8" rx="2" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>
-  <text x="525.5" y="393.1" text-anchor="middle" font-size="5.2" font-weight="700" fill="#475569">SHELVING</text>
-  <rect x="454.0" y="417.8" width="31.2" height="31.2" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.1"/>
-  <text x="469.6" y="437.3" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">W/D</text>
+  <text x="525.5" y="393.1" text-anchor="middle" font-size="5.2" font-weight="700" fill="#475569">SHELVES + LINEN</text>
+  <rect x="454.0" y="426.9" width="31.2" height="31.2" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>
+  <text x="469.6" y="446.4" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">W</text>
+  <rect x="489.1" y="426.9" width="31.2" height="31.2" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.15"/>
+  <text x="504.7" y="446.4" text-anchor="middle" font-size="5.6" font-weight="800" fill="#334155">D</text>
 <g class="room-label">
   <rect x="511.5" y="425.0" width="80.0" height="27.8" rx="4" fill="#F1F5F9" fill-opacity="0.91" stroke="none"/>
   <text x="551.5" y="433.4" text-anchor="middle" font-size="8.4" font-weight="700" fill="#0F172A">STORAGE</text>
@@ -219,7 +219,8 @@
   <!-- Interior Partition Walls -->
   <line x1="194.0" y1="150.0" x2="194.0" y2="267.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
   <line x1="90.0" y1="267.0" x2="272.0" y2="267.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
-  <line x1="441.0" y1="150.0" x2="441.0" y2="371.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
+  <line x1="441.0" y1="150.0" x2="441.0" y2="228.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
+  <line x1="441.0" y1="267.0" x2="441.0" y2="371.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
   <line x1="441.0" y1="267.0" x2="610.0" y2="267.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
   <line x1="272.0" y1="267.0" x2="272.0" y2="462.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
   <line x1="441.0" y1="371.0" x2="610.0" y2="371.0" stroke="#334155" stroke-width="2.9" stroke-linecap="square"/>
@@ -265,7 +266,7 @@
 <g class="waste-bin">  <rect x="162.8" y="250.1" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="169.6" y="260.1" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="517.7" y="348.9" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="524.5" y="358.9" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
 <g class="waste-bin">  <rect x="422.8" y="443.8" width="13.7" height="15.6" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1.05"/>  <text x="429.6" y="453.8" text-anchor="middle" font-size="4.8" fill="#1E293B" font-weight="800">BIN</text></g>
-<g class="fire-extinguisher">  <circle cx="448.8" cy="251.4" r="7.2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.15"/>  <text x="448.8" y="253.6" text-anchor="middle" font-size="6.0" font-weight="800" fill="#FFFFFF">FE</text></g>
+<g class="fire-extinguisher">  <circle cx="457.9" cy="256.6" r="7.2" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.15"/>  <text x="457.9" y="258.8" text-anchor="middle" font-size="6.0" font-weight="800" fill="#FFFFFF">FE</text></g>
 
   <!-- Architectural Dimension Chains -->
 <g class="dim">

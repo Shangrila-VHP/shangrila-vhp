@@ -22,7 +22,7 @@
 
 #### 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
 - **Lineage**: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) (Companion blueprint: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103), CLOSED)
-- **In-Issue Search String ➡️** : 'v1.1 Round 7 — Front Fire Exit Sign'
+- **In-Issue Search String ➡️** : 'v1.1 Round 8 — Walls, Doors & Laundry'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
 - **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
@@ -120,6 +120,7 @@ graph TD
 | **2026-12-27**<br>2026-12-27 03:36 AM EST / 2026-12-27 08:36 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-5: south Zen-patio fire-exit door widened 2.5 ft → 3.0 ft leaf (clear opening ≥32″) with flush threshold in BOTH residences — wheelchair-accessible egress at both exits | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 5 — Accessible South Fire Exit' |
 | **2026-12-27**<br>2026-12-27 03:46 AM EST / 2026-12-27 08:46 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-6: wheelchair turning circles rectified — Entry/Airlock circle nudged north (bottom clears bench), drawn last with stronger dash, entrance text moved into label badge (MAIN EGRESS); matching 5' circle added at south Zen-patio fire exit (both residences), corridor labels shifted west, egress paths rerouted clear of circle text | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 6 — Wheelchair Circles North + South' |
 | **2026-12-27**<br>2026-12-27 03:58 AM EST / 2026-12-27 08:58 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-7: red exterior FIRE EXIT sign added over the front (north) main entrance in BOTH residences (matching the south patio sign); redundant inside label badge removed | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 7 — Front Fire Exit Sign' |
+| **2026-12-27**<br>2026-12-27 04:12 AM EST / 2026-12-27 09:12 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-8: kitchen south wall segment removed (both; FE relocated to intersecting south wall), Solo TV nudged west, Solo linen to Storage + W/D pair added (W/D in every unit), Family dining shrunk/shifted NE clear of TV, shoe cubbies relabelled, Hall entrance stubs removed (full-width open entry), Storage door swings inside, south BIN to Storage/Laundry, redundant hall badge text removed, new Master->Corridor STC door (Master now: Living + Kids + Corridor) | **RES-11-AUDIT**: `@genidma` FINAL review of v1.1 renders in #104 — search ➡️ 'v1.1 Round 8 — Walls, Doors & Laundry' |
 
 ---
 
