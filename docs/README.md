@@ -12,13 +12,16 @@ Draft and published release notes tracking milestones, engineering updates, and 
 - **Latest published:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
 - **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.
 
+### `forward_tasks.md`
+Single canonical Forward Tasks tracker (per the `git-forward-tasks-tracker` convention) — routing/ledger only; granular deliverables live in the linked GitHub issues.
+- **Active focal target:** [`#104`](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) — Shangrila-VHP actual residences floor plans & open-source SVG blueprints (v1.1 renders awaiting review).
+
 ---
 
 ## Recommended Future Structure
 
 As the project grows, the following folders and files fit cleanly alongside `release_notes/`:
 
-- **`docs/forward_tasks.md`** — Forward task backlog/tracker following the `git-forward-tasks-tracker` convention.
 - **`docs/SOPs/`** — Standard Operating Procedures, such as:
   - Deploying the static site to `svhp.surge.sh`
   - Syncing the Google Sheets budget to `README.md`

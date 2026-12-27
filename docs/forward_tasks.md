@@ -1,0 +1,129 @@
+# Forward Engineering Task Tracker (Shangrila-VHP Residences — #104)
+
+> [!NOTE]
+> **Best Viewed in a Browser (GitHub):** This Forward Tasks document uses GitHub-flavored Markdown callouts, Mermaid dependency diagrams, and emoji tables that render best in a web browser (e.g., on GitHub.com) rather than an IDE preview.
+
+> [!TIP]
+> ### ❤️ THE WHY: Purpose, Humanity & Impact
+> Healing-first, dignified residences for veterans, single parents, and injured front-line workers — calm, barrier-free homes where the nervous system can finally exhale.
+
+---
+
+## 🎯 Current Operational Focus
+
+```text
+╔════════════════════════════════════════════════════════════════════════════╗
+║  ┌──────────────────────────────────────────────────────────────────────┐  ║
+║  │ 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual           │  ║
+║  │ residences floor plans & open-source SVG blueprints                  │  ║
+║  └──────────────────────────────────────────────────────────────────────┘  ║
+╚════════════════════════════════════════════════════════════════════════════╝
+```
+
+#### 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
+- **Lineage**: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) (Companion blueprint: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103), CLOSED)
+- **In-Issue Search String ➡️** : 'Residence v1.1 Re-sheet — #103 Look-and-Feel'
+- **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
+
+- **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
+- **Queued Initiatives**: Documentation links (`floor-plans/README.md`, `plans/plans.md`, `docs/README.md`) → main `README.md` embed → website placement on `svhp.surge.sh` — all after v1.1 review approval.
+
+---
+
+### 📋 High-Level Action Checklist
+
+| Priority | Task ID | Description | Status | Target |
+| :---: | :--- | :--- | :---: | :--- |
+| 🥇 | **RES-11-REVIEW** | Review v1.1 Solo + Family renders against #103 look-and-feel | ⏳ `AWAITING @genidma` | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) |
+| 🥈 | **RES-DOCS** | Document v1.1 in floor-plans README + link from plans/docs index | ⏸️ `ON_HOLD` | `design-CAD-scripting/floor-plans/README.md` |
+| 🥉 | **RES-WEB** | Embed in main README; decide + publish website placement | ⏸️ `ON_HOLD` | `README.md`, `svhp.surge.sh` |
+
+---
+
+### 🏆 Recently Completed Milestones
+
+- [x] **Branches synced**: `main` == `main-dev` at `e1a8bf1` (fast-forward merge + push, Dec 27, 2026) ✅
+- [x] **v1 first renders**: Solo + Family SVGs generated, area-sum verified (1,280 ft² each), embedded in #104 for review ✅
+- [x] **v1.1 re-sheet**: Clean semantic zones, #103 sheet anatomy (walls/windows/doors, segmented dims, sidebar, legend/title block), STC bedrooms — generator + 2 SVGs regenerated and visually verified ✅
+
+---
+
+## 📋 Task Matrix
+
+### 🟢 Active & Forward Pipeline
+
+| ID | Task Description | Scope / Context | Parent / Origin | Status |
+|:---|:---|:---|:---|:---|
+| 📍 **RES-11-AUDIT** | **[Review & Merge Hold-Off Gate]** | No merge promotion from `main-dev` to `main` without `@genidma` review of v1.1 renders in #104. | • Tracked in: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟡 `AUDITED` (Gate Active) |
+| 🔄 **RES-11-REBUILD** | **[v1.1 Generator & Renders]** | `generate_vhp_residence_v11.py` + `vhp-residence-solo-v11.svg` / `vhp-residence-family-v11.svg` (1,280 ft² exact; Zen patio exterior). | • Subtask of #104<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟢 `ACTIVE` (awaiting review) |
+| ⏸️ **RES-DOCS** | **[Documentation & Embeds]** | Space Program tables; links from `plans/plans.md` & `docs/README.md`; embed in main `README.md`. | • Child of: #104 | ⏸️ `ON_HOLD` (post-review) |
+| ⏸️ **RES-WEB** | **[Website Placement]** | Decide residence placement on `svhp.surge.sh` and publish. | • Child of: #104 | ⏸️ `ON_HOLD` (post-review) |
+
+---
+
+## 🔍 Verification & Testing Quick Reference
+
+```bash
+# Regenerate v1.1 renders + validate XML / exact area (run from repo root)
+python3 design-CAD-scripting/floor-plans/generate_vhp_residence_v11.py
+python3 -c "import xml.etree.ElementTree as ET; [ET.parse(f) for f in ['design-CAD-scripting/floor-plans/vhp-residence-solo-v11.svg','design-CAD-scripting/floor-plans/vhp-residence-family-v11.svg']]; print('XML OK')"
+# Guardrail: no placeholder corruption may leak into renders
+! grep -q "ADDRESS" design-CAD-scripting/floor-plans/vhp-residence-solo-v11.svg design-CAD-scripting/floor-plans/vhp-residence-family-v11.svg && echo "NO PLACEHOLDER LEAK"
+```
+
+---
+
+## 📋 Task Hierarchy & Lineage
+
+### 📊 Visual Dependency Flow (Mermaid.js)
+
+```mermaid
+graph TD
+    P103["#103 Head Office Blueprint [CLOSED] — sheet style source"] --> C104["#104 Residences SVG Blueprints [OPEN]"]
+    C104 --> T11["🔄 RES-11-REBUILD v1.1 Renders [ACTIVE]"]
+    C104 --> G11["📍 RES-11-AUDIT Review Gate [GATE ACTIVE]"]
+    T11 --> G11
+    G11 --> TD["⏸️ RES-DOCS Documentation & Embeds"]
+    TD --> TW["⏸️ RES-WEB Website Placement"]
+
+    classDef active fill:#2ea44f,stroke:#22863a,stroke-width:2px,color:#fff;
+    classDef gate fill:#d73a49,stroke:#cb2431,stroke-width:2px,color:#fff;
+    classDef hold fill:#6a737d,stroke:#586069,stroke-width:1px,color:#fff;
+    classDef done fill:#0969da,stroke:#0550ae,stroke-width:2px,color:#fff;
+
+    class T11 active;
+    class G11 gate;
+    class TD,TW hold;
+    class P103 done;
+```
+
+**Hierarchy tree**
+
+```text
+#104 design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
+├── RES-11-REBUILD   v1.1 generator + Solo/Family renders   [ACTIVE — awaiting review]
+├── RES-11-AUDIT     @genidma review & merge hold-off gate  [GATE ACTIVE]
+├── RES-DOCS         README / plans / docs links + embed    [ON_HOLD]
+└── RES-WEB          svhp.surge.sh placement + publish      [ON_HOLD]
+```
+
+---
+
+## ⏱️ Shift Handover & Operational Logs
+
+| Date & Window | Lead / Pair | Completed Work & Context | Active Handoff / Next Up |
+| :--- | :--- | :--- | :--- |
+| **2026-12-27**<br>2026-12-27 02:41 AM EST / 2026-12-27 07:41 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Pulled `genidma/dotfiles` (up to date); verified `shangrila-vhp` is PUBLIC<br>• Compared #103 Head Office v4.2 sheet anatomy vs residence v1 (gaps logged in #104)<br>• Rebuilt residences as v1.1 on the #103 sheet skeleton (semantic zones, STC bedrooms, computed area summary); rendered + visually verified both SVGs (1,280 ft² exact)<br>• Created this tracker (`docs/forward_tasks.md`, single canonical copy) | **RES-11-AUDIT**: `@genidma` reviews v1.1 renders in #104 — search ➡️ 'Residence v1.1 Re-sheet — #103 Look-and-Feel' |
+
+---
+
+## 📌 Initiative Metadata & Lineage
+
+> **Status:** Active
+> **Environment:** OpenCode (Muse Ember)
+> **Parent Initiatives:** [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) (CLOSED — companion Head Office blueprint)
+> **Active Child Packages:** [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)
+> **Target Release:** [`v1.2.0` draft](release_notes/v1.2.0-draft.md)
+
+> 🤖 **Signed:** Muse Ember (OpenCode)
+> 📅 **Date/Time:** December 27, 2026 — 2026-12-27 02:41 AM EST / 2026-12-27 07:41 UTC
