@@ -543,11 +543,12 @@ def build_solo() -> str:
 
     # Entry airlock furniture
     o.append('\n  <!-- ═══ ENTRY / AIRLOCK (0..8, 0..9) ═══ -->')
-    o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(4.2):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
-    o.append(f'  <text x="{fx(2.7):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
+    o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(3.4):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
+    o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
     o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(1.0):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
     o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(3.2):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(3.2):.1f})">CUBBIES</text>')
-    o.append(room_label(4, 3.2, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "THERMAL AIRLOCK", "#FFFFFF", badge_color="#9A3412"))
+    o.append(wheelchair_clearance(5.0, 4.3))
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", font_size=7.6))
 
     # Living (L-shaped: north band + centre extension)
     o.append('\n  <!-- ═══ LIVING / COMMON (8..27, 0..17) ═══ -->')
@@ -747,11 +748,12 @@ def build_family() -> str:
 
     # Entry airlock furniture (bench shortened so the BIN clears it)
     o.append('\n  <!-- ═══ ENTRY / AIRLOCK (0..8, 0..9) ═══ -->')
-    o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(4.2):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
-    o.append(f'  <text x="{fx(2.7):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
+    o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(3.4):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
+    o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
     o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(1.0):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
     o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(3.2):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(3.2):.1f})">CUBBIES</text>')
-    o.append(room_label(4, 3.2, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "THERMAL AIRLOCK", "#FFFFFF", badge_color="#9A3412"))
+    o.append(wheelchair_clearance(5.0, 4.3))
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", font_size=7.6))
 
     # Living / family common — sofa rotated to face the east-wall TV, coffee table in front
     o.append('\n  <!-- ═══ LIVING / FAMILY COMMON (8..27, 0..9) ═══ -->')
