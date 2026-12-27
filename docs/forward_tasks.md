@@ -22,7 +22,7 @@
 
 #### 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
 - **Lineage**: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) (Companion blueprint: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103), CLOSED)
-- **In-Issue Search String ➡️** : 'Residence v1.1 Re-sheet — #103 Look-and-Feel'
+- **In-Issue Search String ➡️** : 'v1.1 Feedback Round 2 — Sofas, Hall, Symbols'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
 - **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
@@ -114,6 +114,7 @@ graph TD
 | Date & Window | Lead / Pair | Completed Work & Context | Active Handoff / Next Up |
 | :--- | :--- | :--- | :--- |
 | **2026-12-27**<br>2026-12-27 02:41 AM EST / 2026-12-27 07:41 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Pulled `genidma/dotfiles` (up to date); verified `shangrila-vhp` is PUBLIC<br>• Compared #103 Head Office v4.2 sheet anatomy vs residence v1 (gaps logged in #104)<br>• Rebuilt residences as v1.1 on the #103 sheet skeleton (semantic zones, STC bedrooms, computed area summary); rendered + visually verified both SVGs (1,280 ft² exact)<br>• Created this tracker (`docs/forward_tasks.md`, single canonical copy) | **RES-11-AUDIT**: `@genidma` reviews v1.1 renders in #104 — search ➡️ 'Residence v1.1 Re-sheet — #103 Look-and-Feel' |
+| **2026-12-27**<br>2026-12-27 03:03 AM EST / 2026-12-27 08:03 UTC | `@genidma`<br>Muse Ember (OpenCode) | • v1.1 review feedback incorporated: sofas rotated to face TVs (coffee tables in front), entry labelled MAIN ENTRANCE / EGRESS, bench shortened, Solo bath sink to SE wall with BIN west of it + open-plan Living-Corridor wall removal, Family N-S Hall inserted (Living → Hall → Kids/Bath/Zen, no Master Bedroom pass-through), Family sink rotated 90° on west wall, Storage/Laundry widened (130 ft², W/D + linen), Symbols glyph/label skew fixed<br>• Roof beams deferred to structural/spec phase (out of v1.1 floor-plan scope, cf. #103) | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Feedback Round 2 — Sofas, Hall, Symbols' |
 
 ---
 
