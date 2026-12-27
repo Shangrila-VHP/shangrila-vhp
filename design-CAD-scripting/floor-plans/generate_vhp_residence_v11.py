@@ -236,8 +236,8 @@ def fire_extinguisher(cx_ft: float, cy_ft: float) -> str:
 def wheelchair_clearance(cx_ft: float, cy_ft: float) -> str:
     cx, cy, r = fx(cx_ft), fy(cy_ft), fw(2.5)
     return (
-        '<g opacity="0.72">'
-        f'  <circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="5,4"/>'
+        '<g opacity="0.95">'
+        f'  <circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" stroke="#0284C7" stroke-width="1.35" stroke-dasharray="6,3"/>'
         f'  <text x="{cx:.1f}" y="{cy - 3.5:.1f}" text-anchor="middle" font-size="5.8" fill="#0369A1" font-weight="700">5\' Wheelchair</text>'
         f'  <text x="{cx:.1f}" y="{cy + 4.2:.1f}" text-anchor="middle" font-size="5.6" fill="#0369A1" font-weight="600">Clearance</text>'
         '</g>'
@@ -545,10 +545,10 @@ def build_solo() -> str:
     o.append('\n  <!-- ═══ ENTRY / AIRLOCK (0..8, 0..9) ═══ -->')
     o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(3.4):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
     o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
-    o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(1.0):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
-    o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(3.2):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(3.2):.1f})">CUBBIES</text>')
-    o.append(wheelchair_clearance(5.0, 4.3))
-    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", font_size=7.6))
+    o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(2.2):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
+    o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(4.4):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(4.4):.1f})">CUBBIES</text>')
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "MAIN EGRESS", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
+    o.append(wheelchair_clearance(5.2, 4.0))
 
     # Living (L-shaped: north band + centre extension)
     o.append('\n  <!-- ═══ LIVING / COMMON (8..27, 0..17) ═══ -->')
@@ -603,7 +603,8 @@ def build_solo() -> str:
     o.append('\n  <!-- ═══ CORRIDOR (14..27, 17..24) & STORAGE (27..40, 17..24) ═══ -->')
     o.append(f'  <rect x="{fx(14.6):.1f}" y="{fy(17.4):.1f}" width="{fw(3.6):.1f}" height="{fw(1.0):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.0"/>')
     o.append(f'  <text x="{fx(16.4):.1f}" y="{fy(18.1):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155">LINEN</text>')
-    o.append(room_label(20.5, 20.2, ["CORRIDOR"], "13' × 7' • 91 ft²", "5' CLEAR", "#FFFFFF", badge_color="#334155"))
+    o.append(wheelchair_clearance(22.5, 21.2))
+    o.append(room_label(17.2, 20.2, ["CORRIDOR"], "13' × 7' • 91 ft²", "5' CLEAR", "#FFFFFF", badge_color="#334155"))
     o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(17.6):.1f}" width="{fw(11.6):.1f}" height="{fw(1.6):.1f}" rx="2" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>')
     o.append(f'  <text x="{fx(33.5):.1f}" y="{fy(18.7):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#475569">SHELVING</text>')
     o.append(f'  <rect x="{fx(28.0):.1f}" y="{fy(20.6):.1f}" width="{fw(2.4):.1f}" height="{fw(2.4):.1f}" rx="2" fill="#FFFFFF" stroke="#475569" stroke-width="1.1"/>')
@@ -636,7 +637,6 @@ def build_solo() -> str:
     # Doors & openings
     o.append("\n  <!-- Doors, Openings & Sliding Doors -->")
     add_door(o, (3, 0, 6, 0), "#F8FAFC", hinge=(3, 0), width=3.0, start=90, end=0)
-    o.append(f'  <text x="{fx(4.5):.1f}" y="{fy(5.7):.1f}" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0F172A">MAIN ENTRANCE / EGRESS ↓</text>')
     add_door(o, (8, 3, 8, 6), "#FFEDD5", hinge=(8, 3), width=3.0, start=180, end=90)
     add_door(o, (27, 2, 27, 6), "#FFEDD5", hinge=None)  # open-plan kitchen opening
     add_door(o, (27, 11, 27, 14), "#FCE7F3", hinge=(27, 14), width=3.0, start=180, end=270)
@@ -653,7 +653,7 @@ def build_solo() -> str:
     # Egress wayfinding path (corridor → south exit)
     o.append(f'''
   <!-- Egress Wayfinding Path -->
-  <polyline points="{fx(20.5):.1f},{fy(20.5):.1f} {fx(25.2):.1f},{fy(20.5):.1f} {fx(25.2):.1f},{fy(24):.1f}"
+  <polyline points="{fx(19.5):.1f},{fy(22.9):.1f} {fx(25.2):.1f},{fy(22.9):.1f} {fx(25.2):.1f},{fy(24):.1f}"
             fill="none" stroke="#0284C7" stroke-width="1.3" stroke-dasharray="6,5" opacity="0.55"/>''')
 
     # Windows
@@ -750,10 +750,10 @@ def build_family() -> str:
     o.append('\n  <!-- ═══ ENTRY / AIRLOCK (0..8, 0..9) ═══ -->')
     o.append(f'  <rect x="{fx(0.6):.1f}" y="{fy(6.6):.1f}" width="{fw(3.4):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>')
     o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
-    o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(1.0):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
-    o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(3.2):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(3.2):.1f})">CUBBIES</text>')
-    o.append(wheelchair_clearance(5.0, 4.3))
-    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", font_size=7.6))
+    o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(2.2):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
+    o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(4.4):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(4.4):.1f})">CUBBIES</text>')
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "MAIN EGRESS", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
+    o.append(wheelchair_clearance(5.2, 4.0))
 
     # Living / family common — sofa rotated to face the east-wall TV, coffee table in front
     o.append('\n  <!-- ═══ LIVING / FAMILY COMMON (8..27, 0..9) ═══ -->')
@@ -819,7 +819,8 @@ def build_family() -> str:
     # Corridor + north-south HALL (Living → Kids / Bath / Zen without crossing Master) + Storage/Laundry
     o.append('\n  <!-- ═══ HALL + CORRIDOR (22..27, 9..17) & (12..27, 17..24) ═══ -->')
     o.append(f'  <text x="{fx(24.5):.1f}" y="{fy(13.2):.1f}" text-anchor="middle" font-size="6.0" font-weight="800" fill="#334155" transform="rotate(-90,{fx(24.5):.1f},{fy(13.2):.1f})">HALL</text>')
-    o.append(room_label(19.5, 20.2, ["CORRIDOR + HALL"], "L-shaped • 145 ft²", "5' CLEAR", "#FFFFFF", badge_color="#334155", font_size=8.6))
+    o.append(wheelchair_clearance(22.5, 21.2))
+    o.append(room_label(16.8, 20.2, ["CORRIDOR + HALL"], "L-shaped • 145 ft²", "5' CLEAR", "#FFFFFF", badge_color="#334155", font_size=8.6))
 
     o.append('\n  <!-- ═══ STORAGE / LAUNDRY (27..40, 17..27) ═══ -->')
     o.append(f'  <rect x="{fx(27.7):.1f}" y="{fy(17.6):.1f}" width="{fw(11.6):.1f}" height="{fw(1.5):.1f}" rx="2" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>')
@@ -858,7 +859,6 @@ def build_family() -> str:
     # Doors & openings
     o.append("\n  <!-- Doors, Openings & Sliding Doors -->")
     add_door(o, (3, 0, 6, 0), "#F8FAFC", hinge=(3, 0), width=3.0, start=90, end=0)
-    o.append(f'  <text x="{fx(4.5):.1f}" y="{fy(5.7):.1f}" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0F172A">MAIN ENTRANCE / EGRESS ↓</text>')
     add_door(o, (8, 3, 8, 6), "#FFEDD5", hinge=(8, 3), width=3.0, start=180, end=90)
     add_door(o, (27, 2, 27, 6), "#FFEDD5", hinge=None)  # open-plan kitchen opening
     # Living → Master (STC acoustic door, off living — no through-traffic)
@@ -883,7 +883,7 @@ def build_family() -> str:
     # Egress wayfinding: Hall → Corridor → south exit
     o.append(f'''
   <!-- Egress Wayfinding Path -->
-  <polyline points="{fx(24.5):.1f},{fy(10):.1f} {fx(24.5):.1f},{fy(20.5):.1f} {fx(25.2):.1f},{fy(20.5):.1f} {fx(25.2):.1f},{fy(24):.1f}"
+  <polyline points="{fx(24.5):.1f},{fy(10):.1f} {fx(24.5):.1f},{fy(18.2):.1f} {fx(25.2):.1f},{fy(18.2):.1f} {fx(25.2):.1f},{fy(24):.1f}"
             fill="none" stroke="#0284C7" stroke-width="1.3" stroke-dasharray="6,5" opacity="0.55"/>''')
 
     # Windows
@@ -898,7 +898,7 @@ def build_family() -> str:
     o.append(window_seg(40, 20, 40, 24, "#64748B", "#F1F5F9"))
 
     # Bins & fire extinguishers (bathroom BIN sits beside the rotated sink)
-    bins = [(38.3, 5.3, "BIN"), (38.3, 6.7, "REC"), (5.6, 7.7, "BIN"), (32.9, 15.3, "BIN"), (19.5, 22.6, "BIN")]
+    bins = [(38.3, 5.3, "BIN"), (38.3, 6.7, "REC"), (5.6, 7.7, "BIN"), (32.9, 15.3, "BIN"), (25.9, 22.6, "BIN")]
     for bx, by, bl in bins:
         fill = "#DCFCE7" if bl == "REC" else "#E2E8F0"
         stroke_c = "#15803D" if bl == "REC" else "#334155"
