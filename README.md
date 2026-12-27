@@ -27,6 +27,7 @@ They heal because:
 - [Technical Approach](#technical-approach)
 - [Roadmap & Phases](#roadmap--phases)
 - [Progress Gallery](#progress-gallery)
+- [Floor Plans](#floor-plans)
 - [Resource Hub](#resource-hub)
 - [License & Contributing](#license--contributing)
 - [Project Credits](#project-credits)
@@ -114,6 +115,19 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 - **Pizza Box Model**: The very first conceptualization used recycled materials.
 - **TinkerCAD & 3D Printing**: Transitioned to digital design and physical scale models.
 - **Zen Garden Addition**: Meditative spaces integrated into the living environment for tranquility.
+
+---
+
+## Floor Plans
+
+To-scale, open-source conceptual floor plans (13 px = 1 ft) for the Shangrila-VHP Head Office and residences. Always consult a licensed architect and engineer before construction or permitting.
+
+| Version | Type | Floor Plan | Issue / Doc | Supporting Files |
+| :--- | :--- | :--- | :--- | :--- |
+| `v1.1` | Solo / Single Residence (40' × 32') | [SVG](design-CAD-scripting/floor-plans/vhp-residence-solo-v11.svg) · [PNG](design-CAD-scripting/floor-plans/vhp-residence-solo-v11.png) | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) · [Space Program](design-CAD-scripting/floor-plans/README.md) | [Generator](design-CAD-scripting/floor-plans/generate_vhp_residence_v11.py) (shared) |
+| `v1.1` | Family Live-in Residence (44' × 36') | [SVG](design-CAD-scripting/floor-plans/vhp-residence-family-v11.svg) · [PNG](design-CAD-scripting/floor-plans/vhp-residence-family-v11.png) | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) · [Space Program](design-CAD-scripting/floor-plans/README.md) | [Generator](design-CAD-scripting/floor-plans/generate_vhp_residence_v11.py) (shared) |
+| `v4.2` | Head Office (96' × 62') | [SVG](design-CAD-scripting/floor-plans/vhp-head-office-v4.svg) | [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) · [Space Program](design-CAD-scripting/floor-plans/README.md) | [Generator](design-CAD-scripting/floor-plans/generate_vhp_head_office_v4.py) |
+| `v1` | Residences — first renders (superseded by v1.1) | [Solo SVG](design-CAD-scripting/floor-plans/vhp-residence-solo-v1.svg) · [Family SVG](design-CAD-scripting/floor-plans/vhp-residence-family-v1.svg) | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) | [Generator](design-CAD-scripting/floor-plans/generate_vhp_residence_v1.py) |
 
 ---
 

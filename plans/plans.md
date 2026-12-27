@@ -88,6 +88,11 @@ A global safety net for injured front-line workers (medical, fire, police, milit
 
 ---
 
+### 🗺️ Related Floor Plans
+To-scale programmatic SVG blueprints live in [`design-CAD-scripting/floor-plans/`](../design-CAD-scripting/floor-plans/README.md): the Head Office (`v4.2`, [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103)) and the residences — Solo/Single + Family Live-in (`v1.1`, [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)).
+
+---
+
 ### Contributing
 We welcome contributions! Please review our contribution guidelines in the repository.
 

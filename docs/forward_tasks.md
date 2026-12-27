@@ -25,7 +25,7 @@
 - **In-Issue Search String ➡️** : 'v1.1 Round 11 — Shower East, Wardrobe South'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
-- **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
+- **Next on Deck**: None active — #104 closed with v1.2.0. Next focal target TBD (website follow-up #105 queued below).
 - **Queued Initiatives**: Documentation links (`floor-plans/README.md`, `plans/plans.md`, `docs/README.md`) → main `README.md` embed → website placement on `svhp.surge.sh` — all after v1.1 review approval.
 
 ---
@@ -34,7 +34,7 @@
 
 | Priority | Task ID | Description | Status | Target |
 | :---: | :--- | :--- | :---: | :--- |
-| 🥇 | **RES-11-REVIEW** | Review v1.1 Solo + Family renders against #103 look-and-feel | ⏳ `AWAITING @genidma` | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) |
+| 🥇 | **RES-11-REVIEW** | Review v1.1 Solo + Family renders against #103 look-and-feel | ✅ `COMPLETED` | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) |
 | 🥈 | **RES-DOCS** | Document v1.1 in floor-plans README + link from plans/docs index | ⏸️ `ON_HOLD` | `design-CAD-scripting/floor-plans/README.md` |
 | 🥉 | **RES-WEB** | Embed in main README; decide + publish website placement | ⏸️ `ON_HOLD` | `README.md`, `svhp.surge.sh` |
 
@@ -56,7 +56,7 @@
 |:---|:---|:---|:---|:---|
 | 📍 **RES-11-AUDIT** | **[Review & Merge Hold-Off Gate]** | No merge promotion from `main-dev` to `main` without `@genidma` review of v1.1 renders in #104. | • Tracked in: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟡 `AUDITED` (Gate Active) |
 | 🔄 **RES-11-REBUILD** | **[v1.1 Generator & Renders]** | `generate_vhp_residence_v11.py` + `vhp-residence-solo-v11.svg` / `vhp-residence-family-v11.svg` (1,280 ft² exact; Zen patio exterior). | • Subtask of #104<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟢 `ACTIVE` (awaiting review) |
-| ⏸️ **RES-DOCS** | **[Documentation & Embeds]** | Space Program tables; links from `plans/plans.md` & `docs/README.md`; embed in main `README.md`. | • Child of: #104 | ⏸️ `ON_HOLD` (post-review) |
+| ✅ **RES-DOCS** | **[Documentation & Embeds]** | Space Program tables; links from `plans/plans.md` & `docs/README.md`; embed in main `README.md`. | • Child of: #104 | ✅ `COMPLETED` (v1.2.0) |
 | ⏸️ **RES-WEB** | **[Website Placement]** | Decide residence placement on `svhp.surge.sh` and publish. | • Child of: #104 | ⏸️ `ON_HOLD` (post-review) |
 
 ---
@@ -124,16 +124,17 @@ graph TD
 | **2026-12-27**<br>2026-12-27 04:30 AM EST / 2026-12-27 09:30 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-9 (screenshot): Solo storage door now swings INTO Storage (was into corridor by the plant) — corridor clear, W/D labels readable; Family door already inward | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 9 — Solo Storage Door Inward' |
 | **2026-12-27**<br>2026-12-27 04:47 AM EST / 2026-12-27 09:47 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-10: Solo BIN moved into Storage + leftover wall-cap dot trimmed at kitchen opening jamb<br>• Family ENLARGED 40x32 → 44x34 (1,144 ft² interior + 352 ft² patio): Bathroom 154 ft² with separate tub + roll-in shower, Living 210 ft², 5-ft Hall with undistorted south turning circle, Master→Corridor door retained | **RES-11-AUDIT**: `@genidma` FINAL review of v1.1 renders in #104 — search ➡️ 'v1.1 Round 10 — Enlarged Family + Bath Tub' |
 | **2026-12-27**<br>2026-12-27 04:59 AM EST / 2026-12-27 09:59 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-11: Family shower moved east above tub (bathroom door now swings into clear west floor); shell extended 44x34 → 44x36 deepening Storage to 6 ft with real walking room (full-size W/D kept); Master wardrobe moved to south wall, clear of Master->Kids doorway | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 11 — Shower East, Wardrobe South' |
+| **2026-12-27**<br>2026-12-27 05:32 AM EST / 2026-12-27 10:32 UTC | `@genidma`<br>Muse Ember (OpenCode) | • @genidma final review approved v1.1 renders<br>• Release docs finalised (PNG snapshots embedded), main README Floor Plans table added, v1.2.0 draft cut/published + branch sync | **v1.2.0 RELEASED** — website follow-up #105 queued |
 
 ---
 
 ## 📌 Initiative Metadata & Lineage
 
-> **Status:** Active
+> **Status:** Completed — #104 closed with v1.2.0 (website placement transferred to #105)
 > **Environment:** OpenCode (Muse Ember)
 > **Parent Initiatives:** [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) (CLOSED — companion Head Office blueprint)
 > **Active Child Packages:** [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)
-> **Target Release:** [`v1.2.0` draft](release_notes/v1.2.0-draft.md)
+> **Target Release:** [`v1.2.0`](release_notes/v1.2.0.md)
 
 > 🤖 **Signed:** Muse Ember (OpenCode)
 > 📅 **Date/Time:** December 27, 2026 — 2026-12-27 02:41 AM EST / 2026-12-27 07:41 UTC

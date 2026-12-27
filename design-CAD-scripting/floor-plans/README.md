@@ -48,6 +48,22 @@ To-scale (`13 px = 1 ft`, `1/8" = 1'-0"`), open-source, Git-friendly architectur
 
 ---
 
+## Residences — Solo / Single & Family Live-in (`v1.1`, [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104))
+
+Minimalist, healing-first residential floor plans in the same sheet style as the Head Office blueprint above (walls/windows/doors, segmented dimensions, sidebar with computed area summary, wheelchair turning clearances at both exits, STC soundproof bedrooms, roll-in bathrooms):
+
+![Shangrila-VHP Solo/Single Residence v1.1](./vhp-residence-solo-v11.png)
+*Solo / Single Residence v1.1 — 40' × 32' (960 ft² interior + 320 ft² Zen patio).*
+
+![Shangrila-VHP Family Live-in Residence v1.1](./vhp-residence-family-v11.png)
+*Family Live-in Residence v1.1 — 44' × 36' (1,232 ft² interior + 352 ft² Zen patio), enlarged bathroom (154 ft²) with separate tub + roll-in shower.*
+
+- **Generators:** [`generate_vhp_residence_v11.py`](./generate_vhp_residence_v11.py) (current) · [`generate_vhp_residence_v1.py`](./generate_vhp_residence_v1.py) (superseded v1 drafts preserved)
+- **Exports:** `vhp-residence-{solo,family}-v11.svg` (source) + `.png` snapshots (this page / release notes)
+- **Regenerate:** `python3 design-CAD-scripting/floor-plans/generate_vhp_residence_v11.py`
+
+---
+
 ## Versions & Design Lineage
 
 - **Current Blueprint (`v4.2`):** [`vhp-head-office-v4.svg`](./vhp-head-office-v4.svg) • [`generate_vhp_head_office_v4.py`](./generate_vhp_head_office_v4.py)

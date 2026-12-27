@@ -8,13 +8,13 @@ Central index for project documentation, release notes, operating procedures, an
 
 ### `release_notes/`
 Draft and published release notes tracking milestones, engineering updates, and dependency/security maintenance.
-- **In progress (Draft):** [`v1.2.0-draft.md`](release_notes/v1.2.0-draft.md) — Head Office conceptual floor plan (`v4.2`) & residences planning.
-- **Latest published:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
+- **Latest published:** [`v1.2.0.md`](release_notes/v1.2.0.md) — published December 27, 2026: Head Office floor plan (`v4.2`, #103) & residences floor plans (`v1.1`, #104).
+- **Previous:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
 - **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.
 
 ### `forward_tasks.md`
 Single canonical Forward Tasks tracker (per the `git-forward-tasks-tracker` convention) — routing/ledger only; granular deliverables live in the linked GitHub issues.
-- **Active focal target:** [`#104`](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) — Shangrila-VHP actual residences floor plans & open-source SVG blueprints (v1.1 renders awaiting review).
+- **Focal target completed:** [`#104`](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) — residences floor plans closed with [`v1.2.0`](release_notes/v1.2.0.md); website follow-up [`#105`](https://github.com/Shangrila-VHP/shangrila-vhp/issues/105).
 
 ---
 
