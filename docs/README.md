@@ -8,6 +8,7 @@ Central index for project documentation, release notes, operating procedures, an
 
 ### `release_notes/`
 Draft and published release notes tracking milestones, engineering updates, and dependency/security maintenance.
+- **In progress (Draft):** [`v1.3.0-draft.md`](release_notes/v1.3.0-draft.md) — slated queued enhancements (website publish #105, budget #100, typology/structural scoping).
 - **Latest published:** [`v1.2.0.md`](release_notes/v1.2.0.md) — published December 27, 2026: Head Office floor plan (`v4.2`, #103) & residences floor plans (`v1.1`, #104).
 - **Previous:** [`v1.1.0.md`](release_notes/v1.1.0.md) — published December 22, 2026 (succeeds [`v1.0.0`](https://github.com/Shangrila-VHP/shangrila-vhp/releases/tag/v1.0.0)).
 - **Naming convention:** `vX.Y.Z-draft.md` while in progress on `main-dev`, renamed to `vX.Y.Z.md` upon release.

@@ -25,8 +25,8 @@
 - **In-Issue Search String ➡️** : 'v1.1 Round 11 — Shower East, Wardrobe South'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
-- **Next on Deck**: None active — #104 closed with v1.2.0. Next focal target TBD (website follow-up #105 queued below).
-- **Queued Initiatives**: Documentation links (`floor-plans/README.md`, `plans/plans.md`, `docs/README.md`) → main `README.md` embed → website placement on `svhp.surge.sh` — all after v1.1 review approval.
+- **Next on Deck**: None active — #104 closed with v1.2.0. Slated for v1.3.0 (see Task Matrix): #105 website publish, #100 budget verification, typology + structural scoping.
+- **Queued Initiatives (slated for v1.3.0)**: #105 website publish · #100 budget verification · additional typologies scoping · structural beams scoping — detail in Task Matrix; draft notes in `docs/release_notes/v1.3.0-draft.md`.
 
 ---
 
@@ -35,8 +35,8 @@
 | Priority | Task ID | Description | Status | Target |
 | :---: | :--- | :--- | :---: | :--- |
 | 🥇 | **RES-11-REVIEW** | Review v1.1 Solo + Family renders against #103 look-and-feel | ✅ `COMPLETED` | [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) |
-| 🥈 | **RES-DOCS** | Document v1.1 in floor-plans README + link from plans/docs index | ⏸️ `ON_HOLD` | `design-CAD-scripting/floor-plans/README.md` |
-| 🥉 | **RES-WEB** | Embed in main README; decide + publish website placement | ⏸️ `ON_HOLD` | `README.md`, `svhp.surge.sh` |
+| 🥈 | **RES-DOCS** | Document v1.1 in floor-plans README + link from plans/docs index | ✅ `COMPLETED` | `design-CAD-scripting/floor-plans/README.md` |
+| 🥉 | **RES-WEB** | Publish residence floor plans on website plans page (slated v1.3.0) | ⏸️ `QUEUED` | [#105](https://github.com/Shangrila-VHP/shangrila-vhp/issues/105) |
 
 ---
 
@@ -57,7 +57,10 @@
 | 📍 **RES-11-AUDIT** | **[Review & Merge Hold-Off Gate]** | No merge promotion from `main-dev` to `main` without `@genidma` review of v1.1 renders in #104. | • Tracked in: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟡 `AUDITED` (Gate Active) |
 | 🔄 **RES-11-REBUILD** | **[v1.1 Generator & Renders]** | `generate_vhp_residence_v11.py` + `vhp-residence-solo-v11.svg` / `vhp-residence-family-v11.svg` (1,280 ft² exact; Zen patio exterior). | • Subtask of #104<br>• Companion: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) | 🟢 `ACTIVE` (awaiting review) |
 | ✅ **RES-DOCS** | **[Documentation & Embeds]** | Space Program tables; links from `plans/plans.md` & `docs/README.md`; embed in main `README.md`. | • Child of: #104 | ✅ `COMPLETED` (v1.2.0) |
-| ⏸️ **RES-WEB** | **[Website Placement]** | Decide residence placement on `svhp.surge.sh` and publish. | • Child of: #104 | ⏸️ `ON_HOLD` (post-review) |
+| ⏸️ **RES-WEB** | **[Website Placement]** | Publish residence floor plans on `svhp.surge.sh` plans page. | • Transferred from: #104<br>• Tracked in: [#105](https://github.com/Shangrila-VHP/shangrila-vhp/issues/105) | ⏸️ `QUEUED` (slated v1.3.0) |
+| ⏸️ **RES-BUDGET** | **[Budget Verification]** | Verify + reconcile README 1-year Opex total against Google Sheet. | • Tracked in: [#100](https://github.com/Shangrila-VHP/shangrila-vhp/issues/100) | ⏸️ `QUEUED` (slated v1.3.0) |
+| ⏸️ **RES-TYPO** | **[Additional Typologies — Scoping]** | Scope future residence typologies beyond Solo/Family (ex-#104 game-plan). | • Origin: #104 (future iterations) | ⏸️ `QUEUED` (slated v1.3.0) |
+| ⏸️ **RES-STRUCT** | **[Structural Beams — Scoping]** | Roof beam/structural layer with licensed engineer (deferred from #104 v1.1). | • Origin: #104 (deferred) | ⏸️ `QUEUED` (slated v1.3.0) |
 
 ---
 
@@ -84,7 +87,10 @@ graph TD
     C104 --> G11["📍 RES-11-AUDIT Review Gate [GATE ACTIVE]"]
     T11 --> G11
     G11 --> TD["⏸️ RES-DOCS Documentation & Embeds"]
-    TD --> TW["⏸️ RES-WEB Website Placement"]
+    TD --> TW["⏸️ RES-WEB Website Placement #105"]
+    TW --> TB["⏸️ RES-BUDGET #100 Budget Verify"]
+    TW --> TT["⏸️ RES-TYPO Additional Typologies"]
+    TW --> TS["⏸️ RES-STRUCT Structural Beams"]
 
     classDef active fill:#2ea44f,stroke:#22863a,stroke-width:2px,color:#fff;
     classDef gate fill:#d73a49,stroke:#cb2431,stroke-width:2px,color:#fff;
@@ -93,7 +99,7 @@ graph TD
 
     class T11 active;
     class G11 gate;
-    class TD,TW hold;
+    class TD,TW,TB,TT,TS hold;
     class P103 done;
 ```
 
@@ -103,8 +109,11 @@ graph TD
 #104 design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
 ├── RES-11-REBUILD   v1.1 generator + Solo/Family renders   [ACTIVE — awaiting review]
 ├── RES-11-AUDIT     @genidma review & merge hold-off gate  [GATE ACTIVE]
-├── RES-DOCS         README / plans / docs links + embed    [ON_HOLD]
-└── RES-WEB          svhp.surge.sh placement + publish      [ON_HOLD]
+├── RES-DOCS         README / plans / docs links + embed    [COMPLETED]
+├── RES-WEB          svhp.surge.sh placement + publish      [QUEUED v1.3.0 #105]
+├── RES-BUDGET       #100 Opex verify vs Google Sheet        [QUEUED v1.3.0]
+├── RES-TYPO         Additional typologies scoping          [QUEUED v1.3.0]
+└── RES-STRUCT       Structural beams scoping               [QUEUED v1.3.0]
 ```
 
 ---
@@ -125,6 +134,7 @@ graph TD
 | **2026-12-27**<br>2026-12-27 04:47 AM EST / 2026-12-27 09:47 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-10: Solo BIN moved into Storage + leftover wall-cap dot trimmed at kitchen opening jamb<br>• Family ENLARGED 40x32 → 44x34 (1,144 ft² interior + 352 ft² patio): Bathroom 154 ft² with separate tub + roll-in shower, Living 210 ft², 5-ft Hall with undistorted south turning circle, Master→Corridor door retained | **RES-11-AUDIT**: `@genidma` FINAL review of v1.1 renders in #104 — search ➡️ 'v1.1 Round 10 — Enlarged Family + Bath Tub' |
 | **2026-12-27**<br>2026-12-27 04:59 AM EST / 2026-12-27 09:59 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-11: Family shower moved east above tub (bathroom door now swings into clear west floor); shell extended 44x34 → 44x36 deepening Storage to 6 ft with real walking room (full-size W/D kept); Master wardrobe moved to south wall, clear of Master->Kids doorway | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 11 — Shower East, Wardrobe South' |
 | **2026-12-27**<br>2026-12-27 05:32 AM EST / 2026-12-27 10:32 UTC | `@genidma`<br>Muse Ember (OpenCode) | • @genidma final review approved v1.1 renders<br>• Release docs finalised (PNG snapshots embedded), main README Floor Plans table added, v1.2.0 draft cut/published + branch sync | **v1.2.0 RELEASED** — website follow-up #105 queued |
+| **2026-12-27**<br>2026-12-27 05:39 AM EST / 2026-12-27 10:39 UTC | `@genidma`<br>Muse Ember (OpenCode) | • v1.2.0 Next Up items documented as slated for v1.3.0 (release notes + GH tracked-changes link)<br>• v1.3.0 draft created from dotfiles release-notes template (docs + GitHub draft) | **v1.3.0 QUEUED** — next focal candidate: RES-WEB (#105) |
 
 ---
 
@@ -134,7 +144,8 @@ graph TD
 > **Environment:** OpenCode (Muse Ember)
 > **Parent Initiatives:** [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103) (CLOSED — companion Head Office blueprint)
 > **Active Child Packages:** [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104)
-> **Target Release:** [`v1.2.0`](release_notes/v1.2.0.md)
+> **Previous Release:** [`v1.2.0`](release_notes/v1.2.0.md)
+> **Target Release:** [`v1.3.0` draft](release_notes/v1.3.0-draft.md)
 
 > 🤖 **Signed:** Muse Ember (OpenCode)
 > 📅 **Date/Time:** December 27, 2026 — 2026-12-27 02:41 AM EST / 2026-12-27 07:41 UTC
