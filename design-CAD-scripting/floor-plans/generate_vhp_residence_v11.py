@@ -642,7 +642,7 @@ def build_solo() -> str:
     add_door(o, (27, 2, 27, 6), "#FFEDD5", hinge=None)  # open-plan kitchen opening
     add_door(o, (27, 11, 27, 14), "#FCE7F3", hinge=(27, 14), width=3.0, start=180, end=270)
     add_door(o, (14, 19, 14, 22), "#E0F2FE", hinge=(14, 22), width=3.0, start=180, end=270, stroke="#9D174D", arc="#BE185D")
-    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=180, end=270)
+    add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=90, end=0)  # swings INTO Storage
     # South fire-exit door (corridor → Zen patio)
     add_door(o, (23.8, 24, 26.8, 24), "#CCFBF1", hinge=(23.8, 24), width=3.0, start=0, end=90, stroke="#DC2626", arc="#DC2626")  # 3-ft leaf, flush threshold (wheelchair-accessible egress)
     o.append(fire_exit_badge(fx(25.2), fy(26.3), "S", "FIRE EXIT"))

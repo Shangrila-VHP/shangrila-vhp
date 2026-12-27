@@ -241,7 +241,7 @@
 <line x1="272.0" y1="397.0" x2="272.0" y2="436.0" stroke="#E0F2FE" stroke-width="7.0" stroke-linecap="butt"/>
 <g class="door">  <path d="M 233.0 436.0 A 39.0 39.0 0 0 1 272.0 397.0" fill="none" stroke="#BE185D" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="272.0" y1="436.0" x2="233.0" y2="436.0" stroke="#9D174D" stroke-width="2.4" stroke-linecap="round"/></g>
 <line x1="441.0" y1="397.0" x2="441.0" y2="436.0" stroke="#F1F5F9" stroke-width="7.0" stroke-linecap="butt"/>
-<g class="door">  <path d="M 402.0 397.0 A 39.0 39.0 0 0 1 441.0 358.0" fill="none" stroke="#64748B" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="441.0" y1="397.0" x2="402.0" y2="397.0" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="door">  <path d="M 441.0 436.0 A 39.0 39.0 0 0 0 480.0 397.0" fill="none" stroke="#64748B" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="441.0" y1="397.0" x2="441.0" y2="436.0" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></g>
 <line x1="399.4" y1="462.0" x2="438.4" y2="462.0" stroke="#CCFBF1" stroke-width="7.0" stroke-linecap="butt"/>
 <g class="door">  <path d="M 438.4 462.0 A 39.0 39.0 0 0 1 399.4 501.0" fill="none" stroke="#DC2626" stroke-width="1.0" stroke-dasharray="4,3"/>  <line x1="399.4" y1="462.0" x2="438.4" y2="462.0" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/></g>
 <g class="fire-exit">  <rect x="386.1" y="484.9" width="63.0" height="13.5" rx="3" fill="#DC2626" stroke="#7F1D1D" stroke-width="0.95"/>  <text x="417.6" y="494.0" text-anchor="middle" font-size="6.3" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">▼ FIRE EXIT</text></g>
