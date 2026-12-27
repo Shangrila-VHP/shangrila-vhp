@@ -22,7 +22,7 @@
 
 #### 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
 - **Lineage**: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) (Companion blueprint: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103), CLOSED)
-- **In-Issue Search String ➡️** : 'v1.1 Round 4 — Entry Wheelchair Clearance'
+- **In-Issue Search String ➡️** : 'v1.1 Round 5 — Accessible South Fire Exit'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
 - **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
@@ -117,6 +117,7 @@ graph TD
 | **2026-12-27**<br>2026-12-27 03:03 AM EST / 2026-12-27 08:03 UTC | `@genidma`<br>Muse Ember (OpenCode) | • v1.1 review feedback incorporated: sofas rotated to face TVs (coffee tables in front), entry labelled MAIN ENTRANCE / EGRESS, bench shortened, Solo bath sink to SE wall with BIN west of it + open-plan Living-Corridor wall removal, Family N-S Hall inserted (Living → Hall → Kids/Bath/Zen, no Master Bedroom pass-through), Family sink rotated 90° on west wall, Storage/Laundry widened (130 ft², W/D + linen), Symbols glyph/label skew fixed<br>• Roof beams deferred to structural/spec phase (out of v1.1 floor-plan scope, cf. #103) | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Feedback Round 2 — Sofas, Hall, Symbols' |
 | **2026-12-27**<br>2026-12-27 03:22 AM EST / 2026-12-27 08:22 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-3 feedback: Solo sofa shifted east (entry path clear), storage doors swing into corridor (W/D + linen visible), FE rationalised (Solo: kitchen only; Family: kitchen + corridor), open-plan Living-Corridor retained<br>• Family: sofa to south wall facing north-wall TV (window shortened around TV bay), dining to NE, Living→Hall leaf removed (open cased), bathroom door swings inward, sink to south wall (BIN west of it), W/D to storage south wall, new Master→Kids STC door for direct parent access | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Feedback Round 3 — Sofa, Doors & FE' |
 | **2026-12-27**<br>2026-12-27 03:33 AM EST / 2026-12-27 08:33 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-4: 5' wheelchair turning clearance restored in Entry/Airlock (both residences) — clear of bench (shortened to 3.4 ft), cubbies, and BIN; sidebar symbol now maps to a drawn clearance | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 4 — Entry Wheelchair Clearance' |
+| **2026-12-27**<br>2026-12-27 03:36 AM EST / 2026-12-27 08:36 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-5: south Zen-patio fire-exit door widened 2.5 ft → 3.0 ft leaf (clear opening ≥32″) with flush threshold in BOTH residences — wheelchair-accessible egress at both exits | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 5 — Accessible South Fire Exit' |
 
 ---
 

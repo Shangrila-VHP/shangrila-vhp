@@ -643,7 +643,7 @@ def build_solo() -> str:
     add_door(o, (14, 19, 14, 22), "#E0F2FE", hinge=(14, 22), width=3.0, start=180, end=270, stroke="#9D174D", arc="#BE185D")
     add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=180, end=270)
     # South fire-exit door (corridor → Zen patio)
-    add_door(o, (24, 24, 26.5, 24), "#CCFBF1", hinge=(24, 24), width=2.5, start=0, end=90, stroke="#DC2626", arc="#DC2626")
+    add_door(o, (23.8, 24, 26.8, 24), "#CCFBF1", hinge=(23.8, 24), width=3.0, start=0, end=90, stroke="#DC2626", arc="#DC2626")  # 3-ft leaf, flush threshold (wheelchair-accessible egress)
     o.append(fire_exit_badge(fx(25.2), fy(26.3), "S", "FIRE EXIT"))
     # Zen sliding doors (corridor south wall)
     o.append(window_seg(17, 24, 20, 24, "#0284C7", "#E0F2FE"))
@@ -873,7 +873,7 @@ def build_family() -> str:
     # Corridor → Storage/Laundry
     add_door(o, (27, 19, 27, 22), "#F1F5F9", hinge=(27, 19), width=3.0, start=180, end=270)
     # South fire-exit door (corridor → Zen patio)
-    add_door(o, (24, 24, 26.5, 24), "#CCFBF1", hinge=(24, 24), width=2.5, start=0, end=90, stroke="#DC2626", arc="#DC2626")
+    add_door(o, (23.8, 24, 26.8, 24), "#CCFBF1", hinge=(23.8, 24), width=3.0, start=0, end=90, stroke="#DC2626", arc="#DC2626")  # 3-ft leaf, flush threshold (wheelchair-accessible egress)
     o.append(fire_exit_badge(fx(25.2), fy(26.3), "S", "FIRE EXIT"))
     # Zen sliding doors (corridor south wall)
     o.append(window_seg(17, 24, 20, 24, "#0284C7", "#E0F2FE"))
