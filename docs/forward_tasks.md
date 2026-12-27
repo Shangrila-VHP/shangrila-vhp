@@ -22,7 +22,7 @@
 
 #### 🔴 FOCAL TARGET 1: design(floor-plan): Shangrila-VHP actual residences floor plans & open-source SVG blueprints
 - **Lineage**: [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) (Companion blueprint: [#103](https://github.com/Shangrila-VHP/shangrila-vhp/issues/103), CLOSED)
-- **In-Issue Search String ➡️** : 'v1.1 Round 10 — Enlarged Family + Bath Tub'
+- **In-Issue Search String ➡️** : 'v1.1 Round 11 — Shower East, Wardrobe South'
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
 - **Next on Deck**: `@genidma` reviews the v1.1 Solo + Family renders in #104 (embedded previews), then confirms layout/accessibility feedback before any merge promotion.
@@ -123,6 +123,7 @@ graph TD
 | **2026-12-27**<br>2026-12-27 04:12 AM EST / 2026-12-27 09:12 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-8: kitchen south wall segment removed (both; FE relocated to intersecting south wall), Solo TV nudged west, Solo linen to Storage + W/D pair added (W/D in every unit), Family dining shrunk/shifted NE clear of TV, shoe cubbies relabelled, Hall entrance stubs removed (full-width open entry), Storage door swings inside, south BIN to Storage/Laundry, redundant hall badge text removed, new Master->Corridor STC door (Master now: Living + Kids + Corridor) | **RES-11-AUDIT**: `@genidma` FINAL review of v1.1 renders in #104 — search ➡️ 'v1.1 Round 8 — Walls, Doors & Laundry' |
 | **2026-12-27**<br>2026-12-27 04:30 AM EST / 2026-12-27 09:30 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-9 (screenshot): Solo storage door now swings INTO Storage (was into corridor by the plant) — corridor clear, W/D labels readable; Family door already inward | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 9 — Solo Storage Door Inward' |
 | **2026-12-27**<br>2026-12-27 04:47 AM EST / 2026-12-27 09:47 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-10: Solo BIN moved into Storage + leftover wall-cap dot trimmed at kitchen opening jamb<br>• Family ENLARGED 40x32 → 44x34 (1,144 ft² interior + 352 ft² patio): Bathroom 154 ft² with separate tub + roll-in shower, Living 210 ft², 5-ft Hall with undistorted south turning circle, Master→Corridor door retained | **RES-11-AUDIT**: `@genidma` FINAL review of v1.1 renders in #104 — search ➡️ 'v1.1 Round 10 — Enlarged Family + Bath Tub' |
+| **2026-12-27**<br>2026-12-27 04:59 AM EST / 2026-12-27 09:59 UTC | `@genidma`<br>Muse Ember (OpenCode) | • Round-11: Family shower moved east above tub (bathroom door now swings into clear west floor); shell extended 44x34 → 44x36 deepening Storage to 6 ft with real walking room (full-size W/D kept); Master wardrobe moved to south wall, clear of Master->Kids doorway | **RES-11-AUDIT**: `@genidma` re-reviews v1.1 renders in #104 — search ➡️ 'v1.1 Round 11 — Shower East, Wardrobe South' |
 
 ---
 
