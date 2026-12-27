@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 980" width="1180" height="980" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="grid1ft" width="13" height="13" patternUnits="userSpaceOnUse">
+      <path d="M 13 0 L 0 0 0 13" fill="none" stroke="#CBD5E1" stroke-width="0.4" opacity="0.55"/>
+    </pattern>
+    <pattern id="grid4ft" width="52" height="52" patternUnits="userSpaceOnUse">
+      <rect width="52" height="52" fill="url(#grid1ft)"/>
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#94A3B8" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1180" height="980" fill="#F8FAFC"/>
+  <rect x="14" y="14" width="1152" height="952" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <rect x="18" y="18" width="1144" height="944" fill="none" stroke="#94A3B8" stroke-width="0.6"/>
+
+  <text x="88" y="40" font-size="15.5" font-weight="800" fill="#0F172A" letter-spacing="0.4">SHANGRILA-VHP SOLO / SINGLE RESIDENCE — CONCEPTUAL FLOOR PLAN (v1)</text>
+  <text x="708" y="40" font-size="9.5" fill="#475569">40' × 32' (1,280 ft²) • Minimalist • Issue #104</text>
+
+  <!-- Room & Corridor Zone Fills (Exact Disjoint Polygons) -->
+  <polygon id="zone-EntryAirlock" points="0.0,0.0 8.0,0.0 8.0,7.0 0.0,7.0" fill="#FFFFFF"/>
+  <polygon id="zone-BedroomL" points="0.0,7.0 8.0,7.0 8.0,18.0 0.0,18.0" fill="#E0F2FE"/>
+  <polygon id="zone-BedroomL2" points="0.0,18.0 8.0,18.0 8.0,24.0 0.0,24.0" fill="#BAE6FD"/>
+  <polygon id="zone-Living" points="8.0,0.0 16.0,0.0 16.0,18.0 8.0,18.0" fill="#FFEDD5"/>
+  <polygon id="zone-StudyNook" points="8.0,18.0 16.0,18.0 16.0,24.0 8.0,24.0" fill="#FED7AA"/>
+  <polygon id="zone-LivingR" points="16.0,0.0 26.0,0.0 26.0,7.0 16.0,7.0" fill="#FFEDD5"/>
+  <polygon id="zone-Bathroom" points="16.0,7.0 26.0,7.0 26.0,18.0 16.0,18.0" fill="#FCE7F3"/>
+  <polygon id="zone-Corridor" points="16.0,18.0 26.0,18.0 26.0,24.0 16.0,24.0" fill="#FFFFFF"/>
+  <polygon id="zone-Kitchen" points="26.0,0.0 36.0,0.0 36.0,16.0 26.0,16.0" fill="#ECFDF5"/>
+  <polygon id="zone-Storage2" points="26.0,16.0 36.0,16.0 36.0,24.0 26.0,24.0" fill="#F1F5F9"/>
+  <polygon id="zone-EntryHall" points="36.0,0.0 40.0,0.0 40.0,16.0 36.0,16.0" fill="#FEF3C7"/>
+  <polygon id="zone-Storage" points="36.0,16.0 40.0,16.0 40.0,24.0 36.0,24.0" fill="#F1F5F9"/>
+  <polygon id="zone-Zen" points="0.0,24.0 40.0,24.0 40.0,32.0 0.0,32.0" fill="#CCFBF1"/>
+  <rect x="88.0" y="102.0" width="520.0" height="416.0" fill="url(#grid4ft)" pointer-events="none"/>
+
+  <!-- ═══ Entry Airlock / Mudroom (0..8, 0..7) ═══ -->
+  <rect x="116.6" y="167.0" width="44.2" height="19.5" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.25"/>
+  <text x="138.7" y="180.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">DOOR</text>
+<g class="room-label">
+  <text x="140.0" y="136.5" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">ENTRY / AIRLOCK</text>
+  <text x="140.0" y="147.5" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">8' × 7' • 56 ft²</text>
+  <text x="140.0" y="158.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#9A3412">Thermal Airlock</text>
+</g>
+
+  <!-- ═══ LIVING / COMMON (8..26, 0..18) ═══ -->
+<g class="table">
+  <circle cx="231.0" cy="180.0" r="28.6" fill="#FFFBEB" stroke="#B45309" stroke-width="1.4"/>
+  <circle cx="231.0" cy="180.0" r="15.7" fill="none" stroke="#F59E0B" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <rect x="229.6" y="208.9" width="2.8" height="2.2" rx="1.2" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+  <rect x="229.6" y="148.9" width="2.8" height="2.2" rx="1.2" fill="#FFFFFF" stroke="#475569" stroke-width="1"/>
+  <text x="231.0" y="181.6" text-anchor="middle" font-size="5.6" font-weight="700" fill="#92400E">SOFA/NOOK</text>
+</g>
+  <rect x="328.5" y="121.5" width="52.0" height="18.2" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>
+  <text x="354.5" y="133.2" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">TV</text>
+<g class="plant">
+  <circle cx="393.5" cy="167.0" r="11.0" fill="#BBF7D0" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="393.5" cy="167.0" r="6.4" fill="#86EFAC" stroke="#16A34A" stroke-width="0.85"/>
+  <line x1="393.5" y1="167.0" x2="403.7" y2="167.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="400.7" y2="174.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="393.5" y2="177.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="386.3" y2="174.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="383.3" y2="167.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="386.3" y2="159.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="393.5" y2="156.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="393.5" y1="167.0" x2="400.7" y2="159.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <circle cx="393.5" cy="167.0" r="2.4" fill="#78350F"/>
+</g>
+<g opacity="0.72">  <circle cx="296.0" cy="258.0" r="32.5" fill="none" stroke="#0284C7" stroke-width="1.0" stroke-dasharray="5,4"/>  <text x="296.0" y="254.5" text-anchor="middle" font-size="5.6" fill="#0369A1" font-weight="700">5' Wheelchair</text>  <text x="296.0" y="262.2" text-anchor="middle" font-size="5.4" fill="#0369A1" font-weight="600">Clearance</text></g>
+<g class="room-label">
+  <text x="309.0" y="247.0" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">LIVING / COMMON</text>
+  <text x="309.0" y="258.0" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">18' × 18' • 324 ft²</text>
+  <text x="309.0" y="269.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#9A3412">Biophilic / [ADDRESS]</text>
+</g>
+
+  <!-- ═══ KITCHEN (26..36, 0..16) ═══ -->
+<g class="kitchen">
+  <rect x="433.8" y="117.6" width="109.2" height="26.0" rx="2" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <rect x="446.9" y="124.1" width="24.0" height="13.0" rx="1.5" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <rect x="493.9" y="124.1" width="21.8" height="13.0" rx="1.5" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <text x="488.4" y="145.6" text-anchor="middle" font-size="5.6" font-weight="700" fill="#065F46">KITCHEN</text>
+</g>
+<g class="waste-bin">  <rect x="524.8" y="219.0" width="13.0" height="14.9" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1"/>  <text x="531.3" y="228.6" text-anchor="middle" font-size="4.6" fill="#1E293B" font-weight="800">BIN</text></g>
+<g class="room-label">
+  <text x="491.0" y="266.5" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">KITCHEN</text>
+  <text x="491.0" y="277.5" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">10' × 16' • 160 ft²</text>
+  <text x="491.0" y="288.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#065F46">Pantry/Storage</text>
+</g>
+
+  <!-- ═══ BEDROOM (0..8, 7..24) ═══ -->
+<g class="bed">  <rect x="106.2" y="281.4" width="54.6" height="31.2" rx="3" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>  <rect x="108.2" y="283.4" width="50.6" height="9.4" rx="2" fill="#F1F5F9" stroke="#94A3B8" stroke-width="0.9"/>  <text x="133.5" y="298.2" text-anchor="middle" font-size="5.4" font-weight="700" fill="#475569">BED</text></g>
+  <rect x="101.0" y="362.0" width="33.8" height="20.8" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>
+  <text x="117.9" y="375.0" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155">DESK</text>
+<g class="plant">
+  <circle cx="166.0" cy="375.0" r="11.0" fill="#BBF7D0" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="166.0" cy="375.0" r="6.4" fill="#86EFAC" stroke="#16A34A" stroke-width="0.85"/>
+  <line x1="166.0" y1="375.0" x2="176.2" y2="375.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="173.2" y2="382.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="166.0" y2="385.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="158.8" y2="382.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="155.8" y2="375.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="158.8" y2="367.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="166.0" y2="364.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="166.0" y1="375.0" x2="173.2" y2="367.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <circle cx="166.0" cy="375.0" r="2.4" fill="#78350F"/>
+</g>
+<g class="room-label">
+  <text x="140.0" y="364.0" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">BEDROOM</text>
+  <text x="140.0" y="375.0" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">8' × 17' • 136 ft²</text>
+  <text x="140.0" y="386.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#075985">Quiet / Acoustic</text>
+</g>
+
+  <!-- ═══ STUDY NOOK (8..16, 18..24) ═══ -->
+  <rect x="205.0" y="362.0" width="72.8" height="46.8" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>
+  <text x="241.4" y="388.0" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">STUDY</text>
+<g class="room-label">
+  <text x="244.0" y="383.5" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">STUDY NOOK</text>
+  <text x="244.0" y="394.5" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">8' × 6' • 48 ft²</text>
+  <text x="244.0" y="405.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#9A3412">Focus</text>
+</g>
+
+  <!-- ═══ BATHROOM / ROLL-IN (16..26, 7..18) ═══ -->
+  <rect x="309.0" y="206.0" width="71.5" height="52.0" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.5"/>
+  <circle cx="344.8" cy="232.0" r="4.2" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.1"/>
+  <line x1="312.9" y1="222.9" x2="376.6" y2="222.9" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="344.8" y="278.8" text-anchor="middle" font-size="5.4" font-weight="700" fill="#0369A1">Shower</text>
+  <rect x="387.0" y="206.0" width="36.4" height="26.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.1"/>
+  <text x="405.2" y="221.6" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">WC</text>
+  <rect x="387.0" y="242.4" width="36.4" height="26.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.1"/>
+  <text x="405.2" y="258.0" text-anchor="middle" font-size="5.0" font-weight="700" fill="#334155">Sink</text>
+<g class="waste-bin">  <rect x="374.0" y="316.5" width="13.0" height="14.9" rx="2" fill="#E2E8F0" stroke="#334155" stroke-width="1"/>  <text x="380.5" y="326.1" text-anchor="middle" font-size="4.6" fill="#1E293B" font-weight="800">BIN</text></g>
+<g class="room-label">
+  <text x="361.0" y="312.0" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">BATHROOM</text>
+  <text x="361.0" y="323.0" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">10' × 11' • 110 ft²</text>
+  <text x="361.0" y="334.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#9D174D">Roll-in • Grab Bars</text>
+</g>
+
+  <!-- ═══ CORRIDOR (16..26, 18..24) ═══ -->
+<g class="room-label">
+  <text x="361.0" y="364.0" text-anchor="middle" font-size="9.0" font-weight="700" fill="#0F172A">CORRIDOR</text>
+  <text x="361.0" y="375.0" text-anchor="middle" font-size="7.4" font-weight="500" fill="#475569">10' × 6' • 60 ft²</text>
+  <text x="361.0" y="386.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#334155">5' Clear</text>
+</g>
+
+  <!-- ═══ STORAGE / ENTRY HALL (26..40, 16..24) ═══ -->
+  <rect x="439.0" y="336.0" width="104.0" height="52.0" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="4,2"/>
+  <text x="491.0" y="364.6" text-anchor="middle" font-size="5.4" font-weight="700" fill="#475569">STORAGE</text>
+
+  <!-- ═══ ZEN / OUTDOOR (0..40, 24..32) ═══ -->
+  <rect x="101.0" y="427.0" width="208.0" height="72.8" rx="3" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="205.0" y="468.6" text-anchor="middle" font-size="6.0" font-weight="700" fill="#065F46">ZEN / PATIO</text>
+<g class="plant">
+  <circle cx="361.0" cy="479.0" r="11.0" fill="#BBF7D0" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="361.0" cy="479.0" r="6.4" fill="#86EFAC" stroke="#16A34A" stroke-width="0.85"/>
+  <line x1="361.0" y1="479.0" x2="371.2" y2="479.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="368.2" y2="486.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="361.0" y2="489.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="353.8" y2="486.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="350.8" y2="479.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="353.8" y2="471.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="361.0" y2="468.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="361.0" y1="479.0" x2="368.2" y2="471.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <circle cx="361.0" cy="479.0" r="2.4" fill="#78350F"/>
+</g>
+<g class="plant">
+  <circle cx="439.0" cy="466.0" r="11.0" fill="#BBF7D0" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="439.0" cy="466.0" r="6.4" fill="#86EFAC" stroke="#16A34A" stroke-width="0.85"/>
+  <line x1="439.0" y1="466.0" x2="449.2" y2="466.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="446.2" y2="473.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="439.0" y2="476.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="431.8" y2="473.2" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="428.8" y2="466.0" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="431.8" y2="458.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="439.0" y2="455.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <line x1="439.0" y1="466.0" x2="446.2" y2="458.8" stroke="#166534" stroke-width="0.7" opacity="0.65"/>
+  <circle cx="439.0" cy="466.0" r="2.4" fill="#78350F"/>
+</g>
+  <text x="517.0" y="466.0" text-anchor="middle" font-size="5.6" font-weight="600" fill="#475569">Garden / Biophilic View</text>
+
+  <!-- ═══ Life Safety ═══ -->
+<g class="fire-exit">  <rect x="82.5" y="500.6" width="63.0" height="13.5" rx="3" fill="#DC2626" stroke="#7F1D1D" stroke-width="0.95"/>  <text x="114.0" y="509.7" text-anchor="middle" font-size="6.3" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">▼ FIRE EXIT</text></g>
+<g class="fire-extinguisher">  <circle cx="406.5" cy="394.5" r="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.1"/>  <text x="406.5" y="396.6" text-anchor="middle" font-size="5.8" font-weight="800" fill="#FFFFFF">FE</text></g>
+<g class="fire-extinguisher">  <circle cx="582.0" cy="290.5" r="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.1"/>  <text x="582.0" y="292.6" text-anchor="middle" font-size="5.8" font-weight="800" fill="#FFFFFF">FE</text></g>
+  <text x="95.8" y="499.8" font-size="6.0" fill="#991B1B" font-weight="700">◀ 5' Clear Egress to S Exit</text>
+
+  <!-- ═══ Dimensions ═══ -->
+<g class="dim">
+  <line x1="88.0" y1="564.0" x2="608.0" y2="564.0" stroke="#334155" stroke-width="1"/>
+  <line x1="88.0" y1="560.2" x2="88.0" y2="567.8" stroke="#334155" stroke-width="1.15"/>
+  <line x1="608.0" y1="560.2" x2="608.0" y2="567.8" stroke="#334155" stroke-width="1.15"/>
+  <rect x="325.6" y="557.0" width="44.8" height="13" rx="2" fill="#F8FAFC"/>
+  <text x="348.0" y="566.8" text-anchor="middle" font-size="8.4" font-weight="600" fill="#1E293B">40'-0"</text>
+</g>
+<g class="dim">
+  <line x1="34.0" y1="102.0" x2="34.0" y2="518.0" stroke="#334155" stroke-width="1"/>
+  <line x1="30.2" y1="102.0" x2="37.8" y2="102.0" stroke="#334155" stroke-width="1.15"/>
+  <line x1="30.2" y1="518.0" x2="37.8" y2="518.0" stroke="#334155" stroke-width="1.15"/>
+  <rect x="24.0" y="287.9" width="20" height="44.2" rx="2" fill="#F8FAFC"/>
+  <text x="34.0" y="312.8" text-anchor="middle" font-size="8.4" font-weight="600" fill="#1E293B" transform="rotate(-90,34.0,310.0)">32'-0"</text>
+</g>
+
+  <!-- Legend -->
+  <line x1="62" y1="700" x2="62" y2="880" stroke="#334155" stroke-width="1.2"/>
+  <text x="80" y="716" font-size="11" font-weight="800" fill="#0F172A">ZONE LEGEND</text>
+  <rect x="62" y="730" width="16" height="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="1"/><text x="84" y="740" font-size="8" fill="#1E293B">Living / Common</text>
+  <rect x="62" y="752" width="16" height="12" fill="#ECFDF5" stroke="#047857" stroke-width="1"/><text x="84" y="762" font-size="8" fill="#1E293B">Kitchen</text>
+  <rect x="62" y="774" width="16" height="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1"/><text x="84" y="784" font-size="8" fill="#1E293B">Bedroom</text>
+  <rect x="62" y="796" width="16" height="12" fill="#FCE7F3" stroke="#9D174D" stroke-width="1"/><text x="84" y="806" font-size="8" fill="#1E293B">Bathroom (Roll-in)</text>
+  <rect x="62" y="818" width="16" height="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1"/><text x="84" y="828" font-size="8" fill="#1E293B">Zen / Outdoor</text>
+  <rect x="62" y="840" width="16" height="12" fill="#FFFFFF" stroke="#475569" stroke-width="1"/><text x="84" y="850" font-size="8" fill="#1E293B">Corridor / Airlock / Storage</text>
+  <text x="80" y="872" font-size="8" fill="#475569">BIN = waste • FE = fire extinguisher • ▲ = fire exit</text>
+
+
+  <text x="62" y="916" font-size="12" font-weight="800" fill="#0F172A">SHANGRILA-VHP SOLO / SINGLE RESIDENCE — FLOOR PLAN v1</text>
+  <text x="62" y="938" font-size="8.4" fill="#334155">Scale: 13 px = 1 ft (1/8" = 1'-0") • 40' × 32' = 1,280 ft² • Minimalist • Issue #104</text>
+  <text x="62" y="956" font-size="8" fill="#475569">Lineage: modelled after Issue #103 Head Office v4.2 programmatic SVG • Issue #104</text>
+  <text x="62" y="972" font-size="7.6" font-weight="700" fill="#B91C1C">DRAFT DISCLAIMER: Conceptual planning layout only. Consult a licensed architect &amp; engineer prior to construction, fire code, or permitting.</text>
+</svg>
