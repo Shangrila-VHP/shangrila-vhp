@@ -107,7 +107,17 @@ Large-scale open-source 3D-printers capable of printing with earthen materials.
 ![Latest Prototype](img/web/Prototype_Snapshot_20250621_1040UTC.webp)
 *Prototype created using TinkerCAD and 3D-printed (June 21, 2025).*
 
-### Head Office Conceptual Floor Plan (`v4.2`)
+### 1. Solo / Single Residence Floor Plan (`v1.1`)
+
+[![Shangrila-VHP Solo/Single Residence v1.1](design-CAD-scripting/floor-plans/vhp-residence-solo-v11.png)](design-CAD-scripting/floor-plans/vhp-residence-solo-v11.svg)
+*Solo / Single Residence v1.1 — `40' × 32'` (`960 ft²` interior + `320 ft²` Zen patio). See the [Floor Plans table](#floor-plans) and [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) for details.*
+
+### 2. Family Live-in Residence Floor Plan (`v1.1`)
+
+[![Shangrila-VHP Family Live-in Residence v1.1](design-CAD-scripting/floor-plans/vhp-residence-family-v11.png)](design-CAD-scripting/floor-plans/vhp-residence-family-v11.svg)
+*Family Live-in Residence v1.1 — enlarged `44' × 36'` (`1,232 ft²` interior + `352 ft²` Zen patio) with separate tub + roll-in shower. See the [Floor Plans table](#floor-plans) and [#104](https://github.com/Shangrila-VHP/shangrila-vhp/issues/104) for details.*
+
+### 3. Head Office Conceptual Floor Plan (`v4.2`)
 [![Shangrila-VHP Head Office Conceptual Floor Plan v4.2](design-CAD-scripting/floor-plans/vhp-head-office-v4.svg)](design-CAD-scripting/floor-plans/README.md)
 *To-scale (`13 px = 1 ft`) conceptual `96' × 62'` (`5,952 ft²` + `64 ft²` balcony) blueprint — see [Space Program & editing guide](design-CAD-scripting/floor-plans/README.md). Conceptual layout only; consult a licensed architect and engineer before construction or permitting.*
 
