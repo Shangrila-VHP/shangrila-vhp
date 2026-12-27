@@ -547,7 +547,7 @@ def build_solo() -> str:
     o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
     o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(2.2):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
     o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(4.4):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(4.4):.1f})">CUBBIES</text>')
-    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "MAIN EGRESS", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
     o.append(wheelchair_clearance(5.2, 4.0))
 
     # Living (L-shaped: north band + centre extension)
@@ -677,6 +677,7 @@ def build_solo() -> str:
         o.append(fire_extinguisher(fex, fey))
 
     o.extend(dimension_chains())
+    o.append(fire_exit_badge(fx(4.5), fy(0) - 9, "N", "FIRE EXIT"))  # exterior sign over main entrance
 
     display = [
         ("EntryAirlock", "Entry / Airlock", "#334155"),
@@ -752,7 +753,7 @@ def build_family() -> str:
     o.append(f'  <text x="{fx(2.3):.1f}" y="{fy(7.6):.1f}" text-anchor="middle" font-size="5.2" font-weight="700" fill="#334155">BENCH</text>')
     o.append(f'  <rect x="{fx(0.5):.1f}" y="{fy(2.2):.1f}" width="{fw(1.3):.1f}" height="{fw(4.2):.1f}" rx="2" fill="#F1F5F9" stroke="#475569" stroke-width="1.1"/>')
     o.append(f'  <text x="{fx(1.15):.1f}" y="{fy(4.4):.1f}" text-anchor="middle" font-size="4.8" font-weight="700" fill="#334155" transform="rotate(-90,{fx(1.15):.1f},{fy(4.4):.1f})">CUBBIES</text>')
-    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "MAIN EGRESS", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
+    o.append(room_label(2.7, 1.9, ["ENTRY / AIRLOCK"], "8' × 9' • 72 ft²", "", "#FFFFFF", badge_color="#9A3412", font_size=7.6))
     o.append(wheelchair_clearance(5.2, 4.0))
 
     # Living / family common — sofa rotated to face the east-wall TV, coffee table in front
@@ -908,6 +909,7 @@ def build_family() -> str:
         o.append(fire_extinguisher(fex, fey))
 
     o.extend(dimension_chains())
+    o.append(fire_exit_badge(fx(4.5), fy(0) - 9, "N", "FIRE EXIT"))  # exterior sign over main entrance
 
     display = [
         ("EntryAirlock", "Entry / Airlock", "#334155"),
