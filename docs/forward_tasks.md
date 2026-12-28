@@ -60,7 +60,7 @@
 | ✅ **RES-WEB** | **[Website Placement — DEPLOYED]** | Residence floor plans (Solo + Family v1.1) published on `svhp.surge.sh` plans page. Built + deployed via `npm run build` + `npm run deploy`. | • Transferred from: #104<br>• Tracked in: [#105](https://github.com/Shangrila-VHP/shangrila-vhp/issues/105) | ✅ `DEPLOYED` (v1.3.0) |
 | ⏸️ **RES-BUDGET** | **[Budget Verification]** | Verify + reconcile README 1-year Opex total against Google Sheet. | • Tracked in: [#100](https://github.com/Shangrila-VHP/shangrila-vhp/issues/100) | ⏸️ `QUEUED` (slated v1.3.0) |
 | 🔄 **RES-TYPO** | **[Additional Typologies — Scoping]** | Scope future residence typologies beyond Solo/Family (child: #108). | • Origin: #104 (future iterations)<br>• Child: [#108](https://github.com/Shangrila-VHP/shangrila-vhp/issues/108) | ⏸️ `QUEUED` (slated v1.3.0) |
-| ⏸️ **RES-STRUCT** | **[Structural Beams — Scoping]** | Roof beam/structural layer with licensed engineer (deferred from #104 v1.1). | • Origin: #104 (deferred) | ⏸️ `QUEUED` (slated v1.3.0) |
+| ⏸️ **RES-STRUCT** | **[Structural Beams — Scoping]** | Roof beam/structural layer with licensed engineer (deferred from #104 v1.1). | • Origin: #104 (deferred)<br>• Child: [#110](https://github.com/Shangrila-VHP/shangrila-vhp/issues/110) docs(structural): scope structural beams layer for residence floor plans | ⏸️ `QUEUED` (slated v1.3.0, after #100) |
 | 🔄 **RES-WEB** | **[Website Placement — PENDING]** | Publish new typology residence floor plans on `svhp.surge.sh` plans page (child: #109). | • Transferred from: #108<br>• Child: [#109](https://github.com/Shangrila-VHP/shangrila-vhp/issues/109)<br>• Parent: #106 (future) | ⏸️ `QUEUED` (slated v1.3.0, after #100) |
 
 ---
@@ -119,6 +119,7 @@ graph TD
 ├── RES-TYPO         Additional typologies scoping          [QUEUED v1.3.0]
 │   └── child: #108  docs(typology): scope additional residence typologies beyond Solo/Family
 ├── RES-STRUCT       Structural beams scoping               [QUEUED v1.3.0]
+│   └── child: #110  docs(structural): scope structural beams layer for residence floor plans
 └── RES-WEB (typologies)   website placement #109          [QUEUED v1.3.0, child of #108]
 ```
 
