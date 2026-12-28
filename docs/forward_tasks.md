@@ -26,7 +26,7 @@
 - **Assignee**: `@genidma` (Lead) / Muse Ember (OpenCode)
 
 - **Next on Deck**: #100 budget verification (slated v1.3.0) — see Task Matrix.
-- **Queued Initiatives (slated for v1.3.0)**: #100 budget verification · additional typologies scoping · structural beams scoping — detail in Task Matrix; draft notes in `docs/release_notes/v1.3.0-draft.md`. #105 website publish ✅ DEPLOYED.
+- **Queued Initiatives (slated for v1.3.0)**: #100 budget verification · #108 typologies scoping (child: #109 website publish) · structural beams scoping — detail in Task Matrix; draft notes in `docs/release_notes/v1.3.0-draft.md`. #105 website publish ✅ DEPLOYED.
 
 ---
 
@@ -59,8 +59,9 @@
 | ✅ **RES-DOCS** | **[Documentation & Embeds]** | Space Program tables; links from `plans/plans.md` & `docs/README.md`; embed in main `README.md`. | • Child of: #104 | ✅ `COMPLETED` (v1.2.0) |
 | ✅ **RES-WEB** | **[Website Placement — DEPLOYED]** | Residence floor plans (Solo + Family v1.1) published on `svhp.surge.sh` plans page. Built + deployed via `npm run build` + `npm run deploy`. | • Transferred from: #104<br>• Tracked in: [#105](https://github.com/Shangrila-VHP/shangrila-vhp/issues/105) | ✅ `DEPLOYED` (v1.3.0) |
 | ⏸️ **RES-BUDGET** | **[Budget Verification]** | Verify + reconcile README 1-year Opex total against Google Sheet. | • Tracked in: [#100](https://github.com/Shangrila-VHP/shangrila-vhp/issues/100) | ⏸️ `QUEUED` (slated v1.3.0) |
-| ⏸️ **RES-TYPO** | **[Additional Typologies — Scoping]** | Scope future residence typologies beyond Solo/Family (ex-#104 game-plan). | • Origin: #104 (future iterations) | ⏸️ `QUEUED` (slated v1.3.0) |
+| 🔄 **RES-TYPO** | **[Additional Typologies — Scoping]** | Scope future residence typologies beyond Solo/Family (child: #108). | • Origin: #104 (future iterations)<br>• Child: [#108](https://github.com/Shangrila-VHP/shangrila-vhp/issues/108) | ⏸️ `QUEUED` (slated v1.3.0) |
 | ⏸️ **RES-STRUCT** | **[Structural Beams — Scoping]** | Roof beam/structural layer with licensed engineer (deferred from #104 v1.1). | • Origin: #104 (deferred) | ⏸️ `QUEUED` (slated v1.3.0) |
+| 🔄 **RES-WEB** | **[Website Placement — PENDING]** | Publish new typology residence floor plans on `svhp.surge.sh` plans page (child: #109). | • Transferred from: #108<br>• Child: [#109](https://github.com/Shangrila-VHP/shangrila-vhp/issues/109)<br>• Parent: #106 (future) | ⏸️ `QUEUED` (slated v1.3.0, after #100) |
 
 ---
 
@@ -89,8 +90,9 @@ graph TD
     G11 --> TD["⏸️ RES-DOCS Documentation & Embeds"]
     TD --> TW["✅ RES-WEB Website Placement #105 — DEPLOYED"]
     TW --> TB["⏸️ RES-BUDGET #100 Budget Verify"]
-    TW --> TT["⏸️ RES-TYPO Additional Typologies"]
-    TW --> TS["⏸️ RES-STRUCT Structural Beams"]
+    TW --> TT["🔄 RES-TYPO Additional Typologies Scoping #108"]
+    TW --> TS["⏸️ RES-STRUCT Structural Beams Scoping"]
+    TT --> TW109["🔄 RES-WEB Website Placement #109 — PENDING"]
 
     classDef active fill:#2ea44f,stroke:#22863a,stroke-width:2px,color:#fff;
     classDef gate fill:#d73a49,stroke:#cb2431,stroke-width:2px,color:#fff;
@@ -101,6 +103,7 @@ graph TD
     class G11 gate;
     class TD,TW done;
     class TB,TT,TS hold;
+    class TW109 hold;
     class P103 done;
 ```
 
@@ -114,7 +117,9 @@ graph TD
 ├── RES-WEB          svhp.surge.sh placement + publish      [✅ DEPLOYED v1.3.0 #105]
 ├── RES-BUDGET       #100 Opex verify vs Google Sheet        [QUEUED v1.3.0]
 ├── RES-TYPO         Additional typologies scoping          [QUEUED v1.3.0]
-└── RES-STRUCT       Structural beams scoping               [QUEUED v1.3.0]
+│   └── child: #108  docs(typology): scope additional residence typologies beyond Solo/Family
+├── RES-STRUCT       Structural beams scoping               [QUEUED v1.3.0]
+└── RES-WEB (typologies)   website placement #109          [QUEUED v1.3.0, child of #108]
 ```
 
 ---
